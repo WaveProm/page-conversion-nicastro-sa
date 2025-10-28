@@ -71,55 +71,53 @@ export default function Page() {
           </div>
         </header>
         <div className="min-h-fit h-2/3 py-8 flex items-center justify-center">
-          <div className="px-4 lg:px-24 flex flex-col gap-y-4 lg:grid grid-cols-1 grid-rows-4 lg:grid-cols-3 lg:grid-rows-4 lg:gap-y-16 justify-items-start w-full">
+          <div className="px-4 lg:px-24 flex flex-col gap-y-6 lg:grid grid-cols-1 grid-rows-4 lg:grid-cols-3 lg:grid-rows-4 lg:gap-y-16 justify-items-start w-full">
             <h3 className="font-extralight text-2xl lg:text-3xl mb-4 lg:mb-0">
-              Pour des constructions <br /> solides & esthétiques.
+              Pour une intervention rapide <br />& problème réglé efficacement.
             </h3>
             <h3 className="text-xl lg:text-2xl font-extralight lg:col-span-2 leading-none mb-4 lg:mb-0">
               N'oubliez pas votre <br /> devis offert.
             </h3>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/1.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/ouverture.svg" className="w-12 h-auto" />
               <p className={p}>
-                Portes coupe feu &<br />
-                Blindées
+                Ouvertures &<br />
+                réparation de portes
               </p>
             </div>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/2.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/serrure.svg" className="w-12 h-auto" />
               <p className={p}>
-                Maintenance &<br />
-                Entretien
+                Réparation de serrures &<br />
+                verrous
               </p>
             </div>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/3.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/cloture.svg" className="w-12 h-auto" />
+              <p className={p}>
+                Réparation de portails &<br />
+                clôtures
+              </p>
+            </div>
+            <div className="flex flex-row items-center gap-8">
+              <img src="/pictogrammes/soudure.svg" className="w-12 h-auto" />
               <p className={p}>
                 Soudures &<br />
-                Remplacements
+                remplacements
               </p>
             </div>
-            <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/4.svg" className="w-12 h-auto" />
+            <div className="flex flex-row items-center gap-8 col-span-2">
+              <img
+                src="/pictogrammes/maintenance.svg"
+                className="w-12 h-auto"
+              />
               <p className={p}>
-                Escaliers &<br />
-                Rampes
+                Maintenance &
+                <br />
+                entretien
               </p>
             </div>
-            <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/5.svg" className="w-12 h-auto" />
-              <p className={p}>
-                Portes coupe feu &<br />
-                Blindées
-              </p>
-            </div>
-            <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/1.svg" className="w-12 h-auto" />
-              <p className={p}>
-                Portes coupe feu &<br />
-                Blindées
-              </p>
-            </div>
+
             <PopUpWrapper />
           </div>
         </div>
@@ -153,54 +151,55 @@ export default function Page() {
           </div>
         </header>
         <div className="min-h-fit h-2/3 py-8 flex items-center justify-center">
-          <div className="px-4 lg:px-24 flex flex-col gap-y-4 lg:grid grid-cols-1 grid-rows-4 lg:grid-cols-3 lg:grid-rows-4 lg:gap-y-16 justify-items-start w-full">
+          <div className="px-4 lg:px-24 flex flex-col gap-y-6 lg:grid grid-cols-1 grid-rows-4 lg:grid-cols-3 lg:grid-rows-4 lg:gap-y-16 justify-items-start w-full">
             <h3 className="font-extralight text-2xl lg:text-3xl mb-4 lg:mb-0">
-              Pour des constructions <br /> solides & esthétiques.
+              Pour des accès sécurisés
+              <br /> fluides.
             </h3>
             <h3 className="text-xl lg:text-2xl font-extralight lg:col-span-2 leading-none mb-4 lg:mb-0">
               N'oubliez pas votre <br />
               devis offert.
             </h3>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/1.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/coupefeu.svg" className="w-12 h-auto" />
               <p className={p}>
                 Portes coupe feu &<br />
-                Blindées
+                blindées
               </p>
             </div>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/2.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/securite.svg" className="w-12 h-auto" />
               <p className={p}>
-                Maintenance &<br />
-                Entretien
+                Contrôle d'accès &<br />
+                haute sécurité
               </p>
             </div>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/3.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/cloture.svg" className="w-12 h-auto" />
               <p className={p}>
-                Soudures &<br />
-                Remplacements
+                Grilles de sécurité fixes &<br />
+                amovibles
               </p>
             </div>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/4.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/portail.svg" className="w-12 h-auto" />
               <p className={p}>
-                Escaliers &<br />
-                Rampes
+                Portails battants &<br />
+                coulissants
               </p>
             </div>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/5.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/cloture.svg" className="w-12 h-auto" />
               <p className={p}>
-                Portes coupe feu &<br />
-                Blindées
+                Clotûres &<br />
+                barrières
               </p>
             </div>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/1.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/vitrerie.svg" className="w-12 h-auto" />
               <p className={p}>
-                Portes coupe feu &<br />
-                Blindées
+                Vitrines &<br />
+                Verrières
               </p>
             </div>
             <PopUpWrapper />
@@ -236,54 +235,51 @@ export default function Page() {
         </header>
 
         <div className="min-h-fit h-2/3 py-8 flex items-center justify-center">
-          <div className="px-4 lg:px-24 flex flex-col gap-y-4 lg:grid grid-cols-1 grid-rows-4 lg:grid-cols-3 lg:grid-rows-4 lg:gap-y-16 justify-items-start w-full">
+          <div className="px-4 lg:px-24 flex flex-col gap-y-6 lg:grid grid-cols-1 grid-rows-4 lg:grid-cols-3 lg:grid-rows-4 lg:gap-y-16 justify-items-start w-full">
             <h3 className="font-extralight text-2xl lg:text-3xl mb-4 lg:mb-0">
-              Pour des constructions <br /> solides & esthétiques.
+              Pour des constructions <br /> solides, précises & esthétiques.
             </h3>
             <h3 className="text-xl lg:text-2xl font-extralight lg:col-span-2 leading-none mb-4 lg:mb-0">
               N'oubliez pas votre <br /> devis offert.
             </h3>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/1.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/escaliers.svg" className="w-12 h-auto" />
               <p className={p}>
-                Portes coupe feu &<br />
-                Blindées
+                Escaliers &
+                <br />
+                rampes
               </p>
             </div>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/2.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/cloture.svg" className="w-12 h-auto" />
               <p className={p}>
-                Maintenance &<br />
-                Entretien
+                Garde-corps &
+                <br />
+                balustrades
               </p>
             </div>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/3.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/cloture.svg" className="w-12 h-auto" />
+              <p className={p}>Abris métalliques</p>
+            </div>
+            <div className="flex flex-row items-center gap-8">
+              <img src="/pictogrammes/verriere.svg" className="w-12 h-auto" />
               <p className={p}>
-                Soudures &<br />
-                Remplacements
+                Pergolas &<br />
+                Auvents
               </p>
             </div>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/4.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/vitrerie.svg" className="w-12 h-auto" />
               <p className={p}>
-                Escaliers &<br />
-                Rampes
+                Verrières &
+                <br />
+                Cloisons
               </p>
             </div>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/5.svg" className="w-12 h-auto" />
-              <p className={p}>
-                Portes coupe feu &<br />
-                Blindées
-              </p>
-            </div>
-            <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/1.svg" className="w-12 h-auto" />
-              <p className={p}>
-                Portes coupe feu &<br />
-                Blindées
-              </p>
+              <img src="/pictogrammes/boite.svg" className="w-12 h-auto" />
+              <p className={p}>Boîtes aux lettres</p>
             </div>
             <PopUpWrapper />
           </div>
@@ -306,17 +302,17 @@ export default function Page() {
             className={`absolute inset-0 w-full h-full object-contain pointer-events-none opacity-50 mix-blend-overlay object-left`}
           />
           <div className="absolute bottom-0 pointer-events-none">
-            <h2 className="px-4 text-4xl lg:px-24 pb-4  lg:text-6xl font-extralight">
+            <h2 className="px-4 text-4xl lg:px-24 pb-4 lg:text-6xl font-extralight">
               Pourquoi NICASTRO SA ?
             </h2>
           </div>
         </header>
         <div className="min-h-fit h-2/3 py-8 flex items-center justify-center">
-          <div className="px-4 lg:px-24 flex flex-col gap-y-4 lg:grid grid-cols-3 grid-rows-4 lg:grid-rows-4 lg:gap-y-12 justify-items-start w-full">
-            <p className="text-md lg:text-3xl font-extralight mb-4 lg:mb-0 col-span-3">
+          <div className="px-4 lg:px-24 grid grid-cols-2 gap-y-4 lg:grid-cols-3 lg:gap-y-12 justify-items-start w-full">
+            <h3 className="font-extralight text-2xl lg:text-3xl mb-4 lg:mb-0 col-span-2 lg:col-span-3">
               Un gage de précision
-            </p>
-            <p className="text-md lg:text-lg font-extralight mb-4 lg:mb-0">
+            </h3>
+            <p className="text-md lg:text-lg font-extralight mb-4 lg:mb-0 col-span-2">
               <span className="font-medium">Esthétique préservée</span>
               <br />
               <span className="text-white/70 lg:text-md">
@@ -324,7 +320,7 @@ export default function Page() {
               </span>
             </p>
 
-            <p className="text-md lg:text-lg font-extralight mb-4 lg:mb-0">
+            <p className="text-md lg:text-lg font-extralight mb-4 lg:mb-0 col-span-2">
               <span className="font-medium">Sécurité accrue</span>
               <br />
               <span className="text-white/70 lg:text-md">
@@ -332,14 +328,14 @@ export default function Page() {
               </span>
             </p>
 
-            <p className="text-md lg:text-lg font-extralight mb-4 lg:mb-0">
+            <p className="text-md lg:text-lg font-extralight mb-4 lg:mb-0 col-span-2 lg:col-span-3">
               <span className="font-medium">Sur-mesure sans friction</span>
               <br />
               <span className="text-white/70 lg:text-md">
                 Mesures justes, pose nette, délais tenus.
               </span>
             </p>
-            <div className="flex flex-row items-center gap-8">
+            <div className="flex flex-row items-center gap-4 md:gap-8">
               <img src="/ge.svg" className="w-12 h-auto" />
               <p className={p}>
                 Artisans
@@ -347,17 +343,8 @@ export default function Page() {
                 Locaux
               </p>
             </div>
-            <p className="text-[#ffdd00] text-2xl font-extralight">
-              Depuis
-              <br />
-              1983
-            </p>
-            <p className="text-[#ffdd00] text-2xl font-extralight">
-              + 20'000
-              <br />
-              Interventions
-            </p>
-            <div className="flex flex-row items-center gap-8">
+
+            <div className="flex flex-row items-center gap-4 md:gap-8 my-4">
               <img src="/ch.svg" className="w-12 h-auto" />
               <p className={p}>
                 Qualité
@@ -365,9 +352,20 @@ export default function Page() {
                 Suisse
               </p>
             </div>
+            <p className="text-[#ffdd00] text-2xl font-extralight">
+              Depuis
+              <br />
+              1983
+            </p>
 
-            <div className="flex flex-row items-center gap-8">
-              <img src="/amsuisse.svg" className="w-18 h-auto" />
+            <p className="text-[#ffdd00] text-2xl font-extralight">
+              + 20'000
+              <br />
+              Interventions
+            </p>
+
+            <div className="flex flex-row items-center gap-4 md:gap-8 my-4">
+              <img src="/amsuisse.svg" className="w-12 md:w-18 h-auto" />
               <p className={p}>
                 Membre
                 <br />
@@ -375,20 +373,21 @@ export default function Page() {
               </p>
             </div>
 
-            <div className="flex flex-row items-center gap-8">
-              <img src="/formatrice.svg" className="w-14 h-auto" />
+            <div className="flex flex-row items-center gap-4 md:gap-8 my-4">
+              <img src="/formatrice.svg" className="w-12 md:w-14 h-auto" />
               <p className={p}>
                 Entreprise
                 <br />
                 Formatrice
               </p>
             </div>
-            <PopUpWrapper className="col-span-3" />
+            <PopUpWrapper className="col-span-2 lg:col-span-3" />
 
-            <LogoInfinitCarrousel className="col-span-3" />
+            <LogoInfinitCarrousel className="col-span-2 lg:col-span-3" />
           </div>
         </div>
       </section>
+
       <section className="flex flex-col gap-8 min-h-fit h-fit w-full text-white/90 px-4 lg:px-24 lg:my-16">
         <h2 className="text-4xl  pb-4  lg:text-6xl font-extralight">
           Finalement, les 5 étapes pour réaliser votre projet

@@ -5,8 +5,11 @@ import { yupResolver } from "@hookform/resolvers/yup";
 import { defaultSchema } from "./config.schema";
 import PhoneInput from "../PhoneInput/PhoneInput";
 import { useEffect, useRef } from "react";
+import { useRouter } from "next/navigation";
 
 export default function Form({ schema = defaultSchema }) {
+  const router = useRouter();
+  const URL = "/merci";
   const {
     register,
     reset,
@@ -27,6 +30,7 @@ export default function Form({ schema = defaultSchema }) {
   const onSubmit = (data) => {
     console.log("=== SUBMIT DATA ===");
     console.log(data);
+    router.push(URL);
     reset();
   };
 
