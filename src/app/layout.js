@@ -1,4 +1,6 @@
 import "./globals.css";
+import Footer from "@/components/Footer";
+import ContactOverlay from "@/components/ContactOverlay";
 
 export const metadata = {
   title: "NICASTRO SA",
@@ -8,7 +10,12 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="fr">
-      <body>{children}</body>
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <body>
+        {children}
+        <Footer />
+        <ContactOverlay />
+      </body>
     </html>
   );
 }
