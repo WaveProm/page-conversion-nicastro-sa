@@ -5,7 +5,7 @@ import { useState, useEffect, useRef } from "react";
 export default function ContactOverlay() {
   const [visible, setVisible] = useState(true);
   const timerRef = useRef(null);
-  const IDLE_MS = 100;
+  const IDLE_MS = 200;
 
   useEffect(() => {
     const onScroll = (e) => {
@@ -24,7 +24,7 @@ export default function ContactOverlay() {
   return (
     <a
       href="tel:+41227962209"
-      className={`fixed left-1/2 -translate-x-1/2 bottom-0 w-2/3 text-center md:bottom-5 z-10 text-sm font-medium text-black bg-white min-w-fit md:w-auto py-2 px-8 my-4 rounded-xl transition-opacity ${
+      className={`fixed left-1/2 -translate-x-1/2 bottom-0 w-[90%] text-center md:bottom-5 z-10 text-sm font-medium text-white bg-black/90 backdrop-md md:text-black md:bg-white min-w-fit md:w-auto py-2 px-8 my-4 rounded-xl transition-opacity ${
         visible ? "opacity-100" : "opacity-0"
       }`}
     >
