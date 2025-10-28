@@ -175,7 +175,7 @@ export default function Page() {
               </p>
             </div>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/cloture.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/grille.svg" className="w-12 h-auto" />
               <p className={p}>
                 Grilles de sécurité fixes &<br />
                 amovibles
@@ -197,10 +197,7 @@ export default function Page() {
             </div>
             <div className="flex flex-row items-center gap-8">
               <img src="/pictogrammes/vitrerie.svg" className="w-12 h-auto" />
-              <p className={p}>
-                Vitrines &<br />
-                Verrières
-              </p>
+              <p className={p}>Vitrines</p>
             </div>
             <PopUpWrapper />
           </div>
@@ -251,7 +248,7 @@ export default function Page() {
               </p>
             </div>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/cloture.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/grille.svg" className="w-12 h-auto" />
               <p className={p}>
                 Garde-corps &
                 <br />
@@ -259,7 +256,7 @@ export default function Page() {
               </p>
             </div>
             <div className="flex flex-row items-center gap-8">
-              <img src="/pictogrammes/cloture.svg" className="w-12 h-auto" />
+              <img src="/pictogrammes/abri.svg" className="w-12 h-auto" />
               <p className={p}>Abris métalliques</p>
             </div>
             <div className="flex flex-row items-center gap-8">

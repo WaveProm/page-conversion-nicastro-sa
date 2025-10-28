@@ -24,12 +24,11 @@ export default function ContactOverlay() {
   return (
     <a
       href="tel:+41227962209"
-      className={`fixed left-1/2 -translate-x-1/2 bottom-0 w-[90%] text-center md:bottom-5 z-10 text-sm font-medium text-white bg-black/90 backdrop-md md:text-black md:bg-white min-w-fit md:w-auto py-2 px-8 my-4 rounded-xl transition-opacity ${
+      className={`fixed left-1/2 -translate-x-1/2 bottom-0 w-[90%] text-center md:bottom-5 z-10 text-sm font-light text-[#ffdd00] bg-neutral-950 backdrop-md min-w-fit md:w-auto py-2 px-8 my-4 rounded-xl transition-opacity ${
         visible ? "opacity-100" : "opacity-0"
       }`}
     >
-      Des questions ? 📞{" "}
-      <span className="text-blue-600 underline">+41 22 796 22 09</span>
+      Des questions ? 📞 +41 22 796 22 09
     </a>
   );
 }
