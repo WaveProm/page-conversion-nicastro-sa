@@ -2,13 +2,13 @@
 
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
+import Form from "@/lib/next-js-form/ReactForm/Form";
 
-export default function SharePopUp({ open = false, onClose }) {
+export default function PopUpForm({ open = false, onClose }) {
   const portalRef = useRef(null);
   const [entered, setEntered] = useState(false);
   const scrollYRef = useRef(0);
 
-  // portal dans <body>
   useEffect(() => {
     const el = document.createElement("div");
     el.setAttribute("data-share-portal", "");
@@ -72,42 +72,32 @@ export default function SharePopUp({ open = false, onClose }) {
       <button
         type="button"
         onClick={onClose}
-        className={`absolute inset-0 bg-black/40 transition-opacity duration-150 ${
+        className={`absolute inset-0 bg-neutral-900/90 transition-opacity duration-150 ${
           entered ? "opacity-100" : "opacity-0"
         }`}
       />
       <div
         className={`
-          absolute bg-white rounded-t-2xl p-4 
-          w-full bottom-0 h-[280px]
+          absolute bg-neutral-950 border-l border-t border-r border-white/15 rounded-t-2xl p-4 py-8
+          w-full bottom-0 h-fit
           will-change-transform
-          lg:max-w-3xl lg:left-1/2 lg:-translate-x-1/2 
+          lg:max-w-3xl lg:left-1/2 lg:-translate-x-1/2
           transition-transform duration-150 ease-out
           ${entered ? "translate-y-0" : "translate-y-full"}
         `}
       >
-        <h2 className=" text-gray-600 text-2xl mb-2">Partager via</h2>
+        <h2 className=" text-white font-extralight text-2xl my-4 px-2">
+          Rapide & Sans Engagement
+        </h2>
         <button
           type="button"
           onClick={onClose}
-          className="text-xs text-red-700 border border-red-800 absolute top-0 right-0 m-4 px-2 py-1 rounded-sm"
+          className="text-xs text-white/70 border border-white/30 absolute top-0 right-0 mx-4 mt-6 px-2 py-1 rounded-sm"
         >
           Fermer
         </button>
 
-        <div className="flex flex-row gap-2 items-start">
-          <button type="button" className="text-gray-600 text-left">
-            WhatsApp
-          </button>
-          <span className="text-gray-600">|</span>
-          <button type="button" className="text-gray-600 text-left">
-            Mail
-          </button>
-          <span className="text-gray-600">|</span>
-          <button type="button" className="text-gray-600 text-left">
-            LinkedIn
-          </button>
-        </div>
+        <Form />
       </div>
     </div>,
     portalRef.current

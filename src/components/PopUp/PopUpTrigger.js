@@ -1,4 +1,4 @@
-export default function ShareTrigger({ onClick }) {
+export default function PopUpTrigger({ onClick }) {
   return (
     <button
       className="text-medium text-black text-underline bg-white min-w-fit w-auto py-2 px-12 my-4 rounded-2xl"

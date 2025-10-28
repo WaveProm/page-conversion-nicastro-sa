@@ -30,47 +30,30 @@ export default function Form({ schema = defaultSchema }) {
     reset();
   };
 
-  // Auto-grow 1 → 3 lignes
   const textRef = useRef(null);
   const autoGrow = () => {
     const el = textRef.current;
     if (!el) return;
     el.style.height = "auto";
     const lh = parseFloat(getComputedStyle(el).lineHeight) || 20;
-    const max = lh * 3; // max 3 lignes
+    const max = lh * 3;
     const h = Math.min(el.scrollHeight, max);
     el.style.height = h + "px";
     el.style.overflowY = el.scrollHeight > max ? "auto" : "hidden";
   };
 
   useEffect(() => {
-    // initial: ajuste si defaultValues.text non vide
     autoGrow();
   }, []);
 
   return (
-    <div
-      className="
-        w-full md:w-fit bg-black
-        border border-white/20 rounded-2xl
-        max-w-[540px]
-        group
-      "
-    >
+    <div className="w-full md:w-fit bg-black border border-white/20 rounded-2xl max-w-[540px] group">
       <p className="text-white font-medium text-md md:text-xl py-2.5 px-4">
         Je veux mon <span className="text-green-500">devis offert.</span>
       </p>
 
       <form
-        className="
-          flex flex-col
-          [&_input]:bg-transparent
-          [&_input]:text-sm
-          [&_input]:caret-white
-          [&_label]:text-sm
-          [&_input]:py-1.5
-          [&_input]:w-full
-        "
+        className="flex flex-col [&_input]:bg-transparent [&_input]:text-sm [&_input]:caret-white [&_label]:text-sm [&_input]:py-1.5 [&_input]:w-full"
         onSubmit={handleSubmit(onSubmit)}
       >
         <div className="w-auto mx-1 max-w-[540px] md:w-[480px] py-2 px-2 md:mx-1 my-1 rounded-2xl border-t border-white/15">
@@ -166,13 +149,8 @@ export default function Form({ schema = defaultSchema }) {
         </div>
 
         <button
-          className="
-              text-black text-sm font-medium rounded-b-xl
-              px-4 py-2 bg-white
-              transition-colors duration-200
-              group-focus-within:bg-green-500 group-focus-within:text-white
-            "
           type="submit"
+          className="text-black text-sm font-medium rounded-b-xl px-4 py-2 bg-white transition-colors duration-200 group-focus-within:bg-green-500 group-focus-within:text-white"
         >
           Je prend contact
         </button>

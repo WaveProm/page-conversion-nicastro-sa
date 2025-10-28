@@ -1,6 +1,6 @@
 import Hero from "@/components/Hero";
 import LogoInfinitCarrousel from "@/components/logoInfinitCarrousel";
-import ShareDemo from "@/components/SharingConfig/ShareDemo";
+import PopUpWrapper from "@/components/PopUp/PopUpWrapper";
 import Form from "@/lib/next-js-form/ReactForm/Form";
 
 export default function Page() {
@@ -11,6 +11,7 @@ export default function Page() {
         src="output.mp4"
         patternSrc="/pattern.svg"
         patternClass="opacity-50 mix-blend-overlay backdrop-saturate-120"
+        playsInline
       >
         <h1 className="text-white text-6xl font-extralight">
           Serrurerie & Construction Métallique
@@ -36,7 +37,7 @@ export default function Page() {
             Nous vous dépannons rapidement.
           </p>
           <a
-            href="tel:0761234567"
+            href="tel:+41227962209"
             className="text-center text-sm text-white bg-red-600/60 rounded-b-xl px-4 py-2 border border-red-600/25"
           >
             J'appel le +41 22 796 22 09
@@ -70,18 +71,7 @@ export default function Page() {
           </div>
         </header>
         <div className="min-h-fit h-2/3 py-8 flex items-center justify-center">
-          <div
-            className="
-                px-4 lg:px-24
-                flex flex-col gap-y-4
-                lg:grid
-                grid-cols-1
-                grid-rows-4
-                lg:grid-cols-3 
-                lg:grid-rows-4 
-                lg:gap-y-16 
-                justify-items-start w-full"
-          >
+          <div className="px-4 lg:px-24 flex flex-col gap-y-4 lg:grid grid-cols-1 grid-rows-4 lg:grid-cols-3 lg:grid-rows-4 lg:gap-y-16 justify-items-start w-full">
             <h3 className="font-extralight text-2xl lg:text-3xl mb-4 lg:mb-0">
               Pour des constructions <br /> solides & esthétiques.
             </h3>
@@ -130,7 +120,7 @@ export default function Page() {
                 Blindées
               </p>
             </div>
-            <ShareDemo />
+            <PopUpWrapper />
           </div>
         </div>
       </section>
@@ -142,7 +132,6 @@ export default function Page() {
             alt="Ouvrage de construction métallique"
             className="h-full w-full object-cover object-top-right"
           />
-          {/* Overlay */}
           <div className="absolute inset-0 bg-black/75" aria-hidden="true" />
           <img
             src="/pattern.svg"
@@ -164,18 +153,7 @@ export default function Page() {
           </div>
         </header>
         <div className="min-h-fit h-2/3 py-8 flex items-center justify-center">
-          <div
-            className="
-                px-4 lg:px-24
-                flex flex-col gap-y-4
-                lg:grid
-                grid-cols-1
-                grid-rows-4
-                lg:grid-cols-3 
-                lg:grid-rows-4 
-                lg:gap-y-16 
-                justify-items-start w-full"
-          >
+          <div className="px-4 lg:px-24 flex flex-col gap-y-4 lg:grid grid-cols-1 grid-rows-4 lg:grid-cols-3 lg:grid-rows-4 lg:gap-y-16 justify-items-start w-full">
             <h3 className="font-extralight text-2xl lg:text-3xl mb-4 lg:mb-0">
               Pour des constructions <br /> solides & esthétiques.
             </h3>
@@ -225,7 +203,7 @@ export default function Page() {
                 Blindées
               </p>
             </div>
-            <ShareDemo />
+            <PopUpWrapper />
           </div>
         </div>
       </section>
@@ -258,18 +236,7 @@ export default function Page() {
         </header>
 
         <div className="min-h-fit h-2/3 py-8 flex items-center justify-center">
-          <div
-            className="
-                px-4 lg:px-24
-                flex flex-col gap-y-4
-                lg:grid
-                grid-cols-1
-                grid-rows-4
-                lg:grid-cols-3 
-                lg:grid-rows-4 
-                lg:gap-y-16 
-                justify-items-start w-full"
-          >
+          <div className="px-4 lg:px-24 flex flex-col gap-y-4 lg:grid grid-cols-1 grid-rows-4 lg:grid-cols-3 lg:grid-rows-4 lg:gap-y-16 justify-items-start w-full">
             <h3 className="font-extralight text-2xl lg:text-3xl mb-4 lg:mb-0">
               Pour des constructions <br /> solides & esthétiques.
             </h3>
@@ -318,7 +285,7 @@ export default function Page() {
                 Blindées
               </p>
             </div>
-            <ShareDemo />
+            <PopUpWrapper />
           </div>
         </div>
       </section>
@@ -345,17 +312,7 @@ export default function Page() {
           </div>
         </header>
         <div className="min-h-fit h-2/3 py-8 flex items-center justify-center">
-          <div
-            className="
-                px-4 lg:px-24
-                flex flex-col gap-y-4
-                lg:grid
-                grid-cols-3
-                grid-rows-4
-                lg:grid-rows-4 
-                lg:gap-y-12 
-                justify-items-start w-full"
-          >
+          <div className="px-4 lg:px-24 flex flex-col gap-y-4 lg:grid grid-cols-3 grid-rows-4 lg:grid-rows-4 lg:gap-y-12 justify-items-start w-full">
             <p className="text-md lg:text-3xl font-extralight mb-4 lg:mb-0 col-span-3">
               Un gage de précision
             </p>
@@ -426,7 +383,7 @@ export default function Page() {
                 Formatrice
               </p>
             </div>
-            <ShareDemo className="col-span-3" />
+            <PopUpWrapper className="col-span-3" />
 
             <LogoInfinitCarrousel className="col-span-3" />
           </div>
@@ -473,7 +430,7 @@ export default function Page() {
             Vous profitez de constructions durables, sécurisées et esthétiques.
           </p>
         </div>
-        <ShareDemo />
+        <PopUpWrapper />
       </section>
     </main>
   );

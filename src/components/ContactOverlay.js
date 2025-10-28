@@ -23,19 +23,13 @@ export default function ContactOverlay() {
 
   return (
     <a
-      className={`
-        fixed 
-        left-1/2 -translate-x-1/2 
-        bottom-5 z-10 
-        text-sm font-medium text-black
-      bg-white min-w-fit w-auto py-2 px-8 my-4 rounded-xl
-      transition-opacity
-        ${visible ? "opacity-100" : "opacity-0"}`}
+      href="tel:+41227962209"
+      className={`fixed left-1/2 -translate-x-1/2 bottom-0 w-2/3 text-center md:bottom-5 z-10 text-sm font-medium text-black bg-white min-w-fit md:w-auto py-2 px-8 my-4 rounded-xl transition-opacity ${
+        visible ? "opacity-100" : "opacity-0"
+      }`}
     >
       Des questions ? 📞{" "}
-      <span href="tel:+41227962209" className="text-blue-600 underline">
-        +41 22 796 22 09
-      </span>
+      <span className="text-blue-600 underline">+41 22 796 22 09</span>
     </a>
   );
 }
