@@ -13,10 +13,10 @@ export default function Page() {
         patternClass="opacity-50 mix-blend-overlay backdrop-saturate-120"
         playsInline
       >
-        <h1 className="text-white text-6xl font-extralight">
+        <h1 className="text-white text-4xl md:text-6xl font-extralight">
           Serrurerie & Construction Métallique
         </h1>
-        <h1 className="text-white  text-3xl md:text-4xl font-extralight">
+        <h1 className="text-white text-2xl md:text-4xl font-extralight">
           Durable | Précis | Sécurisé | Rapide | Esthétique
         </h1>
         <div className="flex flex-row gap-4 pb-4">

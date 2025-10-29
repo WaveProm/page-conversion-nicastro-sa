@@ -46,7 +46,7 @@ export default function Hero({
         <img src="ge.svg" className="h-20 md:h-[90px] w-auto opacity-85" />
       </div>
 
-      <div className="absolute inset-0 flex items-end md:items-center justify-start">
+      <div className="pb-32 absolute inset-0 flex items-end md:items-center justify-start">
         <div className="py-3 flex flex-col gap-4 px-3 md:px-18 lg:max-w-3/4 relative z-10">
           {children}
         </div>
