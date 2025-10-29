@@ -3,15 +3,17 @@
 import { useState, useEffect, useRef } from "react";
 
 export default function ContactOverlay() {
-  const [visible, setVisible] = useState(true);
+  const [visible, setVisible] = useState(false);
   const timerRef = useRef(null);
   const IDLE_MS = 200;
 
   useEffect(() => {
-    const onScroll = (e) => {
+    const onScroll = () => {
       setVisible(false);
       clearTimeout(timerRef.current);
-      timerRef.current = setTimeout(() => setVisible(true), IDLE_MS);
+      timerRef.current = setTimeout(() => {
+        setVisible(true);
+      }, IDLE_MS);
     };
 
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -28,7 +30,7 @@ export default function ContactOverlay() {
         visible ? "opacity-100" : "opacity-0"
       }`}
     >
-      Des questions ? 📞 +41 22 796 22 09
+      Des questions ? +41 22 796 22 09
     </a>
   );
 }
