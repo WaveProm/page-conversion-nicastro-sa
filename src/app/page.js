@@ -8,7 +8,7 @@ export default function Page() {
   return (
     <main>
       <Hero
-        src="hero.mp4"
+        src="hero.webm"
         patternSrc="/pattern.svg"
         patternClass="opacity-50 mix-blend-overlay backdrop-saturate-120"
         playsInline
