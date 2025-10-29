@@ -8,7 +8,7 @@ export default function Page() {
   return (
     <main>
       <Hero
-        src="output.mp4"
+        src="hero.mp4"
         patternSrc="/pattern.svg"
         patternClass="opacity-50 mix-blend-overlay backdrop-saturate-120"
         playsInline
@@ -390,7 +390,7 @@ export default function Page() {
           Finalement, les 5 étapes pour réaliser votre projet
         </h2>
         <div className="flex flex-row items-center gap-8">
-          <img src="/pictogrammes/n1.svg" className="w-12 h-auto" />
+          <img src="/pictogrammes/n1.svg" className="w-10 md:w-12 h-auto" />
           <p className={p}>
             Contactez-nous par formulaire ou au{" "}
             <a href="tel:+41227962209" className="text-[#ffdd00] underline">
@@ -400,28 +400,28 @@ export default function Page() {
           </p>
         </div>
         <div className="flex flex-row items-center gap-8">
-          <img src="/pictogrammes/n2.svg" className="w-12 h-auto" />
+          <img src="/pictogrammes/n2.svg" className="w-10 md:w-12 h-auto" />
           <p className={p}>
             Nous concevons et planifions votre projet sur mesure dans les
             moindres détails.
           </p>
         </div>
         <div className="flex flex-row items-center gap-8">
-          <img src="/pictogrammes/n3.svg" className="w-12 h-auto" />
+          <img src="/pictogrammes/n3.svg" className="w-10 md:w-12 h-auto" />
           <p className={p}>
             Nous fabriquons vos réalisations avec les meilleurs matériaux et
             méthodes.
           </p>
         </div>
         <div className="flex flex-row items-center gap-8">
-          <img src="/pictogrammes/n4.svg" className="w-12 h-auto" />
+          <img src="/pictogrammes/n4.svg" className="w-10 md:w-12 h-auto" />
           <p className={p}>
             Nous installons avec précision dans le plus grand respect de votre
             propriété.
           </p>
         </div>
         <div className="flex flex-row items-center gap-8">
-          <img src="/pictogrammes/n5.svg" className="w-12 h-auto" />
+          <img src="/pictogrammes/n5.svg" className="w-10 md:w-12 h-auto" />
           <p className={p}>
             Vous profitez de constructions durables, sécurisées et esthétiques.
           </p>

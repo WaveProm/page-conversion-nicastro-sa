@@ -1,4 +1,21 @@
 export default function Page() {
+  const client = {
+    forme_juridique: "Société anonyme inscrite au registre du commerce",
+    nom_de_l_entreprise: "DN NICASTRO SA",
+    IDE: "CHE-112.454.265",
+    siege_social: "Chemin De-Maisonneuve 10, 1214 Vernier (GE), Suisse",
+    tel: "+41 22 797 47 35",
+    email: "info@nicastrosa.ch",
+    URL: "nicastrosa.ch",
+  };
+
+  const infrastructure = {
+    dns: "Infomaniak Network SA",
+    host: "Vercel Inc.",
+  };
+
+  const maj = "28 octobre 2025";
+
   return (
     <section className="flex flex-col gap-12 bg-black text-white min-h-screen py-16 px-4 lg:px-24">
       <header className="max-w-4xl">
@@ -6,70 +23,82 @@ export default function Page() {
           Mentions légales et Politique de confidentialité
         </h1>
         <p className="text-sm text-neutral-400 mt-4">
-          Dernière mise à jour : 28 octobre 2025
+          Dernière mise à jour : {maj}
         </p>
       </header>
 
-      <main className="max-w-4xl text-neutral-100 leading-relaxed space-y-16">
+      <main className="max-w-4xl text-neutral-100 leading-none space-y-16">
         {/* Mentions légales */}
         <section className="space-y-8">
-          <h2 className="text-2xl font-light border-b border-neutral-700 pb-2">
+          <h2 className="text-2xl font-light border-b border-white/20 pb-2">
             1. Mentions légales
           </h2>
 
           <div className="space-y-6 text-neutral-200 text-sm leading-relaxed">
+            {/* 1.1 */}
             <div>
               <h3 className="text-lg font-light text-white">
-                1.1 Éditeur du site
+                1.1 Éditeur et exploitant du site
               </h3>
               <p>
                 Le site{" "}
-                <span className="text-white font-medium">nicastrosa.ch</span>{" "}
-                est édité par :
+                <span className="text-white font-medium">{client.URL}</span> est
+                exploité, administré et mis à disposition par :
               </p>
               <p className="mt-2">
-                <span className="text-white font-medium">DN NICASTRO SA</span>
+                <span className="text-white font-medium">WaveProm</span>
                 <br />
-                Société anonyme inscrite au registre du commerce
+                Exploitant technique et responsable opérationnel du site
                 <br />
-                IDE : CHE-112.454.265
-                <br />
-                Siège social : Chemin De-Maisonneuve 10, 1214 Vernier (GE),
-                Suisse
-                <br />
-                Tél. : +41 22 797 47 35
-                <br />
-                Email : info@nicastrosa.ch
+                Email de contact : info@waveprom.com
+              </p>
+              <p className="mt-4">
+                WaveProm est responsable de l’infrastructure applicative, de
+                l’administration du site, de la gestion du formulaire de contact
+                et du traitement initial des demandes reçues via le site.
               </p>
             </div>
 
+            {/* 1.2 */}
             <div>
               <h3 className="text-lg font-light text-white">
-                1.2 Direction du contenu
+                1.2 Société présentée sur le site
               </h3>
-              <p>Le contenu du site est fourni par DN NICASTRO SA.</p>
+              <p>Le site présente les services de :</p>
               <p className="mt-2">
-                La gestion, la mise à jour et la maintenance technique du site
-                peuvent être réalisées par des prestataires externes mandatés
-                par DN NICASTRO SA.
+                <span className="text-white font-medium">
+                  {client.nom_de_l_entreprise}
+                </span>
+                <br />
+                {client.forme_juridique}
+                <br />
+                IDE : {client.IDE}
+                <br />
+                Siège social : {client.siege_social}
+                <br />
+                Tél. : {client.tel}
+                <br />
+                Email : {client.email}
               </p>
               <p className="mt-2">
-                Pour toute question, contactez directement DN NICASTRO SA à
-                l’adresse mentionnée ci-dessus.
+                Les informations descriptives (textes, informations métier,
+                visuels relatifs à DN NICASTRO SA) sont fournies par DN NICASTRO
+                SA.
               </p>
             </div>
 
+            {/* 1.3 */}
             <div>
               <h3 className="text-lg font-light text-white">
                 1.3 Hébergement et nom de domaine
               </h3>
               <p>
-                Le nom de domaine nicastrosa.ch est géré par Infomaniak Network
-                SA (Suisse).
+                Le nom de domaine {client.URL} est géré par {infrastructure.dns}{" "}
+                (Suisse).
               </p>
               <p className="mt-2">
                 Le site (infrastructure applicative et diffusion du contenu web)
-                est hébergé par Vercel Inc.
+                est hébergé sur l’infrastructure de {infrastructure.host}
               </p>
               <p className="mt-2">
                 Des mesures raisonnables de sécurité sont mises en place pour
@@ -77,6 +106,7 @@ export default function Page() {
               </p>
             </div>
 
+            {/* 1.4 */}
             <div>
               <h3 className="text-lg font-light text-white">
                 1.4 Propriété intellectuelle
@@ -94,40 +124,43 @@ export default function Page() {
               </p>
             </div>
 
+            {/* 1.5 */}
             <div>
               <h3 className="text-lg font-light text-white">
                 1.5 Limitation de responsabilité
               </h3>
               <p>
                 Les informations publiées sur ce site ont une vocation purement
-                informative. DN NICASTRO SA met tout en œuvre pour en assurer
-                l’exactitude mais ne peut garantir l’absence totale d’erreurs,
-                d’omissions ou de mises à jour tardives.
+                informative. DN NICASTRO SA et WaveProm mettent tout en œuvre
+                pour en assurer l’exactitude mais ne peuvent garantir l’absence
+                totale d’erreurs, d’omissions ou de mises à jour tardives.
               </p>
               <p className="mt-2">
                 L’utilisation du site se fait sous votre seule responsabilité.
-                DN NICASTRO SA ne pourra être tenue responsable de tout dommage
-                direct ou indirect lié à l’accès au site, à son utilisation ou à
-                son indisponibilité.
+                Ni DN NICASTRO SA ni WaveProm ne pourront être tenues
+                responsables de tout dommage direct ou indirect lié à l’accès au
+                site, à son utilisation ou à son indisponibilité.
               </p>
             </div>
 
+            {/* 1.6 */}
             <div>
               <h3 className="text-lg font-light text-white">
                 1.6 Liens externes
               </h3>
               <p>
                 Le site peut contenir des liens vers des sites tiers. Ces sites
-                sont entièrement indépendants de DN NICASTRO SA.
+                sont entièrement indépendants de DN NICASTRO SA et de WaveProm.
               </p>
               <p className="mt-2">
-                DN NICASTRO SA n’exerce aucun contrôle sur leur contenu, leurs
-                pratiques ou leurs politiques de confidentialité et décline
-                toute responsabilité à ce titre. L’accès à ces sites tiers se
-                fait sous votre propre responsabilité.
+                Ni DN NICASTRO SA ni WaveProm n’exercent de contrôle sur leur
+                contenu, leurs pratiques ou leurs politiques de confidentialité
+                et déclinent toute responsabilité à ce titre. L’accès à ces
+                sites tiers se fait sous votre propre responsabilité.
               </p>
             </div>
 
+            {/* 1.7 */}
             <div>
               <h3 className="text-lg font-light text-white">
                 1.7 Droit applicable et for
@@ -146,11 +179,12 @@ export default function Page() {
 
         {/* Politique de confidentialité */}
         <section className="space-y-8">
-          <h2 className="text-2xl font-light border-b border-neutral-700 pb-2">
+          <h2 className="text-2xl font-light border-b border-white/20 pb-2">
             2. Politique de confidentialité (LPD Suisse)
           </h2>
 
           <div className="space-y-6 text-neutral-200 text-sm leading-relaxed">
+            {/* 2.1 */}
             <div>
               <h3 className="text-lg font-light text-white">
                 2.1 Responsable du traitement
@@ -160,23 +194,24 @@ export default function Page() {
                 la Loi fédérale sur la protection des données (LPD) est :
               </p>
               <p className="mt-2">
-                DN NICASTRO SA
+                <span className="text-white font-medium">WaveProm</span>
                 <br />
-                Chemin De-Maisonneuve 10
+                Responsable opérationnel du site {client.URL}
                 <br />
-                1214 Vernier (GE), Suisse
-                <br />
-                Email : info@nicastrosa.ch
-                <br />
-                Tél. : +41 22 797 47 35
+                Email : info@waveprom.com
               </p>
               <p className="mt-2">
-                Toute demande relative à vos données personnelles doit être
-                adressée directement à DN NICASTRO SA via les coordonnées
-                ci-dessus.
+                WaveProm gère la réception et le traitement initial des
+                informations envoyées via le formulaire de contact.
+              </p>
+              <p className="mt-2">
+                {client.nom_de_l_entreprise} reste la société dont les services
+                sont présentés sur le site. Les demandes liées à son activité
+                peuvent lui être adressées directement via {client.email}.
               </p>
             </div>
 
+            {/* 2.2 */}
             <div>
               <h3 className="text-lg font-light text-white">
                 2.2 Données que nous collectons
@@ -188,7 +223,7 @@ export default function Page() {
               </p>
               <p className="mt-2">
                 Les seules données personnelles susceptibles d’être traitées
-                sont celles que vous nous transmettez volontairement via le
+                sont celles que vous transmettez volontairement via le
                 formulaire de contact pour demander à être rappelé, par exemple
                 :
               </p>
@@ -204,6 +239,7 @@ export default function Page() {
               </p>
             </div>
 
+            {/* 2.3 */}
             <div>
               <h3 className="text-lg font-light text-white">
                 2.3 Finalité du traitement
@@ -222,6 +258,7 @@ export default function Page() {
               </p>
             </div>
 
+            {/* 2.4 */}
             <div>
               <h3 className="text-lg font-light text-white">2.4 Base légale</h3>
               <p>
@@ -232,6 +269,7 @@ export default function Page() {
               </p>
             </div>
 
+            {/* 2.5 */}
             <div>
               <h3 className="text-lg font-light text-white">
                 2.5 Destinataires des données
@@ -240,14 +278,23 @@ export default function Page() {
                 Vos données ne sont ni vendues, ni louées, ni transmises à des
                 tiers à des fins commerciales.
               </p>
+              <p className="mt-2">L’accès aux données est limité :</p>
+              <ul className="list-disc list-inside mt-2 space-y-1">
+                <li>
+                  À WaveProm, dans le cadre de la gestion du site et du
+                  traitement initial de votre demande
+                </li>
+                <li>
+                  À {client.nom_de_l_entreprise}, lorsque cela est nécessaire
+                  afin de vous recontacter au sujet de ses services
+                </li>
+              </ul>
               <p className="mt-2">
-                L’accès aux données est limité aux personnes habilitées au sein
-                de DN NICASTRO SA, ainsi qu’aux prestataires mandatés lorsque
-                cela est strictement nécessaire au traitement de votre demande
-                (par exemple, prise de contact).
+                Aucun autre transfert n’est effectué sans votre accord.
               </p>
             </div>
 
+            {/* 2.6 */}
             <div>
               <h3 className="text-lg font-light text-white">
                 2.6 Durée de conservation
@@ -255,24 +302,27 @@ export default function Page() {
               <p>
                 Les données envoyées via le formulaire de contact ne sont
                 conservées que le temps nécessaire pour vous rappeler, répondre
-                à votre demande ou assurer un suivi direct.
+                à votre demande ou assurer un suivi direct, pour une durée
+                maximale de 13 mois.
               </p>
               <p className="mt-2">
-                Elles ne sont pas stockées dans une base de marketing et ne sont
-                pas intégrées à des listes de diffusion automatiques.
+                Elles ne sont pas intégrées à des listes de diffusion
+                automatiques.
               </p>
             </div>
 
+            {/* 2.7 */}
             <div>
               <h3 className="text-lg font-light text-white">
                 2.7 Sécurité et hébergement
               </h3>
-              <p>Le nom de domaine nicastrosa.ch est géré en Suisse.</p>
+              <p>Le nom de domaine {client.URL} est géré en Suisse.</p>
               <p className="mt-2">
-                Le site lui-même est hébergé sur l’infrastructure de Vercel. Des
-                mesures techniques et organisationnelles raisonnables sont mises
-                en place pour protéger vos données personnelles contre l’accès
-                non autorisé, la perte ou l’utilisation abusive.
+                Le site lui-même est diffusé via l’infrastructure de{" "}
+                {infrastructure.host}. Des mesures techniques et
+                organisationnelles raisonnables sont mises en place pour
+                protéger vos données personnelles contre l’accès non autorisé,
+                la perte ou l’utilisation abusive.
               </p>
               <p className="mt-2">
                 Nous rappelons toutefois qu’aucune transmission de données par
@@ -281,6 +331,7 @@ export default function Page() {
               </p>
             </div>
 
+            {/* 2.8 */}
             <div>
               <h3 className="text-lg font-light text-white">2.8 Vos droits</h3>
               <p>
@@ -302,7 +353,7 @@ export default function Page() {
                 </li>
               </ul>
               <p className="mt-2">
-                Pour exercer ces droits, écrivez à : info@nicastrosa.ch
+                Pour exercer ces droits, écrivez à : info@waveprom.com
               </p>
               <p className="mt-2">
                 Nous pouvons être amenés à vérifier votre identité avant de
@@ -310,6 +361,7 @@ export default function Page() {
               </p>
             </div>
 
+            {/* 2.9 */}
             <div>
               <h3 className="text-lg font-light text-white">
                 2.9 Cookies, analytics et technologies de suivi
@@ -326,8 +378,7 @@ export default function Page() {
               <p className="mt-2">
                 Le site peut toutefois être indexé par les services de moteurs
                 de recherche (par exemple via Google Search Console) dans le but
-                exclusif d’assurer la présence et la visibilité du site dans les
-                résultats de recherche.
+                exclusif d’assurer sa présence dans les résultats de recherche.
               </p>
               <p className="mt-2">
                 Comme tout site web, le serveur ou l’infrastructure
@@ -339,6 +390,7 @@ export default function Page() {
               </p>
             </div>
 
+            {/* 2.10 */}
             <div>
               <h3 className="text-lg font-light text-white">
                 2.10 Liens vers d’autres sites
@@ -355,6 +407,7 @@ export default function Page() {
               </p>
             </div>
 
+            {/* 2.11 */}
             <div>
               <h3 className="text-lg font-light text-white">
                 2.11 Évolutions de la présente politique
@@ -375,18 +428,27 @@ export default function Page() {
         {/* Contact footer */}
         <section className="space-y-4 border-t border-neutral-800 pt-8 text-neutral-400 text-xs leading-relaxed">
           <p>
-            Pour toute question légale ou relative à la protection des données :
+            Pour toute question légale ou relative à la protection des données
+            (accès, rectification, suppression) :
+          </p>
+
+          <p className="text-neutral-200">
+            WaveProm
+            <br />
+            Email : info@waveprom.com
+          </p>
+
+          <p className="text-neutral-400 pt-6">
+            Pour toute question liée aux services décrits sur ce site :
           </p>
           <p className="text-neutral-200">
-            DN NICASTRO SA
+            {client.nom_de_l_entreprise}
             <br />
-            Chemin De-Maisonneuve 10
+            {client.siege_social}
             <br />
-            1214 Vernier (GE), Suisse
+            Tél. : {client.tel}
             <br />
-            Tél. : +41 22 797 47 35
-            <br />
-            Email : info@nicastrosa.ch
+            Email : {client.email}
           </p>
         </section>
       </main>
