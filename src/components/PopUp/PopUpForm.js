@@ -86,13 +86,23 @@ export default function PopUpForm({ open = false, onClose }) {
           ${entered ? "translate-y-0" : "translate-y-full"}
         `}
       >
-        <h2 className=" text-white font-extralight text-2xl my-4 px-2">
+        <h2 className=" text-white font-extralight text-2xl mt-4 px-2">
           Rapide & Sans Engagement
         </h2>
+        <div className="flex flex-row gap-6 px-2 mb-4 mt-2">
+          <p className="text-[#ffdd00]/45 text-md font-extralight">
+            Depuis 1983
+          </p>
+
+          <p className="text-[#ffdd00]/45 text-md font-extralight">
+            + 20'000 Interventions
+          </p>
+        </div>
+
         <button
           type="button"
           onClick={onClose}
-          className="text-xs text-white/70 border border-white/30 absolute top-0 right-0 mx-4 mt-6 px-2 py-1 rounded-sm"
+          className="text-xs text-white/70 border border-white/30 absolute top-0 right-0 mx-4 mt-4 px-2 py-1 rounded-sm"
         >
           Fermer
         </button>

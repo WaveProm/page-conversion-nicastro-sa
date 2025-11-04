@@ -50,7 +50,7 @@ select:-webkit-autofill:focus {
 }
 
 .logo-track {
-  animation: scroll 35s linear infinite;
+  animation: scroll 45s linear infinite;
 }
 @keyframes scroll {
   from {

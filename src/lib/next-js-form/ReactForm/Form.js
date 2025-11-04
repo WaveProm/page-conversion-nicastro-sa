@@ -27,9 +27,27 @@ export default function Form({ schema = defaultSchema }) {
     },
   });
 
-  const onSubmit = (data) => {
-    console.log("=== SUBMIT DATA ===");
-    console.log(data);
+  const onSubmit = async (values) => {
+    console.log("[PAYLOAD]");
+
+    console.log(values);
+    const res = await fetch("/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        fields: {
+          name: values.name,
+          email: values.email,
+          phone: values.phone,
+          text: values.text,
+        },
+      }),
+    });
+    if (!res.ok) {
+      const payload = await res.json().catch(() => ({}));
+      console.log("Bad request", res.status, payload);
+      return;
+    }
     router.push(URL);
     reset();
   };

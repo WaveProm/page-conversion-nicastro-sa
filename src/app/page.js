@@ -8,7 +8,7 @@ export default function Page() {
   return (
     <main>
       <Hero
-        src="hero.webm"
+        src="hero.mp4"
         patternSrc="/pattern.svg"
         patternClass="opacity-50 mix-blend-overlay backdrop-saturate-120"
         playsInline
@@ -50,7 +50,7 @@ export default function Page() {
       <section className="h-fit min-h-fit lg:h-screen w-full bg-black text-white/90">
         <header className="relative min-h-[300px] h-1/3 w-full">
           <img
-            src="/rust.png"
+            src="/headers/rust.avif"
             alt="Ouvrage de construction métallique"
             className="h-full w-full object-cover object-center"
           />
@@ -126,7 +126,7 @@ export default function Page() {
       <section className="h-fit min-h-fit lg:h-screen w-full bg-black text-white/90">
         <header className="relative min-h-[300px] h-1/3 w-full">
           <img
-            src="/cylindre.png"
+            src="/headers/cylindre.avif"
             alt="Ouvrage de construction métallique"
             className="h-full w-full object-cover object-top-right"
           />
@@ -207,7 +207,8 @@ export default function Page() {
       <section className="h-fit min-h-fit lg:h-screen w-full bg-black text-white/90">
         <header className="relative min-h-[300px] h-1/3 w-full">
           <img
-            src="/metal.png"
+            src="/headers/metal.avif"
+            fetchPriority="low"
             alt="Ouvrage de construction métallique"
             className="h-full w-full object-cover"
           />
@@ -286,7 +287,8 @@ export default function Page() {
       <section className="h-fit min-h-fit lg:h-screen w-full bg-black text-white/90">
         <header className="relative min-h-[300px] h-1/3 w-full">
           <img
-            src="/plateau.png"
+            src="/headers/plateau.avif"
+            fetchPriority="low"
             alt="Ouvrage de construction métallique"
             className="h-full w-full object-cover object-bottom"
           />

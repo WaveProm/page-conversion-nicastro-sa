@@ -43,7 +43,9 @@ export default function Footer() {
           </p>
         </a>
         <small className="text-white/50 col-span-2 translate-y-[100px]">
-          Mentions légales & <br /> Politique de confidentialité
+          <a href="/legal" target="blank">
+            Mentions légales & <br /> Politique de confidentialité
+          </a>
         </small>
       </div>
     </footer>
