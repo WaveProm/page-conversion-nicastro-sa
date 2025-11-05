@@ -1,3 +1,5 @@
+
+
 export default function Page() {
   const client = {
     forme_juridique: "Société anonyme inscrite au registre du commerce",
