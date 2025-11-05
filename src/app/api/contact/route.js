@@ -1,3 +1,5 @@
+import { getMaxAge } from "next/dist/server/image-optimizer";
+import { cookies } from "next/headers";
 import nodemailer from "nodemailer";
 import * as yup from "yup";
 
@@ -74,6 +76,16 @@ Téléphone: ${fields.phone}
       html,
       replyTo: fields.email,
     });
+
+    const store = await cookies();
+    if (fields.text) {
+      store.set("flash_message", fields.text, {
+        path: "/",
+        maxAge: 5,
+        secure: true,
+        sameSite: "lax",
+      });
+    }
 
     return Response.json({ ok: true });
   } catch (err) {

@@ -1,4 +1,10 @@
-export default function Page() {
+import { cookies } from "next/headers";
+import Auto from "@/components/Auto";
+
+export default async function Page() {
+  const store = await cookies();
+  const cookie = "flash_message";
+  const message = store.get(cookie)?.value || "";
   return (
     <section className="flex justify-between h-[50vh] pt-32 border-b border-white/20 mx-3 lg:mx-24">
       <header className="text-white">
@@ -31,7 +37,17 @@ export default function Page() {
           Votre envoi est en traitement. <br /> Nous vous contacterons
           rapidement pour discuter de votre projet.
         </h2>
+        {message && <Auto message={message} />}
       </header>
     </section>
   );
 }
+
+/**  {message && (
+          <div className="h-28 w-[336px] overflow-scroll whitespace-pre-wrap">
+            <p className="text-white/90 font-medium">Votre projet :</p>
+            <p className="ml-4 mt-8 text-white/75 font-medium text-sm">
+              {message}
+            </p>
+          </div>
+        )} */
