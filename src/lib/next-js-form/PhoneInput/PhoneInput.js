@@ -106,7 +106,7 @@ export default function PhoneInput({ onChange, init = "CH" }) {
           {current ? (
             <>
               <i
-                className={"rounded-[2px] fi fi-" + current.flag}
+                className={"rounded-xs fi fi-" + current.flag}
                 aria-hidden="true"
               />{" "}
               {current.iso}
@@ -145,7 +145,7 @@ export default function PhoneInput({ onChange, init = "CH" }) {
                   onClick={() => onCountryChange(c.iso)}
                 >
                   <i
-                    className={"rounded-[2px] fi fi-" + c.flag}
+                    className={"rounded-xs fi fi-" + c.flag}
                     aria-hidden="true"
                   />{" "}
                   {c.primary} ({c.iso}) {c.secondary}

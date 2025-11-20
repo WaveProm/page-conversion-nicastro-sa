@@ -142,10 +142,7 @@ export default function Form({ schema = defaultSchema }) {
                 register("text").ref(el);
                 textRef.current = el;
               }}
-              className="
-                bg-transparent text-sm w-full py-1.5
-                resize-none leading-5
-              "
+              className="bg-transparent text-sm w-full py-1.5 resize-none leading-5"
               style={{
                 maxHeight: "calc(3 * 1.25rem)",
                 overflowY: "hidden",
