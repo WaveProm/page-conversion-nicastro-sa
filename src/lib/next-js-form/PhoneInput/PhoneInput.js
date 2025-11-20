@@ -120,7 +120,7 @@ export default function PhoneInput({ onChange, init = "CH" }) {
           <ul
             role="listbox"
             aria-label="Liste des pays"
-            className="absolute z-10 flex flex-col gap-2 max-h-[155px] md:max-h-[174px] md:min-w-[488px] w-[474px] overflow-y-auto bg-black/75 border border-white/15 backdrop-blur-md rounded-2xl py-2 px-4 text-xs -translate-x-3 -translate-y-42 md:-translate-y-43 text-white"
+            className="absolute z-10 flex flex-col gap-2 w-auto max-h-[155px] md:max-h-[174px] md:min-w-[488px] overflow-y-auto bg-black/75 border border-white/15 backdrop-blur-md rounded-2xl py-2 px-4 text-xs -translate-x-3 -translate-y-42 md:-translate-y-43 text-white"
           >
             <li role="none">
               <div className="relative w-full">
