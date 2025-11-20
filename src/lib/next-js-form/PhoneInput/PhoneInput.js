@@ -82,7 +82,7 @@ export default function PhoneInput({ onChange, init = "CH" }) {
       xmlns="http://www.w3.org/2000/svg"
       width="14"
       height="14"
-      fill="oklch(44.6% 0.03 256.802);"
+      fill="#ffffff"
       className="bi bi-search"
       viewBox="0 0 16 16"
       aria-hidden="true"
@@ -120,7 +120,7 @@ export default function PhoneInput({ onChange, init = "CH" }) {
           <ul
             role="listbox"
             aria-label="Liste des pays"
-            className="absolute z-10 flex flex-col gap-2 max-h-[174px] min-w-[380px] w-auto overflow-y-auto bg-white/60 border border-black/10 backdrop-blur-md rounded-2xl py-2 px-4 text-xs -translate-x-2 translate-y-8"
+            className="absolute z-10 flex flex-col gap-2 max-h-[155px] md:max-h-[174px] md:min-w-[488px] w-[474px] overflow-y-auto bg-black/75 border border-white/15 backdrop-blur-md rounded-2xl py-2 px-4 text-xs -translate-x-3 -translate-y-42 md:-translate-y-43 text-white"
           >
             <li role="none">
               <div className="relative w-full">
