@@ -40,7 +40,7 @@ export default function Page() {
             href="tel:+41227962209"
             className="text-center text-sm text-white bg-red-600/60 rounded-b-xl px-4 py-2 border border-red-600/25"
           >
-            J'appel le +41 22 796 22 09
+            J'appelle le +41 22 796 22 09
           </a>
         </div>
 
