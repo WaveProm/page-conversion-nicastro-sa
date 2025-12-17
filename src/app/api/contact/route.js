@@ -1,4 +1,3 @@
-import { getMaxAge } from "next/dist/server/image-optimizer";
 import { cookies } from "next/headers";
 import nodemailer from "nodemailer";
 import * as yup from "yup";
