@@ -2,6 +2,7 @@ import Hero from "@/components/Hero";
 import LogoInfinitCarrousel from "@/components/logoInfinitCarrousel";
 import PopUpWrapper from "@/components/PopUp/PopUpWrapper";
 import Form from "@/lib/next-js-form/ReactForm/Form";
+import GallerySwitcher from "@/components/gallery/gallery.switch";
 
 export default function Page() {
   const p = "font-extralight text-lg text-white/70";
@@ -13,18 +14,18 @@ export default function Page() {
         patternClass="opacity-50 mix-blend-overlay backdrop-saturate-120"
         playsInline
       >
-        <h1 className="text-white text-4xl md:text-6xl font-extralight">
+        <h1 className="text-white text-3xl md:text-6xl font-extralight">
           Serrurerie & Construction Métallique
         </h1>
-        <h1 className="text-white text-2xl md:text-4xl font-extralight">
+        <h1 className="text-white text-md md:text-4xl font-extralight">
           Durable | Précis | Sécurisé | Rapide | Esthétique
         </h1>
         <div className="flex flex-row gap-4 pb-4">
           <div className="py-2 px-2 border border-[#bba201] w-fit">
-            <h2 className="text-white text-2xl font-extralight">Depuis 1983</h2>
+            <h2 className="text-white text-lg font-extralight">Depuis 1983</h2>
           </div>
           <div className="py-2 px-2 border border-[#bba201] w-fit">
-            <h2 className="text-white text-2xl font-extralight">
+            <h2 className="text-white text-lg font-extralight">
               + 20'000 Interventions
             </h2>
           </div>
@@ -389,7 +390,7 @@ export default function Page() {
 
       <section className="flex flex-col gap-8 min-h-fit h-fit w-full text-white/90 px-4 lg:px-24 lg:my-16">
         <h2 className="text-4xl  pb-4  lg:text-6xl font-extralight">
-          Finalement, les 5 étapes pour réaliser votre projet
+          Les 5 étapes pour réaliser votre projet
         </h2>
         <div className="flex flex-row items-center gap-8">
           <img src="/pictogrammes/n1.svg" className="w-10 md:w-12 h-auto" />
@@ -429,6 +430,50 @@ export default function Page() {
           </p>
         </div>
         <PopUpWrapper />
+      </section>
+      <section className=" min-h-fit lg:h-screen w-full bg-black text-white/90">
+        <header className="relative min-h-[300px] h-1/3 w-full">
+          <div className="absolute inset-0 bg-black/63" aria-hidden="true" />
+          <img
+            src="/headers/outil.png"
+            fetchPriority="low"
+            alt="Ouvrage de construction métallique"
+            className="h-full w-full object-cover object-bottom"
+          />
+          <img
+            src="/pattern.svg"
+            alt="pattern NICASTRO SA"
+            aria-hidden="true"
+            className={`absolute inset-0 w-full h-full object-contain pointer-events-none opacity-33 object-left mix-blend-overlay`}
+          />
+          <img
+            src="/pattern.svg"
+            alt="pattern NICASTRO SA"
+            aria-hidden="true"
+            className={`absolute inset-0 w-full h-full object-contain pointer-events-none opacity-3 mix-blend-exclusion object-left`}
+          />
+          <div className="absolute bottom-0 pointer-events-none">
+            <h2 className="px-4 text-4xl lg:px-24 pb-4 lg:text-6xl font-extralight">
+              Quelques réalisations
+            </h2>
+            <p className="ml-0.5 px-4 text-md lg:px-24 pb-4 lg:text-xl font-extralight text-[#ffdd00]">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                fill="currentColor"
+                className="mr-2 mb-1 inline"
+                viewBox="0 0 16 16"
+              >
+                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m.93-9.412-1 4.705c-.07.34.029.533.304.533.194 0 .487-.07.686-.246l-.088.416c-.287.346-.92.598-1.465.598-.703 0-1.002-.422-.808-1.319l.738-3.468c.064-.293.006-.399-.287-.47l-.451-.081.082-.381 2.29-.287zM8 5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2" />
+              </svg>
+              Cliquez sur l'image pour découvrir le projet
+            </p>
+          </div>
+        </header>
+        <div className="flex">
+          <GallerySwitcher />
+        </div>
       </section>
     </main>
   );

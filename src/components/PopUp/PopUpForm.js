@@ -68,7 +68,7 @@ export default function PopUpForm({ open = false, onClose }) {
   if (!open || !portalRef.current) return null;
 
   return createPortal(
-    <div className="fixed inset-0 z-10">
+    <div className="fixed inset-0 z-50">
       <button
         type="button"
         onClick={onClose}
