@@ -435,7 +435,7 @@ export default function Page() {
         <header className="relative min-h-[300px] h-1/3 w-full">
           <div className="absolute inset-0 bg-black/63" aria-hidden="true" />
           <img
-            src="/headers/outil.png"
+            src="/headers/outil.webp"
             fetchPriority="low"
             alt="Ouvrage de construction métallique"
             className="h-full w-full object-cover object-bottom"
