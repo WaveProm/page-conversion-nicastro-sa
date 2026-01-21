@@ -71,7 +71,7 @@ export default function Form({ schema = defaultSchema }) {
   return (
     <div className="w-full md:w-fit bg-black border border-white/20 rounded-2xl max-w-[540px] group">
       <p className="text-white font-medium text-md md:text-xl py-2.5 px-4">
-        Je veux mon <span className="text-green-500">devis offert.</span>
+        Je veux mon <span className="text-green-500">devis offert</span>.
       </p>
 
       <form

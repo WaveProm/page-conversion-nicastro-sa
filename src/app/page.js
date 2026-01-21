@@ -431,7 +431,7 @@ export default function Page() {
         </div>
         <PopUpWrapper />
       </section>
-      <section className=" min-h-fit lg:h-screen w-full bg-black text-white/90">
+      <section className="mt-8 md:mt-0 min-h-fit lg:h-screen w-full bg-black text-white/90">
         <header className="relative min-h-[300px] h-1/3 w-full">
           <div className="absolute inset-0 bg-black/63" aria-hidden="true" />
           <img
