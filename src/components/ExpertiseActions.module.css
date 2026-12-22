@@ -12,9 +12,9 @@
   gap: var(--symbol-gap);
   width: 100%;
   min-width: 0;
-  min-height: 56px;
+  min-height: 72px;
   margin: 0;
-  padding: 15px calc(var(--edge) - 1px);
+  padding: 23px calc(var(--edge) - 1px);
   border: 1px solid #000;
   border-radius: 2px;
   background: #000;

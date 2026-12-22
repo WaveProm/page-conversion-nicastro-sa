@@ -38,3 +38,4 @@
 - `SplitSection` réserve 560 px au contenu dès 1280 px, la largeur des deux boutons sur une ligne, et la photo prend le reste ; sous cette largeur, sur ordinateur, la paire se limite à 378 px.
 - Les CTA sont des rectangles au rayon de 2 px, et `chevron.up.right.dotted.2` suit le libellé des deux ; la plaque au coin coupé, `graph.3d` et `app.background.dotted` sont retirés.
 - Les CTA font 56 px de haut avec 32 px de marge de chaque côté, `SplitSection` réserve 620 px au contenu dès 1280 px, et la paire s'empile dans une colonne plus étroite.
+- Les CTA passent à 72 px de haut.
