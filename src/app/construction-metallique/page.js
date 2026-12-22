@@ -6,7 +6,6 @@ import Watermarked from "@/components/Watermarked";
 import Section from "@/components/Section";
 import SplitSection from "@/components/SplitSection";
 import ServicesGrid, { Service } from "@/components/ServicesGrid";
-import Arguments, { Argument } from "@/components/Arguments";
 import Credentials, { Credential } from "@/components/Credentials";
 
 const Page = () => (
@@ -92,27 +91,11 @@ const Page = () => (
       </Section>
 
       <SplitSection
-        title="NICASTRO SA"
-        subtitle={
-          <>
-            Depuis 1983 |{" "}
-            <span className="whitespace-nowrap">+20'000 interventions</span>
-          </>
-        }
+        title="NICASTRO SA, depuis 1983"
+        subtitle="+ 20'000 interventions"
         image="/visuals/rahman-babayigit-company-van.png"
         alt="Rahman Babayigit, à la tête de NICASTRO SA, en pull noir au nom de l'entreprise, debout devant sa camionnette blanche, un conteneur jaune en arrière-plan."
       >
-        <Arguments>
-          <Argument title="Esthétique préservée">
-            Des lignes fines qui modernisent sans dénaturer
-          </Argument>
-          <Argument title="Sécurité accrue">
-            Des ouvrages qui protègent durablement
-          </Argument>
-          <Argument title="Sur-mesure sans friction">
-            Mesures justes, pose nette, délais tenus.
-          </Argument>
-        </Arguments>
         <Credentials>
           <Credential icon="/ge.svg">
             Artisans <br />

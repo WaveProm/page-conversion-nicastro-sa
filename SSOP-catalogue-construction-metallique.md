@@ -27,3 +27,4 @@
 - `SplitSection` confine la mise en page gauche-droite, photo 4:5 au bord gauche et contenu à droite, et prend `title`, `subtitle`, `image`, `alt` et le contenu en enfants.
 - `SectionHeading` confine la hiérarchie du titre et du sous-titre, partagée par `Section` et `SplitSection`.
 - `Figure` est retiré, ses deux chiffres passant dans le sous-titre, et `Credentials` pose ses gages sur deux colonnes à toute largeur.
+- `Arguments` est retiré avec les trois bénéfices, la section ne parlant plus que de l'entreprise ; un texte sur l'entreprise prendra leur place.
