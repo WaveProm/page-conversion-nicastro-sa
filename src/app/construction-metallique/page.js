@@ -145,7 +145,7 @@ const Page = () => (
             Mesures justes, pose nette, délais tenus.
           </Argument>
         </Arguments>
-        <ExpertiseActions />
+        <ExpertiseActions backdrop="/visuals/steel-frame-corner-3x2-blurred.jpg" />
       </FullBleedSection>
 
       <FullBleedSection
@@ -180,7 +180,7 @@ const Page = () => (
             Vous profitez de constructions durables, sécurisées et esthétiques.
           </Step>
         </Steps>
-        <ExpertiseActions />
+        <ExpertiseActions backdrop="/visuals/steel-piece-close-up-3x2-blurred.jpg" />
       </FullBleedSection>
 
       <ProjectsSection title="Nos réalisations">

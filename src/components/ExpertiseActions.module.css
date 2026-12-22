@@ -1,22 +1,54 @@
 .actions {
   --surface: #000;
+  --border: #000;
+  --halo: none;
   --label: #fff;
+  --focus-offset: 2px;
+  --radius: 2px;
   --edge: 32px;
   --symbol-width: 1.14em;
   --symbol-gap: 0.5em;
 }
 
 [data-full-bleed] .actions {
-  --surface: #fff;
+  --surface: linear-gradient(rgb(255 255 255 / 0.82), rgb(255 255 255 / 0.68));
+  --border: rgb(255 255 255 / 0.9);
+  --halo: inset 0 0 20px rgb(255 255 255 / 0.45);
   --label: #000;
+  --focus-offset: -8px;
 }
 
-[data-full-bleed] .actions img {
-  filter: invert(1);
+.action {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border-radius: var(--radius);
 }
 
-.actions > a,
-.expertise > div > button {
+.action > * {
+  grid-area: 1 / 1;
+}
+
+.action:has(> .backdrop) {
+  clip-path: inset(0 round var(--radius));
+}
+
+[data-full-bleed] .action:not(:has(> .backdrop)) {
+  backdrop-filter: blur(32px) saturate(160%) brightness(2.5);
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(160%) brightness(1.12);
+}
+
+.action > a,
+.action > div > button {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -26,38 +58,38 @@
   min-height: 72px;
   margin: 0;
   padding: 23px calc(var(--edge) - 1px);
-  border: 1px solid var(--surface);
-  border-radius: 2px;
-  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface) border-box;
+  box-shadow: var(--halo);
   color: var(--label);
   text-align: start;
   text-wrap: balance;
 }
 
-.actions > a > img,
+.action > a > img,
 .symbol > img {
   flex: none;
   width: var(--symbol-width);
 }
 
-.expertise {
-  position: relative;
+[data-full-bleed] .action > a > img,
+[data-full-bleed] .symbol > img {
+  filter: invert(1);
 }
 
-.expertise > div,
-.expertise > div > button {
+.action > div,
+.action > div > button {
   height: 100%;
 }
 
-.expertise > div > button {
+.action > div > button {
   padding-right: calc(
     var(--edge) + var(--symbol-width) + var(--symbol-gap) - 1px
   );
 }
 
 .symbol {
-  position: absolute;
-  inset: 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -72,10 +104,10 @@
   visibility: hidden;
 }
 
-.actions > a:focus-visible,
-.expertise > div > button:focus-visible {
-  outline: 2px solid var(--surface);
-  outline-offset: 2px;
+.action > a:focus-visible,
+.action > div > button:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: var(--focus-offset);
 }
 
 @media (min-width: 1024px) {

@@ -146,7 +146,7 @@ const Page = () => (
             Une petite panne, un petit prix.
           </Argument>
         </Arguments>
-        <ExpertiseActions />
+        <ExpertiseActions backdrop="/visuals/steel-frame-corner-3x2-blurred.jpg" />
       </FullBleedSection>
 
       <FullBleedSection

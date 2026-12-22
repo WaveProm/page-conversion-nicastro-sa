@@ -43,3 +43,6 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-22 | le bloc du héro, centré, couvrait le motif et manquait d'air | tout le bloc est en bas, à 64 px du bord et 96 px dès 1024 px, comme sur les sections bord à bord | |
 | 2026-12-22 | /depannage était prévue sans formulaire, le téléphone comme seule action | chaque section porte les deux CTA, formulaire et appel, et le héro porte la carte d'urgence de la page actuelle avec le bouton du formulaire | |
 | 2026-12-22 | la vidéo de Genève fait 28 s et 103 Mo en 4K | ses secondes 19,9 à 27,9, sans le son, en 2560 px de large et 3,3 Mo, le Mont-Blanc au centre | |
+| 2026-12-22 | Gray veut les CTA des fonds bord à bord en verre dépoli à forte teinte blanche, au contraste préservé | un voile blanc de 82 à 68 % sur le fond flouté, qui garde le texte noir à plus de 9 pour 1 même sur du noir pur | |
+| 2026-12-22 | la copie floutée doit se caler sur la photo alors que la hauteur de la section suit son contenu | la copie se place contre la section et chaque CTA la découpe par `clip-path`, qui ne la repositionne pas | |
+| 2026-12-22 | la copie floutée d'une photo ne suit pas une vidéo | sur les vidéos du héro et des régies, le verre est un `backdrop-filter`, la règle de la bibliothèque pour un fond qui bouge | |
