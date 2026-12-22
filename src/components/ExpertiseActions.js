@@ -6,7 +6,12 @@ const ExpertiseActions = () => (
   <div
     className={`grid gap-2 md:grid-cols-[repeat(2,minmax(0,323px))] ${styles.actions}`}
   >
-    <PopUpWrapper offer="expertise offerte" />
+    <div className={styles.expertise}>
+      <PopUpWrapper offer="expertise offerte" />
+      <span className={styles.icon}>
+        <img src="/pictogrammes/gear.svg" alt="" />
+      </span>
+    </div>
     <CallButton />
   </div>
 );
