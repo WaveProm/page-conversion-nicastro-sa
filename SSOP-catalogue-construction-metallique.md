@@ -23,3 +23,4 @@
 
 ## Amendements
 - `Figure` rend un gage qui est un chiffre, sans icône, dans la même grille que les `Credential`.
+- `Hero` prend `heightClass` et `contentClass`, dont les valeurs par défaut gardent le héro de / et de /backup, et /construction-metallique y met un écran moins 1 px et un contenu placé sous les logos.

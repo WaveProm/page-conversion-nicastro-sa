@@ -5,6 +5,8 @@ export default function Hero({
   overlayClass = "bg-black/70",
   patternSrc,
   patternClass = "",
+  heightClass = "min-h-[1080px] h-[calc(100vh+5vh)]",
+  contentClass = "pb-32",
   className = "",
   videoClass = "",
   children,
@@ -15,7 +17,7 @@ export default function Hero({
 }) {
   return (
     <section
-      className={`relative w-full min-h-[1080px] h-[calc(100vh+5vh)] overflow-hidden ${className}`}
+      className={`relative w-full ${heightClass} overflow-hidden ${className}`}
     >
       {video ?? (
         <video
@@ -50,7 +52,9 @@ export default function Hero({
         <img src="ge.svg" className="h-20 md:h-[90px] w-auto opacity-85" />
       </div>
 
-      <div className="pb-32 absolute inset-0 flex items-end md:items-center justify-start">
+      <div
+        className={`${contentClass} absolute inset-0 flex items-end md:items-center justify-start`}
+      >
         <div className="py-3 flex flex-col gap-4 px-3 md:px-18 lg:max-w-3/4 relative z-10 w-full max-w-full min-w-0">
           {children}
         </div>

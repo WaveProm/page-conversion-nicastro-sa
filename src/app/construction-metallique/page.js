@@ -18,6 +18,8 @@ const Page = () => (
         />
       }
       overlayClass="bg-ink/60"
+      heightClass="h-[calc(100svh-1px)] min-h-[552px] landscape:min-h-[582px]"
+      contentClass="pt-28 pb-4 md:pb-12"
       patternSrc="/pattern.svg"
       patternClass="opacity-50 mix-blend-overlay backdrop-saturate-120"
     >
@@ -27,7 +29,7 @@ const Page = () => (
       <p className="text-white text-md md:text-4xl">
         Durable | Précis | Sécurisé | Rapide | Esthétique
       </p>
-      <div className="flex flex-row gap-4 pb-4">
+      <div className="flex flex-row gap-4 pb-4 short:pb-0">
         <div className="py-2 px-2 border border-[#bba201] w-fit">
           <p className="text-white text-lg">Depuis 1983</p>
         </div>
@@ -35,9 +37,9 @@ const Page = () => (
           <p className="text-white text-lg">+ 20'000 Interventions</p>
         </div>
       </div>
-      <LogoInfinitCarrousel />
+      <LogoInfinitCarrousel className="short:my-2!" />
 
-      <div className="my-4">
+      <div className="my-4 short:my-0">
         <ExpertiseActions />
       </div>
     </Hero>
