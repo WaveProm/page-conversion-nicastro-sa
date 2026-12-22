@@ -1,6 +1,5 @@
 .actions {
-  --edge-left: 18px;
-  --edge-right: 16px;
+  --edge: 32px;
   --symbol-width: 1.14em;
   --symbol-gap: 0.5em;
 }
@@ -13,9 +12,9 @@
   gap: var(--symbol-gap);
   width: 100%;
   min-width: 0;
-  min-height: 44px;
+  min-height: 56px;
   margin: 0;
-  padding: 7px calc(var(--edge-right) - 1px) 7px calc(var(--edge-left) - 1px);
+  padding: 15px calc(var(--edge) - 1px);
   border: 1px solid #000;
   border-radius: 2px;
   background: #000;
@@ -41,7 +40,7 @@
 
 .expertise > div > button {
   padding-right: calc(
-    var(--edge-right) + var(--symbol-width) + var(--symbol-gap) - 1px
+    var(--edge) + var(--symbol-width) + var(--symbol-gap) - 1px
   );
 }
 
@@ -52,7 +51,7 @@
   align-items: center;
   justify-content: center;
   gap: var(--symbol-gap);
-  padding-inline: var(--edge-left) var(--edge-right);
+  padding-inline: var(--edge);
   text-wrap: balance;
   pointer-events: none;
 }
@@ -69,9 +68,9 @@
 }
 
 @media (min-width: 1024px) {
-  @container (max-width: 559px) {
-    .actions {
-      max-width: 378px;
+  @container (max-width: 619px) {
+    .actions.actions {
+      grid-template-columns: 1fr;
     }
   }
 }

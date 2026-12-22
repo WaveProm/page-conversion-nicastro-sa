@@ -3,7 +3,7 @@ import SectionHeading from "@/components/SectionHeading";
 
 const SplitSection = ({ title, subtitle, image, alt, children }) => (
   <section className="flex min-h-svh flex-col justify-center py-16 lg:max-w-[1420px] lg:py-24 lg:pr-6">
-    <div className="grid gap-y-12 lg:grid-cols-2 lg:grid-rows-[auto_1fr] lg:gap-x-16 xl:grid-cols-[minmax(0,1fr)_minmax(560px,1fr)] 2xl:gap-x-24">
+    <div className="grid gap-y-12 lg:grid-cols-2 lg:grid-rows-[auto_1fr] lg:gap-x-16 xl:grid-cols-[minmax(0,1fr)_minmax(620px,1fr)] 2xl:gap-x-24">
       <div className="px-3 md:px-18 lg:col-start-2 lg:px-0">
         <SectionHeading title={title} subtitle={subtitle} />
       </div>

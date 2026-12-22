@@ -30,3 +30,4 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-22 | les HIG donnent 12 px entre deux boutons, et Gray avait fixé 8 px | 8 px partout, la règle de Gray primant sur les HIG | |
 | 2026-12-22 | les CTA, étirés à 323 px, laissaient un vide à droite de leur libellé | chaque bouton épouse son contenu à 16 px près dès 768 px, les deux gardant la même largeur | |
 | 2026-12-22 | les CTA en plaque au coin coupé ne vont pas | rectangles au rayon et aux marges des boutons de spacex.com, 2 px, 18 et 16 px, avec le même symbole blanc après le libellé, à 44 px de haut, le minimum des HIG, au lieu des 42 de SpaceX | |
+| 2026-12-22 | les CTA aux marges de SpaceX, 18 et 16 px pour 44 px de haut, ne respirent pas | 56 px de haut et 32 px de chaque côté, la mesure d'un grand bouton principal ; SpaceX ne donne que le rayon de 2 px | |
