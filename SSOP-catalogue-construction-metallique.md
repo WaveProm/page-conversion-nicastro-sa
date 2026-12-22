@@ -44,3 +44,6 @@
 - La version B est gardée, ses trois bénéfices empilés à toute largeur, et la version A est retirée avec sa photo ; `Arguments` perd `className`.
 - `Watermarked` porte toutes les sections sous le héro, pose le logo par-dessus en `mix-blend-difference`, et réserve sa colonne à chaque section sauf à celles marquées `data-full-bleed`, dont seul le contenu l'évite.
 - `Steps` confine la numérotation et la mise en page des étapes d'un projet, et prend des `Step` en enfants.
+- `Step` prend `icon`, le pictogramme numéroté de la page actuelle, à la place du compteur.
+- `ProjectsSection` confine la mise en page des réalisations, visuel à gauche et description à droite, dessous sur téléphone, et prend `title` et des `Project`, chacun avec `image`, `alt`, `title` et `place`.
+- Les CTA passent en blanc sous un ancêtre `data-full-bleed`.
