@@ -7,7 +7,7 @@ import Section from "@/components/Section";
 import SplitSection from "@/components/SplitSection";
 import ServicesGrid, { Service } from "@/components/ServicesGrid";
 import Arguments, { Argument } from "@/components/Arguments";
-import Credentials, { Credential, Figure } from "@/components/Credentials";
+import Credentials, { Credential } from "@/components/Credentials";
 
 const Page = () => (
   <main data-theme="light" className="bg-paper text-ink font-sans">
@@ -92,8 +92,13 @@ const Page = () => (
       </Section>
 
       <SplitSection
-        title="Pourquoi NICASTRO SA ?"
-        subtitle="Un gage de précision"
+        title="NICASTRO SA"
+        subtitle={
+          <>
+            Depuis 1983 |{" "}
+            <span className="whitespace-nowrap">+20'000 interventions</span>
+          </>
+        }
         image="/visuals/rahman-babayigit-company-van.png"
         alt="Rahman Babayigit, à la tête de NICASTRO SA, en pull noir au nom de l'entreprise, debout devant sa camionnette blanche, un conteneur jaune en arrière-plan."
       >
@@ -117,14 +122,6 @@ const Page = () => (
             Qualité <br />
             Suisse
           </Credential>
-          <Figure>
-            Depuis <br />
-            1983
-          </Figure>
-          <Figure>
-            + 20'000 <br />
-            Interventions
-          </Figure>
           <Credential
             icon="/amsuisse.svg"
             iconClassName="brightness-0 opacity-70"
@@ -138,7 +135,6 @@ const Page = () => (
           </Credential>
         </Credentials>
         <ExpertiseActions />
-        <LogoInfinitCarrousel className="my-0! [&_img]:invert-0" />
       </SplitSection>
 
       <Section title="Quelques réalisations" />

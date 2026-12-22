@@ -7,20 +7,10 @@ export const Credential = ({ icon, iconClassName = "", children }) => (
   </li>
 );
 
-export const Figure = ({ children }) => (
-  <Credential>
-    <span className="text-2xl leading-tight font-medium text-navy">
-      {children}
-    </span>
-  </Credential>
-);
-
 const Credentials = ({ children }) => (
-  <div className="@container">
-    <ul className="grid grid-cols-2 gap-x-4 gap-y-8 text-base leading-snug text-copy @[500px]:grid-cols-3 @[500px]:text-lg">
-      {children}
-    </ul>
-  </div>
+  <ul className="grid grid-cols-2 gap-x-2 gap-y-8 text-base leading-snug text-copy md:text-lg">
+    {children}
+  </ul>
 );
 
 export default Credentials;
