@@ -27,3 +27,8 @@
 | les vidéos qui attendent un geste | `keepPlaying` | `keepPlaying` | `keepPlaying` |
 
 ## Amendements
+
+- `ExpertiseActions` confine les deux CTA des nouvelles pages, leur ordre et leur allure, et prend `isOnPaper`, faux par défaut, vrai sur le fond clair.
+- `ServicesSection` rend `ExpertiseActions` sous son contenu, sans prop, puisque chaque section de services porte ces deux CTA.
+- Le visuel de `ServicesSection` est un placeholder noir 3:2 rendu par la section, sans prop, jusqu'au choix des visuels.
+- Le logo latéral et les icônes sont des `<img>`, et `Service` prend dans `icon` le chemin du fichier dans `public/`.

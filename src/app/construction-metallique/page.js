@@ -1,15 +1,22 @@
 import Hero from "@/components/Hero";
 import LogoInfinitCarrousel from "@/components/logoInfinitCarrousel";
-import PopUpWrapper from "@/components/PopUp/PopUpWrapper";
-import CallButton from "@/components/CallButton";
+import ExpertiseActions from "@/components/ExpertiseActions";
+import AutoplayVideo from "@/components/AutoplayVideo";
+import Watermarked from "@/components/Watermarked";
+import ServicesSection, { Service } from "@/components/ServicesSection";
 
 const Page = () => (
-  <main>
+  <main className="bg-paper text-ink font-sans">
     <Hero
-      src="/hero.mp4"
+      video={
+        <AutoplayVideo
+          src="/welding-hero.mp4"
+          poster="/welding-hero-poster.webp"
+        />
+      }
+      overlayClass="bg-ink/60"
       patternSrc="/pattern.svg"
       patternClass="opacity-50 mix-blend-overlay backdrop-saturate-120"
-      playsInline
     >
       <h1 className="text-white text-3xl md:text-6xl font-extralight">
         Serrurerie & Construction Métallique
@@ -29,11 +36,36 @@ const Page = () => (
       </div>
       <LogoInfinitCarrousel />
 
-      <div className="flex flex-col items-start md:flex-row md:items-center md:gap-4">
-        <PopUpWrapper offer="expertise offerte" />
-        <CallButton />
-      </div>
+      <ExpertiseActions />
     </Hero>
+
+    <Watermarked>
+      <div className="mx-auto flex w-full max-w-[1440px] flex-col gap-24 py-12 lg:w-[calc(100%-32px)] lg:gap-32 lg:py-16">
+        <ServicesSection
+          title="Serrurerie, Sécurité & Vitrerie"
+          subtitle="Pour des accès sécurisés fluides."
+        >
+          <Service icon="/pictogrammes/coupefeu.svg">
+            Portes coupe feu & blindées
+          </Service>
+          <Service icon="/pictogrammes/securite.svg">
+            Contrôle d'accès & haute sécurité
+          </Service>
+          <Service icon="/pictogrammes/grille.svg">
+            Grilles de sécurité fixes & amovibles
+          </Service>
+          <Service icon="/pictogrammes/portail.svg">
+            Portails battants & coulissants
+          </Service>
+          <Service icon="/pictogrammes/cloture.svg">
+            Clôtures & barrières
+          </Service>
+          <Service icon="/pictogrammes/vitrerie.svg">
+            Vitrines
+          </Service>
+        </ServicesSection>
+      </div>
+    </Watermarked>
   </main>
 );
 
