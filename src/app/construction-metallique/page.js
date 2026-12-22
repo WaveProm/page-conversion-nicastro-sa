@@ -31,7 +31,7 @@ const Page = () => (
         Serrurerie & Construction Métallique
       </h1>
       <p className="text-white text-md md:text-4xl">
-        Durable | Précis | Sécurisé | Rapide | Esthétique
+        Durable · Précis · Sécurisé · Rapide · Esthétique
       </p>
       <div className="flex flex-row gap-4 pb-4 short:pb-0">
         <div className="py-2 px-2 border border-[#bba201] w-fit">
