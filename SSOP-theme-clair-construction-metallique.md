@@ -34,3 +34,4 @@
 - Le logo latéral et les icônes sont des `<img>`, et `Service` prend dans `icon` le chemin du fichier dans `public/`.
 - `ServicesSection` pose le visuel à gauche et le contenu à droite dès 1024 px, et confine la grille de la liste ; `Service` prend un texte que la page coupe elle-même en deux lignes.
 - `globals.css` confine aussi les graisses des pages claires : `main` porte `data-theme="light"`, et les graisses fines y valent 400, la fenêtre du formulaire et le bouton flottant compris.
+- `ServicesSection` reprend chaque mesure de `side_visual_section.tsx` de Maison Matron, et son placeholder noir est en 4:5, le ratio de la photo du modèle, au lieu de 3:2.
