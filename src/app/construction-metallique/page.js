@@ -3,7 +3,10 @@ import LogoInfinitCarrousel from "@/components/logoInfinitCarrousel";
 import ExpertiseActions from "@/components/ExpertiseActions";
 import AutoplayVideo from "@/components/AutoplayVideo";
 import Watermarked from "@/components/Watermarked";
-import ServicesSection, { Service } from "@/components/ServicesSection";
+import Section from "@/components/Section";
+import ServicesGrid, { Service } from "@/components/ServicesGrid";
+import Arguments, { Argument } from "@/components/Arguments";
+import Credentials, { Credential, Figure } from "@/components/Credentials";
 
 const Page = () => (
   <main data-theme="light" className="bg-paper text-ink font-sans">
@@ -40,39 +43,97 @@ const Page = () => (
     </Hero>
 
     <Watermarked>
-      <ServicesSection
-        title="Serrurerie, Sécurité & Vitrerie"
-        subtitle="Vos accès sécurisés fluides."
-        image="/visuals/locksmith-yellow-door.png"
-        alt="Une porte métallique jaune vif à deux vantaux inégaux, vitrée dans sa moitié haute et surmontée de quatre carreaux, dans un mur clair, un lecteur de badge à sa droite."
-      >
-        <Service icon="/pictogrammes/coupefeu.svg">
-          Portes coupe-feu &
-          <br />
-          blindées
-        </Service>
-        <Service icon="/pictogrammes/securite.svg">
-          Contrôle d'accès &
-          <br />
-          haute sécurité
-        </Service>
-        <Service icon="/pictogrammes/grille.svg">
-          Grilles de sécurité fixes &
-          <br />
-          amovibles
-        </Service>
-        <Service icon="/pictogrammes/portail.svg">
-          Portails battants &
-          <br />
-          coulissants
-        </Service>
-        <Service icon="/pictogrammes/cloture.svg">
-          Clôtures &
-          <br />
-          barrières
-        </Service>
-        <Service icon="/pictogrammes/vitrerie.svg">Vitrines</Service>
-      </ServicesSection>
+      <Section title="Nos services">
+        <ServicesGrid>
+          <Service icon="/pictogrammes/coupefeu.svg">
+            Portes coupe-feu & <br />
+            blindées
+          </Service>
+          <Service icon="/pictogrammes/securite.svg">
+            Contrôle d'accès & <br />
+            haute sécurité
+          </Service>
+          <Service icon="/pictogrammes/grille.svg">
+            Grilles de sécurité fixes & <br />
+            amovibles
+          </Service>
+          <Service icon="/pictogrammes/portail.svg">
+            Portails battants & <br />
+            coulissants
+          </Service>
+          <Service icon="/pictogrammes/cloture.svg">
+            Clôtures & <br />
+            barrières
+          </Service>
+          <Service icon="/pictogrammes/vitrerie.svg">Vitrines</Service>
+          <Service icon="/pictogrammes/escaliers.svg">
+            Escaliers & <br />
+            rampes
+          </Service>
+          <Service icon="/pictogrammes/grille.svg">
+            Garde-corps & <br />
+            balustrades
+          </Service>
+          <Service icon="/pictogrammes/abri.svg">Abris métalliques</Service>
+          <Service icon="/pictogrammes/verriere.svg">
+            Pergolas & <br />
+            Auvents
+          </Service>
+          <Service icon="/pictogrammes/vitrerie.svg">
+            Verrières & <br />
+            Cloisons
+          </Service>
+          <Service icon="/pictogrammes/boite.svg">Boîtes aux lettres</Service>
+        </ServicesGrid>
+        <ExpertiseActions />
+      </Section>
+
+      <Section title="Pourquoi NICASTRO SA ?" subtitle="Un gage de précision">
+        <Arguments>
+          <Argument title="Esthétique préservée">
+            Des lignes fines qui modernisent sans dénaturer
+          </Argument>
+          <Argument title="Sécurité accrue">
+            Des ouvrages qui protègent durablement
+          </Argument>
+          <Argument title="Sur-mesure sans friction">
+            Mesures justes, pose nette, délais tenus.
+          </Argument>
+        </Arguments>
+        <Credentials>
+          <Credential icon="/ge.svg">
+            Artisans <br />
+            Locaux
+          </Credential>
+          <Credential icon="/ch.svg">
+            Qualité <br />
+            Suisse
+          </Credential>
+          <Figure>
+            Depuis <br />
+            1983
+          </Figure>
+          <Figure>
+            + 20'000 <br />
+            Interventions
+          </Figure>
+          <Credential
+            icon="/amsuisse.svg"
+            iconClassName="brightness-0 opacity-70"
+          >
+            Membre <br />
+            AM Suisse
+          </Credential>
+          <Credential icon="/formatrice.svg">
+            Entreprise <br />
+            Formatrice
+          </Credential>
+        </Credentials>
+        <ExpertiseActions />
+        <LogoInfinitCarrousel className="my-0! [&_img]:invert-0" />
+      </Section>
+
+      <Section title="Quelques réalisations" />
     </Watermarked>
   </main>
 );

@@ -22,3 +22,4 @@
 | ---- | ------------ | -------- | -------- |
 
 ## Amendements
+- `Figure` rend un gage qui est un chiffre, sans icône, dans la même grille que les `Credential`.

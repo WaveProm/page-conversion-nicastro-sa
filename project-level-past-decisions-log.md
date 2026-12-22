@@ -20,3 +20,5 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-22 | le bouton flottant « Des questions ? » dérange sur /construction-metallique, et / et /backup le gardent | `ContactOverlay` ne rend rien sur les adresses de `PATHS_WITHOUT_OVERLAY`, son code reste | |
 | 2026-12-22 | la section de services garde sa première version ou prend la proposition cadrée inspirée de Stripe | la première version, la proposition ayant trop d'éléments inutiles | 63aa4a3 |
 | 2026-12-22 | une photo remplacée sous le même nom reste servie dans son ancienne version par le cache | une nouvelle version d'un visuel prend un nouveau nom de fichier | |
+| 2026-12-22 | les services étaient découpés en deux sections dont le visuel ne reflétait pas la liste | la page devient un catalogue, avec une seule grille « Nos services », puis l'autorité, puis les réalisations ; la section à photo reste dans l'historique et sa photo dans `public/visuals/` | 7508160 |
+| 2026-12-22 | la grille des douze services doit rester courte sur téléphone | deux colonnes avec l'icône au-dessus du libellé, 606 px de haut à 375 px, aucun libellé ne dépassant deux lignes | |
