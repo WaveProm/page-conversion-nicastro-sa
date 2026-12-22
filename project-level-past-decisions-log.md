@@ -40,3 +40,4 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-22 | les pictogrammes #1 à #5 de la page actuelle changeaient toutes les proportions des étapes | les numéros reprennent leur taille et leur graisse d'avant, avec un « # » devant | 86d4912 |
 | 2026-12-22 | les légendes des réalisations, à 14 px, sont trop petites | 18 px, la taille du texte courant, teintes gardées | |
 | 2026-12-22 | Gray veut le titre du héro en capitales, plus larges que les minuscules | capitales à 22 px sur téléphone, 40 px dès 768 et 44 px dès 1280, exception pour ce seul titre et non une règle | |
+| 2026-12-22 | le bloc du héro, centré, couvrait le motif et manquait d'air | tout le bloc est en bas, à 64 px du bord et 96 px dès 1024 px, comme sur les sections bord à bord | |

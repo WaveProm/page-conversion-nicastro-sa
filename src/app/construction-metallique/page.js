@@ -23,7 +23,7 @@ const Page = () => (
       }
       overlayClass="bg-ink/60"
       heightClass="h-[calc(100svh-1px)] min-h-[552px] landscape:min-h-[582px]"
-      contentClass="pt-28 pb-4 md:pb-12"
+      contentClass="pt-28 pb-9 lg:pb-17 short:pb-4! md:items-end!"
       patternSrc="/pattern.svg"
       patternClass="object-bottom opacity-50 mix-blend-overlay backdrop-saturate-120"
     >
