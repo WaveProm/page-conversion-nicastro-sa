@@ -1,9 +1,8 @@
 import Image from "next/image";
-import ExpertiseActions from "@/components/ExpertiseActions";
 import SectionHeading from "@/components/SectionHeading";
 
 export const Project = ({ image, alt, title, place }) => (
-  <li className="grid gap-6 lg:grid-cols-2 lg:gap-16 xl:grid-cols-[minmax(0,1fr)_minmax(620px,1fr)] 2xl:gap-24">
+  <li className="grid gap-3 lg:grid-cols-2 lg:gap-16 xl:grid-cols-[minmax(0,1fr)_minmax(620px,1fr)] 2xl:gap-24">
     <div className="relative aspect-4/5">
       <Image
         src={image}
@@ -13,8 +12,8 @@ export const Project = ({ image, alt, title, place }) => (
         className="object-cover"
       />
     </div>
-    <div className="px-3 text-[22px] leading-[1.2] md:px-18 lg:px-0 lg:text-[30px]">
-      <h3 className="font-medium text-navy [text-box:trim-start_cap_alphabetic]">
+    <div className="px-3 text-sm leading-5 md:px-18 lg:px-0">
+      <h3 className="font-medium text-copy [text-box:trim-start_cap_alphabetic]">
         {title}
       </h3>
       <p className="font-normal text-subdued">{place}</p>
@@ -28,9 +27,6 @@ const ProjectsSection = ({ title, children }) => (
       <SectionHeading title={title} />
     </div>
     <ul className="grid gap-16">{children}</ul>
-    <div className="px-3 md:px-18">
-      <ExpertiseActions />
-    </div>
   </section>
 );
 

@@ -47,3 +47,4 @@
 - `Step` prend `icon`, le pictogramme numéroté de la page actuelle, à la place du compteur.
 - `ProjectsSection` confine la mise en page des réalisations, visuel à gauche et description à droite, dessous sur téléphone, et prend `title` et des `Project`, chacun avec `image`, `alt`, `title` et `place`.
 - Les CTA passent en blanc sous un ancêtre `data-full-bleed`.
+- `ProjectsSection` ne porte pas de CTA, et ses légendes sont en 14 px, sourdes.
