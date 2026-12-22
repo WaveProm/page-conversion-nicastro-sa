@@ -27,7 +27,7 @@ const Page = () => (
       patternSrc="/pattern.svg"
       patternClass="opacity-50 mix-blend-overlay backdrop-saturate-120"
     >
-      <h1 className="text-white text-3xl md:text-6xl font-medium">
+      <h1 className="text-white text-[22px] leading-[1.15] md:text-[40px] xl:text-[44px] font-medium uppercase">
         Serrurerie & Construction Métallique
       </h1>
       <p className="text-white text-md md:text-4xl">
