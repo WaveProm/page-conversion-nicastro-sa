@@ -35,3 +35,4 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-22 | Gray veut comparer deux mises en page de la section bénéfices | les deux sont servies l'une sous l'autre, A en gauche-droite et B en photo bord à bord, et celle qu'il écarte sera retirée avec sa photo | |
 | 2026-12-22 | deux versions de la section bénéfices étaient à comparer | Gray garde la photo bord à bord, avec les éléments empilés | 16aa42b |
 | 2026-12-22 | le logo latéral devait passer par-dessus les photos bord à bord en inversant sa couleur, comme chez Maison Matron | `mix-blend-difference` sur une copie du logo en #dbdbc0, dont la différence avec le fond #f0f0fa redonne exactement #15153a, et une crème sur les photos sombres | |
+| 2026-12-22 | les CTA noirs ressortent peu sur les fonds sombres | blancs à texte noir sur chaque fond bord à bord, le héro compris, et noirs sur le fond clair | |

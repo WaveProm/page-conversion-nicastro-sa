@@ -4,6 +4,7 @@ import ExpertiseActions from "@/components/ExpertiseActions";
 import AutoplayVideo from "@/components/AutoplayVideo";
 import Watermarked from "@/components/Watermarked";
 import Section from "@/components/Section";
+import ProjectsSection, { Project } from "@/components/ProjectsSection";
 import Steps, { Step } from "@/components/Steps";
 import SplitSection from "@/components/SplitSection";
 import FullBleedSection from "@/components/FullBleedSection";
@@ -42,7 +43,7 @@ const Page = () => (
       </div>
       <LogoInfinitCarrousel className="short:my-2!" />
 
-      <div className="my-4 short:my-0">
+      <div data-full-bleed className="my-4 short:my-0">
         <ExpertiseActions />
       </div>
     </Hero>
@@ -153,7 +154,7 @@ const Page = () => (
         alt="Gros plan d'une pièce d'acier brut, sa surface marquée de rouille et d'éclats de métal."
       >
         <Steps>
-          <Step>
+          <Step icon="/pictogrammes/n1.svg">
             Contactez-nous par formulaire ou au{" "}
             <a
               href="tel:+41227962209"
@@ -163,26 +164,33 @@ const Page = () => (
             </a>{" "}
             pour bénéficier d'une prise en charge rapide.
           </Step>
-          <Step>
+          <Step icon="/pictogrammes/n2.svg">
             Nous concevons et planifions votre projet sur mesure dans les
             moindres détails.
           </Step>
-          <Step>
+          <Step icon="/pictogrammes/n3.svg">
             Nous fabriquons vos réalisations avec les meilleurs matériaux et
             méthodes.
           </Step>
-          <Step>
+          <Step icon="/pictogrammes/n4.svg">
             Nous installons avec précision dans le plus grand respect de votre
             propriété.
           </Step>
-          <Step>
+          <Step icon="/pictogrammes/n5.svg">
             Vous profitez de constructions durables, sécurisées et esthétiques.
           </Step>
         </Steps>
         <ExpertiseActions />
       </FullBleedSection>
 
-      <Section title="Quelques réalisations" />
+      <ProjectsSection title="Nos réalisations">
+        <Project
+          image="/visuals/shopfront-rue-du-stand.png"
+          alt="Vitrine en métal noir avec porte vitrée, dans une arcade en pierre, une passante devant au crépuscule."
+          title="Vitrine"
+          place="Rue du Stand"
+        />
+      </ProjectsSection>
     </Watermarked>
   </main>
 );

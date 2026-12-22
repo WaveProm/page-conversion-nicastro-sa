@@ -1,7 +1,18 @@
 .actions {
+  --surface: #000;
+  --label: #fff;
   --edge: 32px;
   --symbol-width: 1.14em;
   --symbol-gap: 0.5em;
+}
+
+[data-full-bleed] .actions {
+  --surface: #fff;
+  --label: #000;
+}
+
+[data-full-bleed] .actions img {
+  filter: invert(1);
 }
 
 .actions > a,
@@ -15,10 +26,10 @@
   min-height: 72px;
   margin: 0;
   padding: 23px calc(var(--edge) - 1px);
-  border: 1px solid #000;
+  border: 1px solid var(--surface);
   border-radius: 2px;
-  background: #000;
-  color: #fff;
+  background: var(--surface);
+  color: var(--label);
   text-align: start;
   text-wrap: balance;
 }
@@ -63,7 +74,7 @@
 
 .actions > a:focus-visible,
 .expertise > div > button:focus-visible {
-  outline: 2px solid #000;
+  outline: 2px solid var(--surface);
   outline-offset: 2px;
 }
 
