@@ -27,3 +27,4 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-22 | les CTA portaient les dégradés de waveprom.com, et Gray les veut en #000 | les deux CTA, formulaire et appel, ont un fond #000 uni et un texte blanc, leur forme de plaque gardée | 676069e |
 | 2026-12-22 | l'icône des CTA, à 48 px, était énorme à côté du libellé | les Human Interface Guidelines fixent la proportion : même corps et même graisse que le texte, échelle moyenne, soit environ 15 px de haut pour un libellé de 16 px, et 12 px entre deux boutons | |
 | 2026-12-22 | le tracé de `graph.3d` rempli d'un bloc perd ses quatre carreaux | le glyphe d'Apple est fait de couches, dont une qui efface, recomposées par un masque SVG dans leur ordre | |
+| 2026-12-22 | les HIG donnent 12 px entre deux boutons, et Gray avait fixé 8 px | 8 px partout, la règle de Gray primant sur les HIG | |
