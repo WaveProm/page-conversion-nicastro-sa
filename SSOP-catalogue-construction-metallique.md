@@ -41,3 +41,4 @@
 - Les CTA passent à 72 px de haut.
 - La section bénéfices existe en deux versions le temps du choix : A dans `SplitSection`, B dans `FullBleedSection`, qui confine une photo bord à bord, son voile et ses textes clairs, et prend `title`, `image`, `alt` et le contenu en enfants.
 - `Arguments` revient avec les trois bénéfices, et prend `className` pour ses colonnes.
+- La version B est gardée, ses trois bénéfices empilés à toute largeur, et la version A est retirée avec sa photo ; `Arguments` perd `className`.

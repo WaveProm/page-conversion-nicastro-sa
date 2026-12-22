@@ -5,8 +5,8 @@ export const Argument = ({ title, children }) => (
   </li>
 );
 
-const Arguments = ({ className = "", children }) => (
-  <ul className={`grid gap-8 ${className}`}>{children}</ul>
+const Arguments = ({ children }) => (
+  <ul className="grid gap-8">{children}</ul>
 );
 
 export default Arguments;

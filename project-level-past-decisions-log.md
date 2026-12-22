@@ -33,3 +33,4 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-22 | les CTA aux marges de SpaceX, 18 et 16 px pour 44 px de haut, ne respirent pas | 56 px de haut et 32 px de chaque côté, la mesure d'un grand bouton principal ; SpaceX ne donne que le rayon de 2 px | |
 | 2026-12-22 | les CTA de 56 px de haut manquent encore de marge verticale | 72 px de haut, soit 27 px au-dessus et en dessous du libellé, les marges de 32 px sur les côtés gardées | |
 | 2026-12-22 | Gray veut comparer deux mises en page de la section bénéfices | les deux sont servies l'une sous l'autre, A en gauche-droite et B en photo bord à bord, et celle qu'il écarte sera retirée avec sa photo | |
+| 2026-12-22 | deux versions de la section bénéfices étaient à comparer | Gray garde la photo bord à bord, avec les éléments empilés | 16aa42b |

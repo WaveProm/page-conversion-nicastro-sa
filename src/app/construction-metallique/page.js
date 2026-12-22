@@ -126,25 +126,6 @@ const Page = () => (
         </Credentials>
         <ExpertiseActions />
       </SplitSection>
-
-      <SplitSection
-        title="Pourquoi NICASTRO SA ?"
-        image="/visuals/steel-frame-corner-4x5.png"
-        alt="Angle d'un cadre en acier brut, la surface meulée brillant sous la lumière de l'atelier."
-      >
-        <Arguments>
-          <Argument title="Esthétique préservée">
-            Des lignes fines qui modernisent sans dénaturer
-          </Argument>
-          <Argument title="Sécurité accrue">
-            Des ouvrages qui protègent durablement
-          </Argument>
-          <Argument title="Sur-mesure sans friction">
-            Mesures justes, pose nette, délais tenus.
-          </Argument>
-        </Arguments>
-        <ExpertiseActions />
-      </SplitSection>
     </Watermarked>
 
     <FullBleedSection
@@ -152,7 +133,7 @@ const Page = () => (
       image="/visuals/steel-frame-corner-3x2.png"
       alt="Angle d'un cadre en acier brut, la surface meulée brillant sous la lumière de l'atelier."
     >
-      <Arguments className="md:grid-cols-3">
+      <Arguments>
         <Argument title="Esthétique préservée">
           Des lignes fines qui modernisent sans dénaturer
         </Argument>
