@@ -1,0 +1,23 @@
+# SSOP page /depannage
+
+## Formes
+
+| Donnée | Origine | Destination | Frontière | Forme | État illégal qu'elle interdit |
+| ------ | ------- | ----------- | --------- | ----- | ----------------------------- |
+| le copy de la page | l'artefact B, `/depannage` | le balisage de `src/app/depannage/page.js` | aucune, du texte écrit dans la page | les composants de /construction-metallique | une section au gabarit différent |
+
+## Contrôles
+
+| Module | Changement qu'il confine | Ce qu'un appelant doit savoir |
+| ------ | ------------------------ | ----------------------------- |
+| `EmergencyCard` | l'aspect du bouton d'urgence du héro | rien, le composant ne prend aucune prop |
+| `FullBleedSection` | le fond bord à bord, son voile et ses textes clairs | `media` remplace `image` et `alt` quand le fond est une vidéo |
+| `ExpertiseActions` | les CTA de la page | `hasCall` à `false` retire l'appel, quand une autre action le porte déjà |
+| `ServicesGrid` | les colonnes d'une grille de services | `isWide` à `false` la limite à trois colonnes |
+
+## Propriété
+
+| Fait | Propriétaire | Lecteurs | Écrivain |
+| ---- | ------------ | -------- | -------- |
+
+## Amendements
