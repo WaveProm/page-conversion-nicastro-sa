@@ -4,11 +4,11 @@ import styles from "./ExpertiseActions.module.css";
 
 const ExpertiseActions = () => (
   <div
-    className={`grid gap-2 md:grid-cols-[repeat(2,minmax(0,323px))] ${styles.actions}`}
+    className={`grid gap-3 md:grid-cols-[repeat(2,minmax(0,323px))] ${styles.actions}`}
   >
     <div className={styles.expertise}>
       <PopUpWrapper offer="expertise offerte" />
-      <img src="/pictogrammes/gear.svg" alt="" className={styles.icon} />
+      <img src="/pictogrammes/graph-3d.svg" alt="" className={styles.symbol} />
     </div>
     <CallButton />
   </div>

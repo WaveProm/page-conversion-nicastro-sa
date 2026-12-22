@@ -96,6 +96,11 @@ const Page = () => (
         image="/visuals/rahman-babayigit-company-van.png"
         alt="Rahman Babayigit, à la tête de NICASTRO SA, en pull noir au nom de l'entreprise, debout devant sa camionnette blanche, un conteneur jaune en arrière-plan."
       >
+        <p className="text-lg text-copy">
+          Notre équipe proactive réalise vos constructions métalliques sur
+          mesure rapidement et en garantit la qualité, la sécurité et la
+          durabilité.
+        </p>
         <Credentials>
           <Credential icon="/ge.svg">
             Artisans <br />

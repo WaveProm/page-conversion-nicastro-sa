@@ -1,13 +1,20 @@
+.actions {
+  --edge: 16px;
+  --symbol-width: 1.018em;
+  --symbol-gap: 0.5em;
+}
+
 .actions > a,
 .expertise > div > button {
   --chamfer: 24px;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  gap: var(--symbol-gap);
   width: 100%;
   min-width: 0;
   min-height: 64px;
   margin: 0;
-  padding: 7px 16px;
+  padding: 7px calc(var(--edge) - 1px);
   border: 1px solid transparent;
   border-radius: 0;
   clip-path: polygon(
@@ -19,29 +26,31 @@
   );
   background: #000;
   color: #fff;
-  text-align: center;
+  text-align: start;
   text-wrap: balance;
 }
 
+.actions > a > img {
+  flex: none;
+  width: 0.9em;
+}
+
 .expertise {
-  --inset: 8px;
-  --icon: 48px;
-  --icon-gap: max(0.5em, 1em - (1lh - 1cap) / 2);
   position: relative;
 }
 
 .expertise > div > button {
-  justify-content: start;
-  padding-inline: calc(var(--inset) + var(--icon) + var(--icon-gap) - 1px) 17px;
-  text-align: start;
+  padding-left: calc(
+    var(--edge) + var(--symbol-width) + var(--symbol-gap) - 1px
+  );
 }
 
-.icon {
+.symbol {
   position: absolute;
-  top: calc(50% - var(--icon) / 2);
-  left: var(--inset);
-  width: var(--icon);
-  height: var(--icon);
+  top: 50%;
+  left: var(--edge);
+  width: var(--symbol-width);
+  transform: translateY(-50%);
   pointer-events: none;
 }
 
