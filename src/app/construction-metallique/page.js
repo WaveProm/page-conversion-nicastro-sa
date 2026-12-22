@@ -46,7 +46,7 @@ const Page = () => (
           subtitle="Pour des accès sécurisés fluides."
         >
           <Service icon="/pictogrammes/coupefeu.svg">
-            Portes coupe feu & blindées
+            Portes coupe-feu & blindées
           </Service>
           <Service icon="/pictogrammes/securite.svg">
             Contrôle d'accès & haute sécurité
