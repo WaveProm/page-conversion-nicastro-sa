@@ -6,7 +6,7 @@ import Watermarked from "@/components/Watermarked";
 import ServicesSection, { Service } from "@/components/ServicesSection";
 
 const Page = () => (
-  <main className="bg-paper text-ink font-sans">
+  <main data-theme="light" className="bg-paper text-ink font-sans">
     <Hero
       video={
         <AutoplayVideo
@@ -18,20 +18,18 @@ const Page = () => (
       patternSrc="/pattern.svg"
       patternClass="opacity-50 mix-blend-overlay backdrop-saturate-120"
     >
-      <h1 className="text-white text-3xl md:text-6xl font-extralight">
+      <h1 className="text-white text-3xl md:text-6xl font-medium">
         Serrurerie & Construction Métallique
       </h1>
-      <p className="text-white text-md md:text-4xl font-extralight">
+      <p className="text-white text-md md:text-4xl">
         Durable | Précis | Sécurisé | Rapide | Esthétique
       </p>
       <div className="flex flex-row gap-4 pb-4">
         <div className="py-2 px-2 border border-[#bba201] w-fit">
-          <p className="text-white text-lg font-extralight">Depuis 1983</p>
+          <p className="text-white text-lg">Depuis 1983</p>
         </div>
         <div className="py-2 px-2 border border-[#bba201] w-fit">
-          <p className="text-white text-lg font-extralight">
-            + 20'000 Interventions
-          </p>
+          <p className="text-white text-lg">+ 20'000 Interventions</p>
         </div>
       </div>
       <LogoInfinitCarrousel />
@@ -46,23 +44,31 @@ const Page = () => (
           subtitle="Pour des accès sécurisés fluides."
         >
           <Service icon="/pictogrammes/coupefeu.svg">
-            Portes coupe-feu & blindées
+            Portes coupe-feu &
+            <br />
+            blindées
           </Service>
           <Service icon="/pictogrammes/securite.svg">
-            Contrôle d'accès & haute sécurité
+            Contrôle d'accès &
+            <br />
+            haute sécurité
           </Service>
           <Service icon="/pictogrammes/grille.svg">
-            Grilles de sécurité fixes & amovibles
+            Grilles de sécurité fixes &
+            <br />
+            amovibles
           </Service>
           <Service icon="/pictogrammes/portail.svg">
-            Portails battants & coulissants
+            Portails battants &
+            <br />
+            coulissants
           </Service>
           <Service icon="/pictogrammes/cloture.svg">
-            Clôtures & barrières
+            Clôtures &
+            <br />
+            barrières
           </Service>
-          <Service icon="/pictogrammes/vitrerie.svg">
-            Vitrines
-          </Service>
+          <Service icon="/pictogrammes/vitrerie.svg">Vitrines</Service>
         </ServicesSection>
       </div>
     </Watermarked>

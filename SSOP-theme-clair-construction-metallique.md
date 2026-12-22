@@ -32,3 +32,5 @@
 - `ServicesSection` rend `ExpertiseActions` sous son contenu, sans prop, puisque chaque section de services porte ces deux CTA.
 - Le visuel de `ServicesSection` est un placeholder noir 3:2 rendu par la section, sans prop, jusqu'au choix des visuels.
 - Le logo latéral et les icônes sont des `<img>`, et `Service` prend dans `icon` le chemin du fichier dans `public/`.
+- `ServicesSection` pose le visuel à gauche et le contenu à droite dès 1024 px, et confine la grille de la liste ; `Service` prend un texte que la page coupe elle-même en deux lignes.
+- `globals.css` confine aussi les graisses des pages claires : `main` porte `data-theme="light"`, et les graisses fines y valent 400, la fenêtre du formulaire et le bouton flottant compris.

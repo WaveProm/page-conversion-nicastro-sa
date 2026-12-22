@@ -10,7 +10,7 @@ const Watermarked = ({ children }) => (
         className="sticky top-0 h-screen w-full"
       />
     </div>
-    <div className="lg:me-[calc(1%+var(--gutter-width)+48px)]">{children}</div>
+    <div className="lg:mr-[calc(1%+var(--gutter-width)+48px)]">{children}</div>
   </div>
 );
 

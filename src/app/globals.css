@@ -8,6 +8,11 @@
   --color-ink: #010b13;
 }
 
+:root:has(main[data-theme="light"]) {
+  --font-weight-extralight: 400;
+  --font-weight-light: 400;
+}
+
 body {
   background-color: black;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
