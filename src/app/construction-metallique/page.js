@@ -4,6 +4,7 @@ import ExpertiseActions from "@/components/ExpertiseActions";
 import AutoplayVideo from "@/components/AutoplayVideo";
 import Watermarked from "@/components/Watermarked";
 import Section from "@/components/Section";
+import Steps, { Step } from "@/components/Steps";
 import SplitSection from "@/components/SplitSection";
 import FullBleedSection from "@/components/FullBleedSection";
 import Arguments, { Argument } from "@/components/Arguments";
@@ -126,28 +127,61 @@ const Page = () => (
         </Credentials>
         <ExpertiseActions />
       </SplitSection>
-    </Watermarked>
 
-    <FullBleedSection
-      title="Pourquoi NICASTRO SA ?"
-      image="/visuals/steel-frame-corner-3x2.png"
-      alt="Angle d'un cadre en acier brut, la surface meulée brillant sous la lumière de l'atelier."
-    >
-      <Arguments>
-        <Argument title="Esthétique préservée">
-          Des lignes fines qui modernisent sans dénaturer
-        </Argument>
-        <Argument title="Sécurité accrue">
-          Des ouvrages qui protègent durablement
-        </Argument>
-        <Argument title="Sur-mesure sans friction">
-          Mesures justes, pose nette, délais tenus.
-        </Argument>
-      </Arguments>
-      <ExpertiseActions />
-    </FullBleedSection>
+      <FullBleedSection
+        title="Pourquoi NICASTRO SA ?"
+        image="/visuals/steel-frame-corner-3x2.png"
+        alt="Angle d'un cadre en acier brut, la surface meulée brillant sous la lumière de l'atelier."
+      >
+        <Arguments>
+          <Argument title="Esthétique préservée">
+            Des lignes fines qui modernisent sans dénaturer
+          </Argument>
+          <Argument title="Sécurité accrue">
+            Des ouvrages qui protègent durablement
+          </Argument>
+          <Argument title="Sur-mesure sans friction">
+            Mesures justes, pose nette, délais tenus.
+          </Argument>
+        </Arguments>
+        <ExpertiseActions />
+      </FullBleedSection>
 
-    <Watermarked>
+      <FullBleedSection
+        title="Les 5 étapes pour réaliser votre projet"
+        image="/visuals/steel-piece-close-up-3x2.png"
+        alt="Gros plan d'une pièce d'acier brut, sa surface marquée de rouille et d'éclats de métal."
+      >
+        <Steps>
+          <Step>
+            Contactez-nous par formulaire ou au{" "}
+            <a
+              href="tel:+41227962209"
+              className="whitespace-nowrap underline underline-offset-4"
+            >
+              +41 22 796 22 09
+            </a>{" "}
+            pour bénéficier d'une prise en charge rapide.
+          </Step>
+          <Step>
+            Nous concevons et planifions votre projet sur mesure dans les
+            moindres détails.
+          </Step>
+          <Step>
+            Nous fabriquons vos réalisations avec les meilleurs matériaux et
+            méthodes.
+          </Step>
+          <Step>
+            Nous installons avec précision dans le plus grand respect de votre
+            propriété.
+          </Step>
+          <Step>
+            Vous profitez de constructions durables, sécurisées et esthétiques.
+          </Step>
+        </Steps>
+        <ExpertiseActions />
+      </FullBleedSection>
+
       <Section title="Quelques réalisations" />
     </Watermarked>
   </main>
