@@ -1,0 +1,29 @@
+# SSOP thème clair, vidéo du héro, première section de services et logo latéral de /construction-metallique
+
+## Formes
+
+| Donnée | Origine | Destination | Frontière | Forme | État illégal qu'elle interdit |
+| ------ | ------- | ----------- | --------- | ----- | ----------------------------- |
+| le refus de lecture de la vidéo | le navigateur, par la promesse rejetée de `play()` | le bouton « Lire la vidéo » d'`AutoplayVideo` | `refuse` dans `keepPlaying`, qui lit le nom de l'erreur | un booléen, vrai sur `NotAllowedError`, faux sur l'événement `playing` | une vidéo figée que la page croit en lecture |
+| le contenu d'une section de services | le balisage de la page | `ServicesSection` et `Service` | aucune, des props passées en mémoire | `title` et `subtitle` en chaînes, un `Service` par ligne de la liste avec son `icon` | une ligne de liste sans icône, puisque l'icône et le texte arrivent par le même élément |
+
+## Contrôles
+
+| Module | Changement qu'il confine | Ce qu'un appelant doit savoir |
+| ------ | ------------------------ | ----------------------------- |
+| `keepPlaying` | les règles de lecture automatique de WebKit : ce qui permet, ce qui refuse, ce qui relance | il rend `play`, `pause` et `release`, et `release` s'appelle au démontage |
+| `playInView` | quand une vidéo joue : à l'écran, jamais hors de l'écran | il rend la fonction qui arrête tout |
+| `AutoplayVideo` | l'allure d'une vidéo de fond et ce que voit le visiteur quand elle est refusée | `src` et `poster`, et un parent positionné qu'elle remplit |
+| `Hero` | la mise en page du héro | `video`, qui remplace la vidéo par défaut, et les props déjà en place |
+| `ServicesSection` | la mise en page de toutes les sections de services : contenu au-dessus, visuel 3:2 dessous | `title`, `subtitle`, et des `Service` en enfants |
+| `Watermarked` | la place du logo typographique au bord droit et la marge que le contenu lui laisse | rien, il enveloppe ce qui défile à côté du logo |
+| `globals.css` | les couleurs et la police des pages claires | `paper`, `ink` et `font-sans`, que seule une page claire emploie |
+
+## Propriété
+
+| Fait | Propriétaire | Lecteurs | Écrivain |
+| ---- | ------------ | -------- | -------- |
+| la lecture de la vidéo est refusée | `AutoplayVideo` | son bouton « Lire la vidéo » | `keepPlaying`, par le rappel qu'il reçoit |
+| les vidéos qui attendent un geste | `keepPlaying` | `keepPlaying` | `keepPlaying` |
+
+## Amendements
