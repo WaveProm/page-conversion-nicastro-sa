@@ -1,6 +1,6 @@
 .actions {
   --edge: 16px;
-  --symbol-width: 1.018em;
+  --symbol-width: 1.29em;
   --symbol-gap: 0.5em;
 }
 
@@ -9,6 +9,7 @@
   --chamfer: 24px;
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: var(--symbol-gap);
   width: 100%;
   min-width: 0;
@@ -32,7 +33,7 @@
 
 .actions > a > img {
   flex: none;
-  width: 0.9em;
+  width: 1.14em;
 }
 
 .expertise {
@@ -47,11 +48,24 @@
 
 .symbol {
   position: absolute;
-  top: 50%;
-  left: var(--edge);
-  width: var(--symbol-width);
-  transform: translateY(-50%);
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--symbol-gap);
+  padding-inline: var(--edge);
+  text-wrap: balance;
   pointer-events: none;
+}
+
+.symbol::after {
+  content: attr(data-label);
+  visibility: hidden;
+}
+
+.symbol > img {
+  flex: none;
+  width: var(--symbol-width);
 }
 
 .actions > a:focus-visible,
@@ -59,4 +73,12 @@
   outline: none;
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+@media (min-width: 1024px) {
+  @container (max-width: 559px) {
+    .actions {
+      max-width: 378px;
+    }
+  }
 }

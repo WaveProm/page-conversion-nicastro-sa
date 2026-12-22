@@ -34,3 +34,5 @@
 - L'icône `gear` est posée directement sur la plaque noire, sans plaque derrière elle, à 8 px des bords.
 - `ExpertiseActions.module.css` règle les symboles des CTA sur le corps du libellé, à l'échelle moyenne de SF Symbols, `graph.3d` pour l'expertise et `app.background.dotted` pour l'appel, et `gear` est retiré.
 - `Section` et `SplitSection` font au moins un écran de haut et centrent leur contenu.
+- Les boutons épousent leur contenu dès 768 px, et leur symbole et leur libellé sont centrés ensemble ; les symboles passent à la grande échelle de SF Symbols, environ 18 px de haut.
+- `SplitSection` réserve 560 px au contenu dès 1280 px, la largeur des deux boutons sur une ligne, et la photo prend le reste ; sous cette largeur, sur ordinateur, la paire se limite à 378 px.
