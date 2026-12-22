@@ -39,3 +39,5 @@
 - `ExpertiseActions` pose les deux CTA côte à côte dès 768 px et empilés en pleine largeur en dessous, à 8 px l'un de l'autre, au lieu d'une seule rangée à toute largeur.
 - `ServicesSection` possède ses marges et ses espacements, au lieu de reprendre ceux du modèle : la colonne de texte s'étire sur la hauteur du visuel et partage l'espace libre entre ses trois blocs.
 - Le visuel de `ServicesSection` touche le bord gauche de la page à toute largeur, et la marge gauche de 72 px ne reste qu'à la colonne de texte quand elle est au-dessus du visuel.
+- `ServicesSection` pose ses espacements sur une échelle fixe de base 8 px, 8, 16, 32, 48, 64 et 96, et centre la colonne de texte face au visuel, au lieu d'étirer les écarts sur la hauteur libre.
+- `ContactOverlay` confine aussi les pages où le bouton flottant ne s'affiche pas, lues dans l'adresse.
