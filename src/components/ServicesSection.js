@@ -21,7 +21,7 @@ const ServicesSection = ({ title, subtitle, children }) => (
           </ul>
         </div>
       </div>
-      <div className="mt-4 lg:mt-8">
+      <div className="mt-8 lg:mt-12">
         <ExpertiseActions isOnPaper />
       </div>
     </div>

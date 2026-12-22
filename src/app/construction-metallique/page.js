@@ -34,7 +34,9 @@ const Page = () => (
       </div>
       <LogoInfinitCarrousel />
 
-      <ExpertiseActions />
+      <div className="my-4">
+        <ExpertiseActions />
+      </div>
     </Hero>
 
     <Watermarked>
