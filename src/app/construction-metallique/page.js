@@ -40,39 +40,37 @@ const Page = () => (
     </Hero>
 
     <Watermarked>
-      <div className="mx-auto flex w-full max-w-[1440px] flex-col gap-24 py-12 lg:w-[calc(100%-32px)] lg:gap-32 lg:py-16">
-        <ServicesSection
-          title="Serrurerie, Sécurité & Vitrerie"
-          subtitle="Pour des accès sécurisés fluides."
-        >
-          <Service icon="/pictogrammes/coupefeu.svg">
-            Portes coupe-feu &
-            <br />
-            blindées
-          </Service>
-          <Service icon="/pictogrammes/securite.svg">
-            Contrôle d'accès &
-            <br />
-            haute sécurité
-          </Service>
-          <Service icon="/pictogrammes/grille.svg">
-            Grilles de sécurité fixes &
-            <br />
-            amovibles
-          </Service>
-          <Service icon="/pictogrammes/portail.svg">
-            Portails battants &
-            <br />
-            coulissants
-          </Service>
-          <Service icon="/pictogrammes/cloture.svg">
-            Clôtures &
-            <br />
-            barrières
-          </Service>
-          <Service icon="/pictogrammes/vitrerie.svg">Vitrines</Service>
-        </ServicesSection>
-      </div>
+      <ServicesSection
+        title="Serrurerie, Sécurité & Vitrerie"
+        subtitle="Pour des accès sécurisés fluides."
+      >
+        <Service icon="/pictogrammes/coupefeu.svg">
+          Portes coupe-feu &
+          <br />
+          blindées
+        </Service>
+        <Service icon="/pictogrammes/securite.svg">
+          Contrôle d'accès &
+          <br />
+          haute sécurité
+        </Service>
+        <Service icon="/pictogrammes/grille.svg">
+          Grilles de sécurité fixes &
+          <br />
+          amovibles
+        </Service>
+        <Service icon="/pictogrammes/portail.svg">
+          Portails battants &
+          <br />
+          coulissants
+        </Service>
+        <Service icon="/pictogrammes/cloture.svg">
+          Clôtures &
+          <br />
+          barrières
+        </Service>
+        <Service icon="/pictogrammes/vitrerie.svg">Vitrines</Service>
+      </ServicesSection>
     </Watermarked>
   </main>
 );

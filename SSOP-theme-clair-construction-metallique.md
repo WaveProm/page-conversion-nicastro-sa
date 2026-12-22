@@ -36,3 +36,5 @@
 - `globals.css` confine aussi les graisses des pages claires : `main` porte `data-theme="light"`, et les graisses fines y valent 400, la fenêtre du formulaire et le bouton flottant compris.
 - `ServicesSection` reprend chaque mesure de `side_visual_section.tsx` de Maison Matron, et son placeholder noir est en 4:5, le ratio de la photo du modèle, au lieu de 3:2.
 - `ExpertiseActions` tient les deux CTA sur une seule rangée, à 8 px l'un de l'autre à toute largeur : chaque bouton rétrécit depuis 323 px, et son libellé passe sur deux lignes quand la place manque.
+- `ExpertiseActions` pose les deux CTA côte à côte dès 768 px et empilés en pleine largeur en dessous, à 8 px l'un de l'autre, au lieu d'une seule rangée à toute largeur.
+- `ServicesSection` possède ses marges et ses espacements, au lieu de reprendre ceux du modèle : la colonne de texte s'étire sur la hauteur du visuel et partage l'espace libre entre ses trois blocs.
