@@ -50,3 +50,5 @@
 - `ProjectsSection` ne porte pas de CTA, et ses légendes sont en 14 px, sourdes.
 - `Step` revient au compteur, précédé de « # », sans pictogramme.
 - Les légendes de `ProjectsSection` passent de 14 à 18 px.
+- `ExpertiseActions` pose les CTA en verre dépoli blanc sous un ancêtre `data-full-bleed`, et prend `backdrop`, la copie floutée de la photo de la section ; sans `backdrop`, sur une vidéo, le verre floute ce qui bouge derrière lui.
+- `FullBleedSection` est le seul ancêtre positionné de ses CTA, pour que la copie floutée se cale sur sa photo sans script.
