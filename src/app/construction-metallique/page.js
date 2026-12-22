@@ -154,7 +154,7 @@ const Page = () => (
         alt="Gros plan d'une pièce d'acier brut, sa surface marquée de rouille et d'éclats de métal."
       >
         <Steps>
-          <Step icon="/pictogrammes/n1.svg">
+          <Step>
             Contactez-nous par formulaire ou au{" "}
             <a
               href="tel:+41227962209"
@@ -164,19 +164,19 @@ const Page = () => (
             </a>{" "}
             pour bénéficier d'une prise en charge rapide.
           </Step>
-          <Step icon="/pictogrammes/n2.svg">
+          <Step>
             Nous concevons et planifions votre projet sur mesure dans les
             moindres détails.
           </Step>
-          <Step icon="/pictogrammes/n3.svg">
+          <Step>
             Nous fabriquons vos réalisations avec les meilleurs matériaux et
             méthodes.
           </Step>
-          <Step icon="/pictogrammes/n4.svg">
+          <Step>
             Nous installons avec précision dans le plus grand respect de votre
             propriété.
           </Step>
-          <Step icon="/pictogrammes/n5.svg">
+          <Step>
             Vous profitez de constructions durables, sécurisées et esthétiques.
           </Step>
         </Steps>
