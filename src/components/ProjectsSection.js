@@ -12,7 +12,7 @@ export const Project = ({ image, alt, title, place }) => (
         className="object-cover"
       />
     </div>
-    <div className="px-3 text-sm leading-5 md:px-18 lg:px-0">
+    <div className="px-3 text-lg leading-6 md:px-18 lg:px-0">
       <h3 className="font-medium text-copy [text-box:trim-start_cap_alphabetic]">
         {title}
       </h3>

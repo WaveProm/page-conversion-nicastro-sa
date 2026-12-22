@@ -49,3 +49,4 @@
 - Les CTA passent en blanc sous un ancêtre `data-full-bleed`.
 - `ProjectsSection` ne porte pas de CTA, et ses légendes sont en 14 px, sourdes.
 - `Step` revient au compteur, précédé de « # », sans pictogramme.
+- Les légendes de `ProjectsSection` passent de 14 à 18 px.

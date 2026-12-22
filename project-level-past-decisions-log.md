@@ -38,3 +38,4 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-22 | les CTA noirs ressortent peu sur les fonds sombres | blancs à texte noir sur chaque fond bord à bord, le héro compris, et noirs sur le fond clair | |
 | 2026-12-22 | chaque section portait les deux CTA, réalisations comprises | les réalisations n'en portent pas, et leurs légendes passent à 14 px dans les gris-bleus de la page | |
 | 2026-12-22 | les pictogrammes #1 à #5 de la page actuelle changeaient toutes les proportions des étapes | les numéros reprennent leur taille et leur graisse d'avant, avec un « # » devant | 86d4912 |
+| 2026-12-22 | les légendes des réalisations, à 14 px, sont trop petites | 18 px, la taille du texte courant, teintes gardées | |
