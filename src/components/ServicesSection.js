@@ -10,15 +10,13 @@ export const Service = ({ icon, children }) => (
 );
 
 const ServicesSection = ({ title, subtitle, image, alt, children }) => (
-  <section className="flex min-h-svh flex-col justify-center gap-16 py-16 lg:max-w-[1420px] lg:flex-row-reverse lg:flex-wrap lg:content-center lg:items-center lg:py-24 lg:pr-6 2xl:gap-24">
-    <div className="flex flex-col gap-12 px-3 md:px-18 lg:min-w-0 lg:flex-1 lg:px-0">
+  <section className="flex min-h-svh flex-col justify-center gap-16 py-16 lg:max-w-[1420px] lg:flex-row-reverse lg:flex-wrap lg:content-center lg:items-start lg:py-24 lg:pr-6 2xl:gap-24">
+    <div className="@container flex flex-col gap-12 px-3 md:px-18 lg:min-w-0 lg:flex-1 lg:gap-16 lg:px-0">
       <SectionHeading title={title} subtitle={subtitle} />
-      <div className="@container">
-        <ul className="grid auto-rows-fr justify-start gap-y-8 text-lg text-copy @[480px]:grid-cols-[auto_auto] @[480px]:gap-x-4 @[480px]:text-base @[568px]:grid-cols-2 @[568px]:justify-stretch @[568px]:gap-x-2 @[568px]:text-lg">
-          {children}
-        </ul>
-      </div>
-      <ExpertiseActions isOnPaper />
+      <ul className="grid auto-rows-fr justify-start gap-y-10 text-lg text-copy @[480px]:grid-cols-[auto_auto] @[480px]:gap-x-4 @[480px]:gap-y-12 @[480px]:text-base @[568px]:grid-cols-2 @[568px]:justify-stretch @[568px]:gap-x-2 @[568px]:text-lg">
+        {children}
+      </ul>
+      <ExpertiseActions />
     </div>
     <div className="relative aspect-4/5 lg:min-w-0 lg:flex-1">
       <Image

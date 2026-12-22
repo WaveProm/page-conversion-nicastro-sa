@@ -45,3 +45,6 @@
 - `SectionHeading` confine la hiérarchie du titre et du sous-titre d'une section : même corps, aucun écart, et la teinte seule qui les distingue.
 - `FramedServicesSection` est une proposition à comparer avec `ServicesSection`, aux mêmes props et au même contenu : conteneur à filets, panneau bleu nuit qui porte la photo, panneau clair qui porte la liste et les CTA.
 - `globals.css` confine aussi les teintes gris-bleu des pages claires : `navy`, le bleu du logo, `subdued`, `copy`, `line` et `panel`.
+- `FramedServicesSection` quitte la page et le dépôt, la version actuelle gardée ; la proposition reste dans l'historique au commit 63aa4a3.
+- `ExpertiseActions` confine la forme et les couleurs des CTA dans son module CSS, une plaque au coin coupé, et ne prend plus aucune prop ; `CallButton` ne confine plus que le numéro.
+- `SectionHeading` règle son corps sur la largeur de sa colonne, et rogne le haut du titre à la hauteur de ses capitales pour qu'il s'aligne sur le visuel.

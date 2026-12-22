@@ -4,38 +4,6 @@ import ExpertiseActions from "@/components/ExpertiseActions";
 import AutoplayVideo from "@/components/AutoplayVideo";
 import Watermarked from "@/components/Watermarked";
 import ServicesSection, { Service } from "@/components/ServicesSection";
-import FramedServicesSection from "@/components/FramedServicesSection";
-
-const LocksmithServices = () => (
-  <>
-    <Service icon="/pictogrammes/coupefeu.svg">
-      Portes coupe-feu &
-      <br />
-      blindées
-    </Service>
-    <Service icon="/pictogrammes/securite.svg">
-      Contrôle d'accès &
-      <br />
-      haute sécurité
-    </Service>
-    <Service icon="/pictogrammes/grille.svg">
-      Grilles de sécurité fixes &
-      <br />
-      amovibles
-    </Service>
-    <Service icon="/pictogrammes/portail.svg">
-      Portails battants &
-      <br />
-      coulissants
-    </Service>
-    <Service icon="/pictogrammes/cloture.svg">
-      Clôtures &
-      <br />
-      barrières
-    </Service>
-    <Service icon="/pictogrammes/vitrerie.svg">Vitrines</Service>
-  </>
-);
 
 const Page = () => (
   <main data-theme="light" className="bg-paper text-ink font-sans">
@@ -74,20 +42,37 @@ const Page = () => (
     <Watermarked>
       <ServicesSection
         title="Serrurerie, Sécurité & Vitrerie"
-        subtitle="Pour des accès sécurisés fluides."
-        image="/visuals/yellow-glazed-door.png"
+        subtitle="Vos accès sécurisés fluides."
+        image="/visuals/locksmith-yellow-door.png"
         alt="Une porte métallique jaune vif à deux vantaux inégaux, vitrée dans sa moitié haute et surmontée de quatre carreaux, dans un mur clair, un lecteur de badge à sa droite."
       >
-        <LocksmithServices />
+        <Service icon="/pictogrammes/coupefeu.svg">
+          Portes coupe-feu &
+          <br />
+          blindées
+        </Service>
+        <Service icon="/pictogrammes/securite.svg">
+          Contrôle d'accès &
+          <br />
+          haute sécurité
+        </Service>
+        <Service icon="/pictogrammes/grille.svg">
+          Grilles de sécurité fixes &
+          <br />
+          amovibles
+        </Service>
+        <Service icon="/pictogrammes/portail.svg">
+          Portails battants &
+          <br />
+          coulissants
+        </Service>
+        <Service icon="/pictogrammes/cloture.svg">
+          Clôtures &
+          <br />
+          barrières
+        </Service>
+        <Service icon="/pictogrammes/vitrerie.svg">Vitrines</Service>
       </ServicesSection>
-      <FramedServicesSection
-        title="Serrurerie, Sécurité & Vitrerie"
-        subtitle="Pour des accès sécurisés fluides."
-        image="/visuals/yellow-glazed-door.png"
-        alt="Une porte métallique jaune vif à deux vantaux inégaux, vitrée dans sa moitié haute et surmontée de quatre carreaux, dans un mur clair, un lecteur de badge à sa droite."
-      >
-        <LocksmithServices />
-      </FramedServicesSection>
     </Watermarked>
   </main>
 );
