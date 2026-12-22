@@ -29,3 +29,4 @@
 - `Figure` est retiré, ses deux chiffres passant dans le sous-titre, et `Credentials` pose ses gages sur deux colonnes à toute largeur.
 - `Arguments` est retiré avec les trois bénéfices, la section ne parlant plus que de l'entreprise ; un texte sur l'entreprise prendra leur place.
 - `SectionHeading` donne 500 au titre et 400 au sous-titre, et `globals.css` donne 500 au titre de la fenêtre du formulaire sur les pages claires, son code restant tel quel.
+- `SplitSection` montre sous 1024 px le titre, le sous-titre, le visuel, les éléments puis les CTA, et garde sa mise en page gauche-droite au-dessus.
