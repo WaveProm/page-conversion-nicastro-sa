@@ -43,6 +43,8 @@ const Page = () => (
       <ServicesSection
         title="Serrurerie, Sécurité & Vitrerie"
         subtitle="Pour des accès sécurisés fluides."
+        image="/visuals/yellow-glazed-door.png"
+        alt="Une porte métallique jaune vif à deux vantaux inégaux, vitrée dans sa moitié haute et surmontée de quatre carreaux, dans un mur gris, un lecteur de badge à sa droite."
       >
         <Service icon="/pictogrammes/coupefeu.svg">
           Portes coupe-feu &

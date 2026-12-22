@@ -1,3 +1,4 @@
+import Image from "next/image";
 import ExpertiseActions from "@/components/ExpertiseActions";
 
 export const Service = ({ icon, children }) => (
@@ -7,7 +8,7 @@ export const Service = ({ icon, children }) => (
   </li>
 );
 
-const ServicesSection = ({ title, subtitle, children }) => (
+const ServicesSection = ({ title, subtitle, image, alt, children }) => (
   <section className="flex min-h-svh flex-col justify-center gap-16 py-16 lg:max-w-[1420px] lg:flex-row-reverse lg:flex-wrap lg:content-center lg:items-center lg:py-24 lg:pr-6 2xl:gap-24">
     <div className="flex flex-col gap-12 px-3 md:px-18 lg:min-w-0 lg:flex-1 lg:px-0">
       <div className="space-y-4">
@@ -23,10 +24,15 @@ const ServicesSection = ({ title, subtitle, children }) => (
       </div>
       <ExpertiseActions isOnPaper />
     </div>
-    <div
-      aria-hidden="true"
-      className="aspect-4/5 bg-black lg:min-w-0 lg:flex-1"
-    />
+    <div className="relative aspect-4/5 lg:min-w-0 lg:flex-1">
+      <Image
+        src={image}
+        alt={alt}
+        fill
+        sizes="(min-width: 1024px) 42vw, 100vw"
+        className="object-cover"
+      />
+    </div>
   </section>
 );
 

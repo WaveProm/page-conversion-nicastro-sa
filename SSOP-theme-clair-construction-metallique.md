@@ -41,3 +41,4 @@
 - Le visuel de `ServicesSection` touche le bord gauche de la page à toute largeur, et la marge gauche de 72 px ne reste qu'à la colonne de texte quand elle est au-dessus du visuel.
 - `ServicesSection` pose ses espacements sur une échelle fixe de base 8 px, 8, 16, 32, 48, 64 et 96, et centre la colonne de texte face au visuel, au lieu d'étirer les écarts sur la hauteur libre.
 - `ContactOverlay` confine aussi les pages où le bouton flottant ne s'affiche pas, lues dans l'adresse.
+- `ServicesSection` prend `image` et `alt`, et pose la photo en 4:5 par le composant `Image`, en qualité 100, à la place du placeholder noir.
