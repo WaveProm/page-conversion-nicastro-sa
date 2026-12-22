@@ -25,7 +25,7 @@ const Page = () => (
       heightClass="h-[calc(100svh-1px)] min-h-[552px] landscape:min-h-[582px]"
       contentClass="pt-28 pb-4 md:pb-12"
       patternSrc="/pattern.svg"
-      patternClass="opacity-50 mix-blend-overlay backdrop-saturate-120"
+      patternClass="object-bottom opacity-50 mix-blend-overlay backdrop-saturate-120"
     >
       <h1 className="text-white text-[22px] leading-[1.15] md:text-[40px] xl:text-[44px] font-medium uppercase">
         Serrurerie & Construction Métallique
