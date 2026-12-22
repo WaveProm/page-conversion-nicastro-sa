@@ -17,7 +17,7 @@ export const Figure = ({ children }) => (
 
 const Credentials = ({ children }) => (
   <div className="@container">
-    <ul className="grid grid-cols-2 gap-x-4 gap-y-8 text-base leading-snug text-copy @[600px]:grid-cols-3 @[600px]:text-lg @[1100px]:grid-cols-6">
+    <ul className="grid grid-cols-2 gap-x-4 gap-y-8 text-base leading-snug text-copy @[500px]:grid-cols-3 @[500px]:text-lg">
       {children}
     </ul>
   </div>

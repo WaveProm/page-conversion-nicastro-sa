@@ -24,3 +24,5 @@
 ## Amendements
 - `Figure` rend un gage qui est un chiffre, sans icône, dans la même grille que les `Credential`.
 - `Hero` prend `heightClass` et `contentClass`, dont les valeurs par défaut gardent le héro de / et de /backup, et /construction-metallique y met un écran moins 1 px et un contenu placé sous les logos.
+- `SplitSection` confine la mise en page gauche-droite, photo 4:5 au bord gauche et contenu à droite, et prend `title`, `subtitle`, `image`, `alt` et le contenu en enfants.
+- `SectionHeading` confine la hiérarchie du titre et du sous-titre, partagée par `Section` et `SplitSection`.

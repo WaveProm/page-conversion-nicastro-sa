@@ -6,7 +6,7 @@ export const Argument = ({ title, children }) => (
 );
 
 const Arguments = ({ children }) => (
-  <ul className="grid gap-8 md:grid-cols-3 md:gap-4">{children}</ul>
+  <ul className="grid gap-8">{children}</ul>
 );
 
 export default Arguments;

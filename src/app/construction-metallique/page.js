@@ -4,6 +4,7 @@ import ExpertiseActions from "@/components/ExpertiseActions";
 import AutoplayVideo from "@/components/AutoplayVideo";
 import Watermarked from "@/components/Watermarked";
 import Section from "@/components/Section";
+import SplitSection from "@/components/SplitSection";
 import ServicesGrid, { Service } from "@/components/ServicesGrid";
 import Arguments, { Argument } from "@/components/Arguments";
 import Credentials, { Credential, Figure } from "@/components/Credentials";
@@ -90,7 +91,12 @@ const Page = () => (
         <ExpertiseActions />
       </Section>
 
-      <Section title="Pourquoi NICASTRO SA ?" subtitle="Un gage de précision">
+      <SplitSection
+        title="Pourquoi NICASTRO SA ?"
+        subtitle="Un gage de précision"
+        image="/visuals/rahman-babayigit-company-van.png"
+        alt="Rahman Babayigit, à la tête de NICASTRO SA, en pull noir au nom de l'entreprise, debout devant sa camionnette blanche, un conteneur jaune en arrière-plan."
+      >
         <Arguments>
           <Argument title="Esthétique préservée">
             Des lignes fines qui modernisent sans dénaturer
@@ -133,7 +139,7 @@ const Page = () => (
         </Credentials>
         <ExpertiseActions />
         <LogoInfinitCarrousel className="my-0! [&_img]:invert-0" />
-      </Section>
+      </SplitSection>
 
       <Section title="Quelques réalisations" />
     </Watermarked>
