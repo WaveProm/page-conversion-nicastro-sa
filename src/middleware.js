@@ -7,5 +7,12 @@ export default function noIndexnoFollow() {
 }
 
 export const config = {
-  matcher: ["/merci", "/merci/:path*", "/legal", "/legal/:path*"],
+  matcher: [
+    "/merci",
+    "/merci/:path*",
+    "/legal",
+    "/legal/:path*",
+    "/backup",
+    "/backup/:path*",
+  ],
 };
