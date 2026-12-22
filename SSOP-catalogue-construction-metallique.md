@@ -28,3 +28,4 @@
 - `SectionHeading` confine la hiérarchie du titre et du sous-titre, partagée par `Section` et `SplitSection`.
 - `Figure` est retiré, ses deux chiffres passant dans le sous-titre, et `Credentials` pose ses gages sur deux colonnes à toute largeur.
 - `Arguments` est retiré avec les trois bénéfices, la section ne parlant plus que de l'entreprise ; un texte sur l'entreprise prendra leur place.
+- `SectionHeading` donne 500 au titre et 400 au sous-titre, et `globals.css` donne 500 au titre de la fenêtre du formulaire sur les pages claires, son code restant tel quel.

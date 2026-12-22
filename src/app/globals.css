@@ -18,6 +18,10 @@
   --font-weight-light: 400;
 }
 
+:root:has(main[data-theme="light"]) [data-share-portal] h2 {
+  font-weight: 500;
+}
+
 body {
   background-color: black;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
