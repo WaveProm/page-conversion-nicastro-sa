@@ -2,9 +2,9 @@ import PopUpWrapper from "@/components/PopUp/PopUpWrapper";
 import CallButton from "@/components/CallButton";
 import styles from "./ExpertiseActions.module.css";
 
-const ExpertiseActions = () => (
+const ExpertiseActions = ({ hasCall = true }) => (
   <div
-    className={`grid gap-2 md:w-fit md:max-w-full md:grid-cols-2 ${styles.actions}`}
+    className={`grid gap-2 md:w-fit md:max-w-full ${hasCall ? "md:grid-cols-2" : ""} ${styles.actions}`}
   >
     <div className={styles.expertise}>
       <PopUpWrapper offer="expertise offerte" />
@@ -15,7 +15,7 @@ const ExpertiseActions = () => (
         <img src="/pictogrammes/chevron-up-right-dotted-2.svg" alt="" />
       </span>
     </div>
-    <CallButton />
+    {hasCall && <CallButton />}
   </div>
 );
 

@@ -41,3 +41,5 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-22 | les légendes des réalisations, à 14 px, sont trop petites | 18 px, la taille du texte courant, teintes gardées | |
 | 2026-12-22 | Gray veut le titre du héro en capitales, plus larges que les minuscules | capitales à 22 px sur téléphone, 40 px dès 768 et 44 px dès 1280, exception pour ce seul titre et non une règle | |
 | 2026-12-22 | le bloc du héro, centré, couvrait le motif et manquait d'air | tout le bloc est en bas, à 64 px du bord et 96 px dès 1024 px, comme sur les sections bord à bord | |
+| 2026-12-22 | /depannage était prévue sans formulaire, le téléphone comme seule action | chaque section porte les deux CTA, formulaire et appel, et le héro porte la carte d'urgence de la page actuelle avec le bouton du formulaire | |
+| 2026-12-22 | la vidéo de Genève fait 28 s et 103 Mo en 4K | ses secondes 19,9 à 27,9, sans le son, en 2560 px de large et 3,3 Mo, le Mont-Blanc au centre | |

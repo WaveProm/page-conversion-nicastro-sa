@@ -3,7 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef } from "react";
 
-const PATHS_WITHOUT_OVERLAY = ["/construction-metallique"];
+const PATHS_WITHOUT_OVERLAY = ["/construction-metallique", "/depannage"];
 
 export default function ContactOverlay() {
   const pathname = usePathname();

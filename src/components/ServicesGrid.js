@@ -9,9 +9,11 @@ export const Service = ({ icon, children }) => (
   </li>
 );
 
-const ServicesGrid = ({ children }) => (
+const ServicesGrid = ({ isWide = true, children }) => (
   <div className="@container">
-    <ul className="grid grid-cols-2 gap-x-4 gap-y-6 text-base leading-snug text-copy @[480px]:grid-cols-3 @[722px]:auto-rows-fr @[722px]:gap-y-12 @[722px]:text-lg @[1164px]:grid-cols-4 [&_br]:hidden @[872px]:[&_br]:inline">
+    <ul
+      className={`grid grid-cols-2 gap-x-4 gap-y-6 text-base leading-snug text-copy @[480px]:grid-cols-3 @[722px]:auto-rows-fr @[722px]:gap-y-12 @[722px]:text-lg ${isWide ? "@[1164px]:grid-cols-4" : ""} [&_br]:hidden @[872px]:[&_br]:inline`}
+    >
       {children}
     </ul>
   </div>

@@ -21,3 +21,4 @@
 | ---- | ------------ | -------- | -------- |
 
 ## Amendements
+- `ouverture-cutout.svg` est le pictogramme `ouverture.svg` sans son aplat noir, illisible en noir sur le fond clair.
