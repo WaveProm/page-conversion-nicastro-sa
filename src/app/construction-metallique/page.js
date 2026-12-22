@@ -130,7 +130,7 @@ const Page = () => (
       </SplitSection>
 
       <FullBleedSection
-        title="Pourquoi NICASTRO SA ?"
+        title="Vos bénéfices"
         image="/visuals/steel-frame-corner-3x2.png"
         alt="Angle d'un cadre en acier brut, la surface meulée brillant sous la lumière de l'atelier."
       >
