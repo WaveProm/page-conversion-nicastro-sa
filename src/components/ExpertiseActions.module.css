@@ -1,48 +1,47 @@
 .actions {
-  --edge: 16px;
-  --symbol-width: 1.29em;
+  --edge-left: 18px;
+  --edge-right: 16px;
+  --symbol-width: 1.14em;
   --symbol-gap: 0.5em;
 }
 
 .actions > a,
 .expertise > div > button {
-  --chamfer: 24px;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: var(--symbol-gap);
   width: 100%;
   min-width: 0;
-  min-height: 64px;
+  min-height: 44px;
   margin: 0;
-  padding: 7px calc(var(--edge) - 1px);
-  border: 1px solid transparent;
-  border-radius: 0;
-  clip-path: polygon(
-    0 0,
-    100% 0,
-    100% calc(100% - var(--chamfer)),
-    calc(100% - var(--chamfer)) 100%,
-    0 100%
-  );
+  padding: 7px calc(var(--edge-right) - 1px) 7px calc(var(--edge-left) - 1px);
+  border: 1px solid #000;
+  border-radius: 2px;
   background: #000;
   color: #fff;
   text-align: start;
   text-wrap: balance;
 }
 
-.actions > a > img {
+.actions > a > img,
+.symbol > img {
   flex: none;
-  width: 1.14em;
+  width: var(--symbol-width);
 }
 
 .expertise {
   position: relative;
 }
 
+.expertise > div,
 .expertise > div > button {
-  padding-left: calc(
-    var(--edge) + var(--symbol-width) + var(--symbol-gap) - 1px
+  height: 100%;
+}
+
+.expertise > div > button {
+  padding-right: calc(
+    var(--edge-right) + var(--symbol-width) + var(--symbol-gap) - 1px
   );
 }
 
@@ -53,26 +52,20 @@
   align-items: center;
   justify-content: center;
   gap: var(--symbol-gap);
-  padding-inline: var(--edge);
+  padding-inline: var(--edge-left) var(--edge-right);
   text-wrap: balance;
   pointer-events: none;
 }
 
-.symbol::after {
+.symbol::before {
   content: attr(data-label);
   visibility: hidden;
 }
 
-.symbol > img {
-  flex: none;
-  width: var(--symbol-width);
-}
-
 .actions > a:focus-visible,
 .expertise > div > button:focus-visible {
-  outline: none;
-  text-decoration: underline;
-  text-underline-offset: 4px;
+  outline: 2px solid #000;
+  outline-offset: 2px;
 }
 
 @media (min-width: 1024px) {

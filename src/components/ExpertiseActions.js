@@ -12,7 +12,7 @@ const ExpertiseActions = () => (
         className={styles.symbol}
         data-label="Je veux mon expertise offerte"
       >
-        <img src="/pictogrammes/graph-3d.svg" alt="" />
+        <img src="/pictogrammes/chevron-up-right-dotted-2.svg" alt="" />
       </span>
     </div>
     <CallButton />

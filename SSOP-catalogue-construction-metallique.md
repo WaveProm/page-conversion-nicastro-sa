@@ -36,3 +36,4 @@
 - `Section` et `SplitSection` font au moins un écran de haut et centrent leur contenu.
 - Les boutons épousent leur contenu dès 768 px, et leur symbole et leur libellé sont centrés ensemble ; les symboles passent à la grande échelle de SF Symbols, environ 18 px de haut.
 - `SplitSection` réserve 560 px au contenu dès 1280 px, la largeur des deux boutons sur une ligne, et la photo prend le reste ; sous cette largeur, sur ordinateur, la paire se limite à 378 px.
+- Les CTA sont des rectangles au rayon de 2 px, et `chevron.up.right.dotted.2` suit le libellé des deux ; la plaque au coin coupé, `graph.3d` et `app.background.dotted` sont retirés.
