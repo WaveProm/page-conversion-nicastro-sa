@@ -5,6 +5,8 @@ import AutoplayVideo from "@/components/AutoplayVideo";
 import Watermarked from "@/components/Watermarked";
 import Section from "@/components/Section";
 import SplitSection from "@/components/SplitSection";
+import FullBleedSection from "@/components/FullBleedSection";
+import Arguments, { Argument } from "@/components/Arguments";
 import ServicesGrid, { Service } from "@/components/ServicesGrid";
 import Credentials, { Credential } from "@/components/Credentials";
 
@@ -125,6 +127,46 @@ const Page = () => (
         <ExpertiseActions />
       </SplitSection>
 
+      <SplitSection
+        title="Pourquoi NICASTRO SA ?"
+        image="/visuals/steel-frame-corner-4x5.png"
+        alt="Angle d'un cadre en acier brut, la surface meulée brillant sous la lumière de l'atelier."
+      >
+        <Arguments>
+          <Argument title="Esthétique préservée">
+            Des lignes fines qui modernisent sans dénaturer
+          </Argument>
+          <Argument title="Sécurité accrue">
+            Des ouvrages qui protègent durablement
+          </Argument>
+          <Argument title="Sur-mesure sans friction">
+            Mesures justes, pose nette, délais tenus.
+          </Argument>
+        </Arguments>
+        <ExpertiseActions />
+      </SplitSection>
+    </Watermarked>
+
+    <FullBleedSection
+      title="Pourquoi NICASTRO SA ?"
+      image="/visuals/steel-frame-corner-3x2.png"
+      alt="Angle d'un cadre en acier brut, la surface meulée brillant sous la lumière de l'atelier."
+    >
+      <Arguments className="md:grid-cols-3">
+        <Argument title="Esthétique préservée">
+          Des lignes fines qui modernisent sans dénaturer
+        </Argument>
+        <Argument title="Sécurité accrue">
+          Des ouvrages qui protègent durablement
+        </Argument>
+        <Argument title="Sur-mesure sans friction">
+          Mesures justes, pose nette, délais tenus.
+        </Argument>
+      </Arguments>
+      <ExpertiseActions />
+    </FullBleedSection>
+
+    <Watermarked>
       <Section title="Quelques réalisations" />
     </Watermarked>
   </main>
