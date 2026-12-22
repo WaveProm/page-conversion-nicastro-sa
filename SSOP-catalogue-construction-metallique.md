@@ -1,0 +1,24 @@
+# SSOP page catalogue de /construction-metallique
+
+## Formes
+
+| Donnée | Origine | Destination | Frontière | Forme | État illégal qu'elle interdit |
+| ------ | ------- | ----------- | --------- | ----- | ----------------------------- |
+| les douze services | le balisage de la page | `ServicesGrid` | aucune, des enfants passés en mémoire | un `Service` par service, avec son `icon` et son libellé | un service sans icône, puisque l'icône et le libellé arrivent par le même élément |
+| les arguments et les gages d'autorité | le balisage de la page | `Arguments` et `Credentials` | aucune, des enfants passés en mémoire | un `Argument` avec son `title` et son texte, un `Credential` avec ou sans `icon` | un argument sans titre |
+
+## Contrôles
+
+| Module | Changement qu'il confine | Ce qu'un appelant doit savoir |
+| ------ | ------------------------ | ----------------------------- |
+| `Section` | les marges, l'échelle d'espacements et la hiérarchie du titre et du sous-titre de toutes les sections de la page | `title`, `subtitle` facultatif, et le contenu en enfants |
+| `ServicesGrid` | le nombre de colonnes et la place de l'icône selon la largeur | des `Service` en enfants |
+| `Arguments` | la mise en page des arguments | des `Argument` en enfants |
+| `Credentials` | la mise en page des gages d'autorité | des `Credential` en enfants |
+
+## Propriété
+
+| Fait | Propriétaire | Lecteurs | Écrivain |
+| ---- | ------------ | -------- | -------- |
+
+## Amendements
