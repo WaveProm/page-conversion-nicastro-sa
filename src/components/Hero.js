@@ -1,4 +1,5 @@
 export default function Hero({
+  video,
   src,
   poster,
   overlayClass = "bg-black/70",
@@ -16,15 +17,17 @@ export default function Hero({
     <section
       className={`relative w-full min-h-[1080px] h-[calc(100vh+5vh)] overflow-hidden ${className}`}
     >
-      <video
-        className={`absolute inset-0 w-full h-full object-cover ${videoClass}`}
-        src={src}
-        poster={poster}
-        autoPlay={autoPlay}
-        muted={muted}
-        loop={loop}
-        playsInline={playsInline}
-      />
+      {video ?? (
+        <video
+          className={`absolute inset-0 w-full h-full object-cover ${videoClass}`}
+          src={src}
+          poster={poster}
+          autoPlay={autoPlay}
+          muted={muted}
+          loop={loop}
+          playsInline={playsInline}
+        />
+      )}
 
       <div className={`absolute inset-0 ${overlayClass}`} aria-hidden="true" />
 
