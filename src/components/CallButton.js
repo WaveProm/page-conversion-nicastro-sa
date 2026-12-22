@@ -3,7 +3,7 @@ const CallButton = ({ isOnPaper = false }) => (
     href="tel:+41227962209"
     className={`grid place-items-center text-center border p-2 rounded-2xl ${
       isOnPaper
-        ? "text-ink border-ink/40"
+        ? "text-navy border-navy/40"
         : "text-white bg-black/40 border-white/40"
     }`}
   >

@@ -6,7 +6,7 @@ const ExpertiseActions = ({ isOnPaper = false }) => (
     <PopUpWrapper
       offer="expertise offerte"
       className={`[&>button]:my-0 [&>button]:w-full [&>button]:min-w-0 [&>button]:self-stretch [&>button]:px-2 [&>button]:text-balance ${
-        isOnPaper ? "[&>button]:bg-ink [&>button]:text-paper" : ""
+        isOnPaper ? "[&>button]:bg-navy [&>button]:text-paper" : ""
       }`}
     />
     <CallButton isOnPaper={isOnPaper} />

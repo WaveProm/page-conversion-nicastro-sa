@@ -6,6 +6,11 @@
     sans-serif;
   --color-paper: #f0f0fa;
   --color-ink: #010b13;
+  --color-navy: #15153a;
+  --color-subdued: #5a6688;
+  --color-copy: #3d4868;
+  --color-line: #d6daea;
+  --color-panel: #e8eaf5;
 }
 
 :root:has(main[data-theme="light"]) {

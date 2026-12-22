@@ -42,3 +42,6 @@
 - `ServicesSection` pose ses espacements sur une échelle fixe de base 8 px, 8, 16, 32, 48, 64 et 96, et centre la colonne de texte face au visuel, au lieu d'étirer les écarts sur la hauteur libre.
 - `ContactOverlay` confine aussi les pages où le bouton flottant ne s'affiche pas, lues dans l'adresse.
 - `ServicesSection` prend `image` et `alt`, et pose la photo en 4:5 par le composant `Image`, en qualité 100, à la place du placeholder noir.
+- `SectionHeading` confine la hiérarchie du titre et du sous-titre d'une section : même corps, aucun écart, et la teinte seule qui les distingue.
+- `FramedServicesSection` est une proposition à comparer avec `ServicesSection`, aux mêmes props et au même contenu : conteneur à filets, panneau bleu nuit qui porte la photo, panneau clair qui porte la liste et les CTA.
+- `globals.css` confine aussi les teintes gris-bleu des pages claires : `navy`, le bleu du logo, `subdued`, `copy`, `line` et `panel`.
