@@ -8,8 +8,8 @@ export const Service = ({ icon, children }) => (
 );
 
 const ServicesSection = ({ title, subtitle, children }) => (
-  <section className="flex min-h-svh flex-col justify-center gap-16 px-3 py-20 md:px-18 lg:max-w-[1440px] lg:flex-row-reverse lg:flex-wrap lg:content-center lg:py-24 lg:pr-6 2xl:gap-24">
-    <div className="flex flex-col justify-between gap-14 lg:min-w-0 lg:flex-1 lg:gap-16">
+  <section className="flex min-h-svh flex-col justify-center gap-16 py-20 lg:max-w-[1420px] lg:flex-row-reverse lg:flex-wrap lg:content-center lg:py-24 lg:pr-6 2xl:gap-24">
+    <div className="flex flex-col justify-between gap-14 px-3 md:px-18 lg:min-w-0 lg:flex-1 lg:gap-16 lg:px-0">
       <div className="space-y-6">
         <h2 className="text-[30px] leading-[1.1] font-medium lg:text-[36px]">
           {title}
