@@ -8,9 +8,7 @@ const ExpertiseActions = () => (
   >
     <div className={styles.expertise}>
       <PopUpWrapper offer="expertise offerte" />
-      <span className={styles.icon}>
-        <img src="/pictogrammes/gear.svg" alt="" />
-      </span>
+      <img src="/pictogrammes/gear.svg" alt="" className={styles.icon} />
     </div>
     <CallButton />
   </div>

@@ -31,3 +31,4 @@
 - `SectionHeading` donne 500 au titre et 400 au sous-titre, et `globals.css` donne 500 au titre de la fenêtre du formulaire sur les pages claires, son code restant tel quel.
 - `SplitSection` montre sous 1024 px le titre, le sous-titre, le visuel, les éléments puis les CTA, et garde sa mise en page gauche-droite au-dessus.
 - `ExpertiseActions` pose sur le bouton du formulaire l'icône `gear` de SF Symbols, tracé exact du système, dans une petite plaque au coin coupé à 8 px du bord, par-dessus la fenêtre dont le code reste tel quel.
+- L'icône `gear` est posée directement sur la plaque noire, sans plaque derrière elle, à 8 px des bords.
