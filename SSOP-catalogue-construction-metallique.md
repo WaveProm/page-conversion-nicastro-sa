@@ -42,3 +42,5 @@
 - La section bénéfices existe en deux versions le temps du choix : A dans `SplitSection`, B dans `FullBleedSection`, qui confine une photo bord à bord, son voile et ses textes clairs, et prend `title`, `image`, `alt` et le contenu en enfants.
 - `Arguments` revient avec les trois bénéfices, et prend `className` pour ses colonnes.
 - La version B est gardée, ses trois bénéfices empilés à toute largeur, et la version A est retirée avec sa photo ; `Arguments` perd `className`.
+- `Watermarked` porte toutes les sections sous le héro, pose le logo par-dessus en `mix-blend-difference`, et réserve sa colonne à chaque section sauf à celles marquées `data-full-bleed`, dont seul le contenu l'évite.
+- `Steps` confine la numérotation et la mise en page des étapes d'un projet, et prend des `Step` en enfants.
