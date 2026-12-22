@@ -39,3 +39,5 @@
 - Les CTA sont des rectangles au rayon de 2 px, et `chevron.up.right.dotted.2` suit le libellé des deux ; la plaque au coin coupé, `graph.3d` et `app.background.dotted` sont retirés.
 - Les CTA font 56 px de haut avec 32 px de marge de chaque côté, `SplitSection` réserve 620 px au contenu dès 1280 px, et la paire s'empile dans une colonne plus étroite.
 - Les CTA passent à 72 px de haut.
+- La section bénéfices existe en deux versions le temps du choix : A dans `SplitSection`, B dans `FullBleedSection`, qui confine une photo bord à bord, son voile et ses textes clairs, et prend `title`, `image`, `alt` et le contenu en enfants.
+- `Arguments` revient avec les trois bénéfices, et prend `className` pour ses colonnes.
