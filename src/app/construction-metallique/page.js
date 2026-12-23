@@ -160,18 +160,6 @@ const Page = () => (
           place="Rue du Stand"
         />
         <Project
-          image="/visuals/bulky-waste-enclosure-chatelaine.png"
-          alt="Espace pour encombrants fermé par des panneaux de métal déployé gris et une porte coulissante, sous une dalle en béton, un vélo garé à gauche."
-          title="Espace encombrants"
-          place="Châtelaine"
-        />
-        <Project
-          image="/visuals/fire-door-ei30-hepia.png"
-          alt="Porte coupe-feu jaune à deux vantaux vitrés, l'un large et l'autre étroit, sous une rangée de vitrages au cadre jaune, dans un mur blanc."
-          title="Porte EI30 sur mesure"
-          place="HEPIA"
-        />
-        <Project
           image="/visuals/brass-railing-police-station.png"
           imageClassName="object-top"
           alt="Garde-corps en laiton patiné aux barreaux verticaux, fixé sur un muret blanc en haut d'un escalier en béton, un extincteur au mur."
@@ -179,22 +167,23 @@ const Page = () => (
           place="Poste de police"
         />
         <Project
+          image="/visuals/glass-stainless-railing-eaux-vives.png"
+          alt="Garde-corps en verre et inox d'une terrasse dallée, avec un pare-vue en verre dépoli, face aux toits de Genève et au Jet d'eau."
+          title="Garde-corps verre & inox"
+          place="Eaux-Vives"
+        />
+        <Project
+          image="/visuals/shopfronts-pradier.png"
+          isLandscape
+          alt="Trois vitrines au cadre de métal noir, aux vitrages ocre décorés de motifs géométriques, dans une façade en pierre."
+          title="Vitrines"
+          place="Pradier"
+        />
+        <Project
           image="/visuals/skylights-navigation.png"
           alt="Quatre verrières en pyramide, au cadre de métal sombre, sur le toit-terrasse dallé d'une cour entourée d'immeubles à coursives."
           title="Verrières"
           place="Navigation"
-        />
-        <Project
-          image="/visuals/carport-chatelaine.png"
-          alt="Abri voiture à charpente métallique et toiture claire, posé contre un mur en béton devant une maison, une voiture garée dessous."
-          title="Abri voiture"
-          place="Châtelaine"
-        />
-        <Project
-          image="/visuals/shopfront-rue-du-grand-bureau.png"
-          alt="Vitrine de commerce au cadre de métal gris anthracite, avec sa porte vitrée et son imposte, sous un store rayé bleu et blanc."
-          title="Vitrine"
-          place="Rue du Grand-Bureau"
         />
         <Project
           image="/visuals/skylight-pradier.png"
@@ -204,23 +193,28 @@ const Page = () => (
           place="Pradier"
         />
         <Project
-          image="/visuals/players-shelter-stade-de-la-fontenette.png"
-          isLandscape
-          alt="Abri pour joueurs à structure en acier galvanisé et toit vitré, avec deux rangées de sièges bleus, devant les gradins d'un stade."
-          title="Abri pour joueurs"
-          place="Stade de la Fontenette"
+          image="/visuals/skylight-montchoisy.png"
+          alt="Verrière à deux pans au cadre de métal gris anthracite, un châssis ouvert sur ses vérins, posée sur un toit en cuivre."
+          title="Verrière"
+          place="Montchoisy"
         />
         <Project
-          image="/visuals/storage-enclosure-geneva-building.png"
-          alt="Espace de stockage fermé par des panneaux grillagés en acier galvanisé, avec sa porte à serrure, dans un sous-sol en béton."
-          title="Espace de stockage"
+          image="/visuals/fire-door-ei30-hepia.png"
+          alt="Porte coupe-feu jaune à deux vantaux vitrés, l'un large et l'autre étroit, sous une rangée de vitrages au cadre jaune, dans un mur blanc."
+          title="Porte EI30 sur mesure"
+          place="HEPIA"
+        />
+        <Project
+          image="/visuals/railing-compliance-geneva-building.png"
+          alt="Barrière d'escalier ancienne en fer torsadé et main courante en bois, rehaussée d'une main courante noire et doublée d'un panneau de verre."
+          title="Remise en conformité"
           place="Immeuble genevois"
         />
         <Project
-          image="/visuals/glass-stainless-railing-eaux-vives.png"
-          alt="Garde-corps en verre et inox d'une terrasse dallée, avec un pare-vue en verre dépoli, face aux toits de Genève et au Jet d'eau."
-          title="Garde-corps verre & inox"
-          place="Eaux-Vives"
+          image="/visuals/shopfront-rue-du-grand-bureau.png"
+          alt="Vitrine de commerce au cadre de métal gris anthracite, avec sa porte vitrée et son imposte, sous un store rayé bleu et blanc."
+          title="Vitrine"
+          place="Rue du Grand-Bureau"
         />
         <Project
           image="/visuals/automated-gate-rue-du-leman.png"
@@ -230,10 +224,17 @@ const Page = () => (
           place="Rue du Léman"
         />
         <Project
-          image="/visuals/railing-compliance-geneva-building.png"
-          alt="Barrière d'escalier ancienne en fer torsadé et main courante en bois, rehaussée d'une main courante noire et doublée d'un panneau de verre."
-          title="Remise en conformité"
-          place="Immeuble genevois"
+          image="/visuals/carport-chatelaine.png"
+          alt="Abri voiture à charpente métallique et toiture claire, posé contre un mur en béton devant une maison, une voiture garée dessous."
+          title="Abri voiture"
+          place="Châtelaine"
+        />
+        <Project
+          image="/visuals/players-shelter-stade-de-la-fontenette.png"
+          isLandscape
+          alt="Abri pour joueurs à structure en acier galvanisé et toit vitré, avec deux rangées de sièges bleus, devant les gradins d'un stade."
+          title="Abri pour joueurs"
+          place="Stade de la Fontenette"
         />
         <Project
           image="/visuals/security-gate-saint-jean.png"
@@ -246,17 +247,16 @@ const Page = () => (
           place="Saint-Jean"
         />
         <Project
-          image="/visuals/skylight-montchoisy.png"
-          alt="Verrière à deux pans au cadre de métal gris anthracite, un châssis ouvert sur ses vérins, posée sur un toit en cuivre."
-          title="Verrière"
-          place="Montchoisy"
+          image="/visuals/bulky-waste-enclosure-chatelaine.png"
+          alt="Espace pour encombrants fermé par des panneaux de métal déployé gris et une porte coulissante, sous une dalle en béton, un vélo garé à gauche."
+          title="Espace encombrants"
+          place="Châtelaine"
         />
         <Project
-          image="/visuals/shopfronts-pradier.png"
-          isLandscape
-          alt="Trois vitrines au cadre de métal noir, aux vitrages ocre décorés de motifs géométriques, dans une façade en pierre."
-          title="Vitrines"
-          place="Pradier"
+          image="/visuals/storage-enclosure-geneva-building.png"
+          alt="Espace de stockage fermé par des panneaux grillagés en acier galvanisé, avec sa porte à serrure, dans un sous-sol en béton."
+          title="Espace de stockage"
+          place="Immeuble genevois"
         />
       </ProjectsSection>
     </Watermarked>
