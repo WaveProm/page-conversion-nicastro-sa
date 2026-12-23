@@ -1,7 +1,7 @@
 export default function LogoInfinitCarrousel({ className = "" }) {
   const logos = [
     "grange-white",
-    "rosset",
+    "rosset-white",
     "borycie",
     "gerofinance",
     "vdg",
