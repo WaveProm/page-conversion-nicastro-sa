@@ -222,6 +222,13 @@ const Page = () => (
           title="Garde-corps verre & inox"
           place="Eaux-Vives"
         />
+        <Project
+          image="/visuals/automated-gate-rue-du-leman.png"
+          isLandscape
+          alt="Portail automatisé en métal beige à barreaux verticaux, avec un portillon intégré, fermant le passage vers une cour d'immeubles."
+          title="Portail automatisé"
+          place="Rue du Léman"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>
