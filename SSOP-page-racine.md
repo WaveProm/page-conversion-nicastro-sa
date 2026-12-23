@@ -20,3 +20,6 @@
 
 ## Amendements
 - `Tile` prend `image`, sa photo recadrée au carré, sous un dégradé sombre qui part du bas pour garder le titre lisible.
+- `ProgressiveBlur` confine le flou progressif de Maison Matron, huit couches masquées de plus en plus floues vers le bas, sur le tiers bas de son ancêtre positionné, et ne prend aucune prop.
+- `Tile` prend `isEmergency`, qui met son titre et son chevron dans le rouge du CTA d'urgence, sur un voile clair à la place du voile sombre.
+- Le rouge d'urgence est un jeton de `globals.css`, `--color-emergency`, lu par `Tile` et par `ExpertiseActions.module.css`.
