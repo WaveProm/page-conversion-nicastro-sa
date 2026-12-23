@@ -54,3 +54,4 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-23 | Gray veut le pied de page découvert au défilement sur les deux pages, comme posé sous la page | le pied de page est collé au bas de l'écran, sous `main`, sans script ni animation à calculer ; / et /backup ne changent pas | |
 | 2026-12-23 | un pied de page collé, plus haut que l'écran, ne montrerait jamais son haut, et un lien atteint au clavier resterait caché sous la page | sous 640 px de haut, ou quand le clavier y entre, il reprend sa place normale | |
 | 2026-12-23 | le logo de Rosset s'affichait en carré blanc plein dans le carrousel | le carrousel prend `rosset-white.svg`, ce qui le corrige aussi sur / et /backup, qui le partagent | |
+| 2026-12-23 | les logos des régies, posés dans leur section, sont de trop selon Gray | retirés avec leur composant, le carrousel du héro les garde | |

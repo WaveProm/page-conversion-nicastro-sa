@@ -8,7 +8,6 @@ import SplitSection from "@/components/SplitSection";
 import FullBleedSection from "@/components/FullBleedSection";
 import Arguments, { Argument } from "@/components/Arguments";
 import ServicesGrid, { Service } from "@/components/ServicesGrid";
-import ClientLogos, { ClientLogo } from "@/components/ClientLogos";
 import Credentials, { Credential } from "@/components/Credentials";
 
 const Page = () => (
@@ -161,39 +160,16 @@ const Page = () => (
           />
         }
       >
-        <p className="text-lg text-copy">
-          Nous intervenons toute l'année auprès des régies genevoises, pour une
-          porte qui ferme mal, une serrure à changer, une clé perdue ou une
-          boîte aux lettres abîmée.
-        </p>
-        <ClientLogos>
-          <ClientLogo
-            src="/logos_clients/grange-white.svg"
-            name="Grange"
-            className="h-7"
-          />
-          <ClientLogo
-            src="/logos_clients/rosset-white.svg"
-            name="Rosset Immobilier"
-            className="h-16"
-          />
-          <ClientLogo
-            src="/logos_clients/borycie.svg"
-            name="Bory Immobilier"
-            className="h-9"
-          />
-          <ClientLogo
-            src="/logos_clients/gerofinance.svg"
-            name="Gérofinance Régie du Rhône"
-            className="h-7"
-          />
-        </ClientLogos>
-        <p className="text-lg text-copy">
-          Confiez-nous les dépannages de tous vos immeubles.
-          <br />
-          Chaque demande est réglée rapidement, et vos locataires gardent un
-          immeuble sûr.
-        </p>
+        <div className="grid gap-4 text-lg text-copy">
+          <p>
+            Nous intervenons toute l'année auprès des régies genevoises, de la
+            porte qui ferme mal au contrôle d'accès total des immeubles.
+          </p>
+          <p>
+            Chaque demande est réglée rapidement, et vos locataires bénéficient
+            d'un immeuble confortable et sécurisé.
+          </p>
+        </div>
         <ExpertiseActions isEmergency />
       </FullBleedSection>
 
