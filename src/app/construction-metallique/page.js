@@ -216,6 +216,12 @@ const Page = () => (
           title="Espace de stockage"
           place="Immeuble genevois"
         />
+        <Project
+          image="/visuals/glass-stainless-railing-eaux-vives.png"
+          alt="Garde-corps en verre et inox d'une terrasse dallée, avec un pare-vue en verre dépoli, face aux toits de Genève et au Jet d'eau."
+          title="Garde-corps verre & inox"
+          place="Eaux-Vives"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>
