@@ -1,7 +1,7 @@
 .hint {
   --contact-x: 40.6%;
   --contact-y: 35.6%;
-  --wave-size: 72px;
+  --wave-size: 96px;
   --cycle: 2.2s;
   position: relative;
   display: block;
@@ -28,6 +28,16 @@
   height: var(--wave-size);
   border: 2px solid #fff;
   border-radius: 50%;
+  background: radial-gradient(
+      closest-side,
+      rgb(255 255 255 / 0) 10%,
+      rgb(255 255 255 / 0.05) 30%,
+      rgb(255 255 255 / 0.15) 50%,
+      rgb(255 255 255 / 0.32) 70%,
+      rgb(255 255 255 / 0.52) 86%,
+      rgb(255 255 255 / 0.7)
+    )
+    border-box;
   opacity: 0;
 }
 
@@ -36,6 +46,7 @@
   .rays,
   .wave {
     animation-duration: var(--cycle);
+    animation-timing-function: cubic-bezier(0.26, 0, 0.46, 1);
     animation-iteration-count: infinite;
     will-change: transform, opacity;
   }
@@ -45,79 +56,91 @@
   }
 
   .rays {
-    animation-name: flash;
+    animation-name: burst, glow;
   }
 
   .wave {
-    animation-name: spread;
+    animation-name: spread, fade;
   }
 }
 
 @keyframes press {
   0% {
     transform: scale(1);
-    animation-timing-function: cubic-bezier(0.5, 0, 0.75, 0);
   }
-  16% {
-    transform: scale(0.84);
+  12% {
+    transform: scale(1.06);
+    animation-timing-function: cubic-bezier(0.5, 0, 0.4, 1);
   }
-  24% {
-    transform: scale(0.84);
-    animation-timing-function: cubic-bezier(0.2, 0, 0.2, 1.4);
+  21% {
+    transform: scale(0.82);
   }
-  46%,
+  33% {
+    transform: scale(1.03);
+  }
+  45%,
   100% {
     transform: scale(1);
   }
 }
 
-@keyframes flash {
+@keyframes burst {
   0% {
-    opacity: 0.35;
     transform: scale(1);
-    animation-timing-function: cubic-bezier(0.5, 0, 0.75, 0);
   }
-  16% {
+  12% {
+    transform: scale(1.06);
+    animation-timing-function: cubic-bezier(0.5, 0, 0.4, 1);
+  }
+  21% {
+    transform: scale(0.82);
+  }
+  35% {
+    transform: scale(1.16);
+  }
+  50%,
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes glow {
+  0%,
+  19% {
     opacity: 0.35;
-    transform: scale(0.84);
-    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
   }
-  32% {
+  23%,
+  45% {
     opacity: 1;
-    transform: scale(1.12);
   }
-  60% {
-    opacity: 1;
-    transform: scale(1.12);
-    animation-timing-function: ease-in-out;
-  }
-  85%,
+  80%,
   100% {
     opacity: 0.35;
-    transform: scale(1);
   }
 }
 
 @keyframes spread {
   0%,
-  16% {
+  19% {
+    transform: scale(0.2);
+    animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  75%,
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes fade {
+  0%,
+  19% {
     opacity: 0;
-    transform: scale(0.2);
-    animation-timing-function: step-end;
   }
-  16.1% {
-    opacity: 0.9;
-    transform: scale(0.2);
-    animation-timing-function: cubic-bezier(0.2, 0.6, 0.4, 1);
-  }
-  36% {
+  23% {
     opacity: 0.7;
-    transform: scale(0.8);
-    animation-timing-function: linear;
   }
-  64%,
+  75%,
   100% {
     opacity: 0;
-    transform: scale(1);
   }
 }
