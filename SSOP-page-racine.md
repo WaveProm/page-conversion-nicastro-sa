@@ -23,3 +23,6 @@
 - `ProgressiveBlur` confine le flou progressif de Maison Matron, huit couches masquées de plus en plus floues vers le bas, sur le tiers bas de son ancêtre positionné, et ne prend aucune prop.
 - `Tile` prend `isEmergency`, qui met son titre et son chevron dans le rouge du CTA d'urgence, sur un voile clair à la place du voile sombre.
 - Le rouge d'urgence est un jeton de `globals.css`, `--color-emergency`, lu par `Tile` et par `ExpertiseActions.module.css`.
+- `Tile` porte le masque sombre uniforme du héro de Maison Matron sous `ProgressiveBlur`, le même sur les deux tuiles, et `isEmergency` ne change plus que la couleur du titre et du chevron, posés aux deux bouts de la tuile.
+- `ProgressiveBlur` couvre les trois cinquièmes bas, jusqu'à 32 px de flou, et porte son propre dégradé noir.
+- `--color-emergency` est retiré, le CTA d'urgence étant de nouveau seul à lire #8b0007.
