@@ -9,6 +9,8 @@ import FullBleedSection from "@/components/FullBleedSection";
 import Arguments, { Argument } from "@/components/Arguments";
 import ServicesGrid, { Service } from "@/components/ServicesGrid";
 import Credentials, { Credential } from "@/components/Credentials";
+import Tiles from "@/components/Tiles";
+import EmergencyTile from "@/components/EmergencyTile";
 
 const Page = () => (
   <main
@@ -151,6 +153,12 @@ const Page = () => (
         </Steps>
         <ExpertiseActions backdrop="/visuals/steel-piece-close-up-3x2-blurred.jpg" />
       </FullBleedSection>
+
+      <Section title="Nos autres services">
+        <Tiles>
+          <EmergencyTile />
+        </Tiles>
+      </Section>
 
       <ProjectsSection title="Nos réalisations">
         <Project

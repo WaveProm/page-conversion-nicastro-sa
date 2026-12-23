@@ -1,7 +1,8 @@
 import CompanyHero from "@/components/CompanyHero";
 import Watermarked from "@/components/Watermarked";
 import Section from "@/components/Section";
-import Tiles, { Tile } from "@/components/Tiles";
+import Tiles from "@/components/Tiles";
+import EmergencyTile from "@/components/EmergencyTile";
 import ConstructionTile from "@/components/ConstructionTile";
 
 const Page = () => (
@@ -14,13 +15,7 @@ const Page = () => (
     <Watermarked>
       <Section title="Quel est votre besoin ?">
         <Tiles>
-          <Tile
-            href="/depannage"
-            image="/visuals/lock-opening-close-up-3x2.png"
-            isEmergency
-          >
-            Serrurerie & dépannage d'urgence
-          </Tile>
+          <EmergencyTile />
           <ConstructionTile />
         </Tiles>
       </Section>
