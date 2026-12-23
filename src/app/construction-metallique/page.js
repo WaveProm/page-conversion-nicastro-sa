@@ -184,6 +184,12 @@ const Page = () => (
           title="Verrières"
           place="Navigation"
         />
+        <Project
+          image="/visuals/carport-chatelaine.png"
+          alt="Abri voiture à charpente métallique et toiture claire, posé contre un mur en béton devant une maison, une voiture garée dessous."
+          title="Abri voiture"
+          place="Châtelaine"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>
