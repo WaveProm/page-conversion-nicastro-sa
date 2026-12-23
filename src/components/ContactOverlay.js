@@ -1,8 +1,12 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef } from "react";
 
+const PATHS_WITHOUT_OVERLAY = ["/", "/construction-metallique", "/depannage"];
+
 export default function ContactOverlay() {
+  const pathname = usePathname();
   const [visible, setVisible] = useState(false);
   const timerRef = useRef(null);
   const IDLE_MS = 200;
@@ -22,6 +26,8 @@ export default function ContactOverlay() {
       clearTimeout(timerRef.current);
     };
   }, []);
+
+  if (PATHS_WITHOUT_OVERLAY.includes(pathname)) return null;
 
   return (
     <a

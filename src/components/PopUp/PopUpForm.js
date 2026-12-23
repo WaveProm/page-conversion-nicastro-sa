@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import Form from "@/lib/next-js-form/ReactForm/Form";
 
-export default function PopUpForm({ open = false, onClose }) {
+export default function PopUpForm({ open = false, onClose, offer }) {
   const portalRef = useRef(null);
   const [entered, setEntered] = useState(false);
   const scrollYRef = useRef(0);
@@ -107,7 +107,7 @@ export default function PopUpForm({ open = false, onClose }) {
           Fermer
         </button>
 
-        <Form />
+        <Form offer={offer} />
       </div>
     </div>,
     portalRef.current

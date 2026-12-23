@@ -1,0 +1,145 @@
+.actions {
+  --surface: #000;
+  --border: #000;
+  --halo: none;
+  --label: #fff;
+  --symbol-filter: none;
+  --focus: #000;
+  --focus-offset: 2px;
+  --radius: 2px;
+  --edge: 32px;
+  --symbol-width: 1.14em;
+  --symbol-gap: 0.5em;
+}
+
+[data-full-bleed] .actions {
+  --surface: linear-gradient(rgb(255 255 255 / 0.82), rgb(255 255 255 / 0.68));
+  --border: rgb(255 255 255 / 0.9);
+  --halo: inset 0 0 20px rgb(255 255 255 / 0.45);
+  --label: #000;
+  --symbol-filter: invert(1);
+  --focus-offset: -8px;
+}
+
+.emergency {
+  --surface: #8b0007;
+  --border: #8b0007;
+  --halo: none;
+  --label: #fff;
+  --symbol-filter: none;
+  --focus: #fff;
+  --focus-offset: -8px;
+  --edge: 12px;
+}
+
+@media (min-width: 768px) {
+  .emergency {
+    --edge: 32px;
+  }
+}
+
+.action {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border-radius: var(--radius);
+}
+
+.action > * {
+  grid-area: 1 / 1;
+}
+
+.action:has(> .backdrop) {
+  clip-path: inset(0 round var(--radius));
+}
+
+[data-full-bleed] .action:not(.emergency, :has(> .backdrop)) {
+  backdrop-filter: blur(32px) saturate(160%) brightness(2.5);
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(160%) brightness(1.12);
+}
+
+.action > a,
+.action > div > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--symbol-gap);
+  width: 100%;
+  min-width: 0;
+  min-height: 72px;
+  margin: 0;
+  padding: 23px calc(var(--edge) - 1px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface) border-box;
+  box-shadow: var(--halo);
+  color: var(--label);
+  text-align: start;
+  text-wrap: balance;
+}
+
+.action > a > img,
+.symbol > img {
+  flex: none;
+  width: var(--symbol-width);
+  filter: var(--symbol-filter);
+}
+
+.emergency > a > img:first-child {
+  width: 2.07em;
+}
+
+.action > div,
+.action > div > button {
+  height: 100%;
+}
+
+.action > div > button {
+  padding-right: calc(
+    var(--edge) + var(--symbol-width) + var(--symbol-gap) - 1px
+  );
+}
+
+.symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--symbol-gap);
+  padding-inline: var(--edge);
+  text-wrap: balance;
+  pointer-events: none;
+}
+
+.symbol::before {
+  content: attr(data-label);
+  visibility: hidden;
+}
+
+.action > a:focus-visible,
+.action > div > button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: var(--focus-offset);
+}
+
+@media (min-width: 1024px) {
+  @container (max-width: 619px) {
+    .actions.actions {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @container (max-width: 747px) {
+    .actions.actions:has(> .emergency) {
+      grid-template-columns: 1fr;
+    }
+  }
+}
