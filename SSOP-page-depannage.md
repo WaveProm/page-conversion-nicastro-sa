@@ -22,3 +22,7 @@
 
 ## Amendements
 - `ouverture-cutout.svg` est le pictogramme `ouverture.svg` sans son aplat noir, illisible en noir sur le fond clair.
+- `EmergencyButton` porte le CTA d'urgence au modèle des autres CTA, « Une urgence ? » et le numéro, le symbole `sos` devant et le chevron derrière, dans le rouge de l'ancienne page, et remplace `EmergencyCard`.
+- `ExpertiseActions` prend `isEmergency`, qui met `EmergencyButton` en premier à la place de l'appel, et perd `hasCall` ; le rouge reste plein sur les fonds bord à bord.
+- `ClientLogos` confine la mise en page d'une rangée de logos clients, et prend des `ClientLogo`, chacun avec `src`, `name` et sa hauteur.
+- La section d'appel final est retirée.
