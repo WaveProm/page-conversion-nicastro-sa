@@ -229,6 +229,12 @@ const Page = () => (
           title="Portail automatisé"
           place="Rue du Léman"
         />
+        <Project
+          image="/visuals/railing-compliance-geneva-building.png"
+          alt="Barrière d'escalier ancienne en fer torsadé et main courante en bois, rehaussée d'une main courante noire et doublée d'un panneau de verre."
+          title="Remise en conformité"
+          place="Immeuble genevois"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>
