@@ -178,6 +178,12 @@ const Page = () => (
           title="Garde-corps en laiton"
           place="Poste de police"
         />
+        <Project
+          image="/visuals/skylights-navigation.png"
+          alt="Quatre verrières en pyramide, au cadre de métal sombre, sur le toit-terrasse dallé d'une cour entourée d'immeubles à coursives."
+          title="Verrières"
+          place="Navigation"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>
