@@ -165,6 +165,12 @@ const Page = () => (
           title="Espace encombrants"
           place="Châtelaine"
         />
+        <Project
+          image="/visuals/fire-door-ei30-hepia.png"
+          alt="Porte coupe-feu jaune à deux vantaux vitrés, l'un large et l'autre étroit, sous une rangée de vitrages au cadre jaune, dans un mur blanc."
+          title="Porte EI30 sur mesure"
+          place="HEPIA"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>
