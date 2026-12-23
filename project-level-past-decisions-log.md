@@ -58,3 +58,5 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-23 | / servait la page actuelle en attendant la page d'aiguillage | / porte le héro de /construction-metallique et « Quel est votre besoin ? », deux tuiles vers /depannage et /construction-metallique ; la page actuelle ne vit plus que sur /backup | |
 | 2026-12-23 | les visuels des deux tuiles de / ne sont pas encore choisis | deux blocs noirs au format carré, sur toutes les tailles, pour que les deux tuiles tiennent sous leur titre dans un écran d'ordinateur | |
 | 2026-12-23 | le bouton flottant « Des questions ? » suivait / tant qu'elle était la page actuelle | / rejoint les pages sans bouton flottant, et le pied de page s'y découvre au défilement comme sur les deux autres | |
+| 2026-12-23 | la page construction a deux photos de métal, et Gray veut sur la tuile « le visuel avec la texture métallique » | `steel-frame-corner-3x2.png`, l'acier meulé de « Vos bénéfices », l'autre montrant surtout de la rouille | |
+| 2026-12-23 | le titre blanc des tuiles doit rester lisible sur les photos | un dégradé sombre sur la moitié basse, le haut de la photo restant intact | |
