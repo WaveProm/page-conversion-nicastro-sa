@@ -54,3 +54,4 @@
 - `FullBleedSection` est le seul ancêtre positionné de ses CTA, pour que la copie floutée se cale sur sa photo sans script.
 - `Project` prend `imageClassName`, qui ancre le recadrage 4:5 d'une photo à un autre format.
 - `Project` prend `isLandscape` pour une photo en 3:2 paysage : elle garde son format, sa légende ne prend à droite que la largeur de son texte, et la photo prend le reste ; sous 1024 px, la légende passe dessous comme les autres.
+- La légende d'un `Project` `isLandscape` prend une colonne fixe de 13rem au lieu de la largeur de son texte, pour que les photos en 3:2 aient toutes la même largeur.
