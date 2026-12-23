@@ -121,8 +121,8 @@ const Page = () => (
 
       <FullBleedSection
         title="Les 5 étapes pour réaliser votre projet"
-        image="/visuals/steel-piece-close-up-3x2.png"
-        alt="Gros plan d'une pièce d'acier brut, sa surface marquée de rouille et d'éclats de métal."
+        image="/visuals/brushed-steel-edge-mirrored-3x2.png"
+        alt="Gros plan de profilés en acier brossé, leurs arêtes brillantes de part et d'autre d'un joint brun."
       >
         <Steps>
           <Step>
@@ -151,7 +151,7 @@ const Page = () => (
             Vous profitez de constructions durables, sécurisées et esthétiques.
           </Step>
         </Steps>
-        <ExpertiseActions backdrop="/visuals/steel-piece-close-up-3x2-blurred.jpg" />
+        <ExpertiseActions backdrop="/visuals/brushed-steel-edge-mirrored-3x2-blurred.jpg" />
       </FullBleedSection>
 
       <ProjectsSection title="Nos réalisations">
