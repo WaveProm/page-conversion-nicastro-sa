@@ -29,7 +29,7 @@ const Page = () => (
       patternClass="object-bottom opacity-50 mix-blend-overlay backdrop-saturate-120"
     >
       <h1 className="text-white text-[22px] leading-[1.15] md:text-[40px] xl:text-[44px] font-medium uppercase">
-        Serrurerie et dépannage d'urgence à Genève
+        Serrurerie et dépannage d'urgence
       </h1>
       <p className="text-white text-md md:text-4xl">
         Durable · Précis · Sécurisé · Rapide · Esthétique
