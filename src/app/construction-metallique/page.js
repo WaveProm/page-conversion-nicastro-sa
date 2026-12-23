@@ -238,6 +238,10 @@ const Page = () => (
         <Project
           image="/visuals/security-gate-saint-jean.png"
           alt="Grille de sécurisation en métal gris à barreaux verticaux, avec ses portes, fermant une galerie couverte d'une charpente en bois."
+          secondPhoto={{
+            image: "/visuals/security-stairwell-saint-jean.png",
+            alt: "Cage d'escalier en béton fermée du sol au plafond par une grille en métal gris à barreaux verticaux, avec une porte à deux vantaux.",
+          }}
           title="Sécurisation"
           place="Saint-Jean"
         />
