@@ -175,7 +175,7 @@ const Page = () => (
         <ExpertiseActions isEmergency />
       </FullBleedSection>
 
-      <Section title="Construction Métallique sur Mesure">
+      <Section title="Nos autres services">
         <Tiles>
           <ConstructionTile />
         </Tiles>

@@ -68,3 +68,5 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-23 | le flou progressif repris de Maison Matron, 8 px au plus sur le tiers bas, ne se voit pas assez sur les tuiles | 32 px au plus sur les trois cinquièmes bas | |
 | 2026-12-23 | le titre du héro de /depannage disait « à Genève » alors que le drapeau le dit déjà | « Serrurerie et dépannage d'urgence », toujours en capitales | |
 | 2026-12-23 | la dernière section de /depannage, six services, une phrase et deux CTA, est mal conçue selon Gray | son titre reste, et la tuile « Construction métallique sur mesure » de / prend la place de tout le reste, au même format | |
+| 2026-12-23 | la dernière section de /depannage doit annoncer les autres services plutôt que la seule construction | son titre devient « Nos autres services » | |
+| 2026-12-23 | la photo de l'atelier tenait la place de l'image de la tuile dépannage | l'image générée validée par Gray, `lock-opening-close-up-3x2.png`, la remplace, et la photo quitte le dépôt | |

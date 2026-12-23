@@ -16,7 +16,7 @@ const Page = () => (
         <Tiles>
           <Tile
             href="/depannage"
-            image="/visuals/workshop-tool-wall-3x2.png"
+            image="/visuals/lock-opening-close-up-3x2.png"
             isEmergency
           >
             Serrurerie & dépannage d'urgence
