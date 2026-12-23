@@ -251,6 +251,13 @@ const Page = () => (
           title="Verrière"
           place="Montchoisy"
         />
+        <Project
+          image="/visuals/shopfronts-pradier.png"
+          isLandscape
+          alt="Trois vitrines au cadre de métal noir, aux vitrages ocre décorés de motifs géométriques, dans une façade en pierre."
+          title="Vitrines"
+          place="Pradier"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>
