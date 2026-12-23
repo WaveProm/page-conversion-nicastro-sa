@@ -51,3 +51,5 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-23 | la paire de /depannage, dont le CTA d'urgence est plus long, ne tient pas sur une ligne sous 747 px | côte à côte dès 1280 px, empilée en dessous et dans la demi-colonne de la section d'autorité | 003 |
 | 2026-12-23 | la section d'appel final de /depannage ne sert à rien selon Gray | retirée | 003 |
 | 2026-12-23 | le logo de Rosset, passé en blanc par un filtre, devient un carré plein | `rosset-white.svg`, dont les fenêtres sont évidées, pour la section des régies ; le carrousel garde son filtre | 003 |
+| 2026-12-23 | Gray veut le pied de page découvert au défilement sur les deux pages, comme posé sous la page | le pied de page est collé au bas de l'écran, sous `main`, sans script ni animation à calculer ; / et /backup ne changent pas | |
+| 2026-12-23 | un pied de page collé, plus haut que l'écran, ne montrerait jamais son haut, et un lien atteint au clavier resterait caché sous la page | sous 640 px de haut, ou quand le clavier y entre, il reprend sa place normale | |

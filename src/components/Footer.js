@@ -5,7 +5,7 @@ export default function Footer() {
   )}`;
 
   return (
-    <footer className="w-full bg-black text-white">
+    <footer className="w-full bg-black text-white bottom-0 peer-data-[theme=light]:not-short:sticky peer-data-[theme=light]:has-focus-visible:static">
       <div className="px-4 pb-[130px] pt-[110px] grid grid-cols-2 justify-items-start gap-y-16 w-full lg:px-24 lg:grid-cols-3 lg:grid-rows-1">
         <img
           src="/nicastro.svg"

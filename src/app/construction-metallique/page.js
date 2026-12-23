@@ -13,7 +13,10 @@ import ServicesGrid, { Service } from "@/components/ServicesGrid";
 import Credentials, { Credential } from "@/components/Credentials";
 
 const Page = () => (
-  <main data-theme="light" className="bg-paper text-ink font-sans">
+  <main
+    data-theme="light"
+    className="peer relative z-10 bg-paper text-ink font-sans"
+  >
     <Hero
       video={
         <AutoplayVideo
