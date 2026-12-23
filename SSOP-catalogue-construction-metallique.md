@@ -53,3 +53,4 @@
 - `ExpertiseActions` pose les CTA en verre dépoli blanc sous un ancêtre `data-full-bleed`, et prend `backdrop`, la copie floutée de la photo de la section ; sans `backdrop`, sur une vidéo, le verre floute ce qui bouge derrière lui.
 - `FullBleedSection` est le seul ancêtre positionné de ses CTA, pour que la copie floutée se cale sur sa photo sans script.
 - `Project` prend `imageClassName`, qui ancre le recadrage 4:5 d'une photo à un autre format.
+- `Project` prend `isLandscape` pour une photo en 3:2 paysage : elle garde son format, sa légende ne prend à droite que la largeur de son texte, et la photo prend le reste ; sous 1024 px, la légende passe dessous comme les autres.
