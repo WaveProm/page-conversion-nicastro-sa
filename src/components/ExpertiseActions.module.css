@@ -3,6 +3,8 @@
   --border: #000;
   --halo: none;
   --label: #fff;
+  --symbol-filter: none;
+  --focus: #000;
   --focus-offset: 2px;
   --radius: 2px;
   --edge: 32px;
@@ -15,7 +17,25 @@
   --border: rgb(255 255 255 / 0.9);
   --halo: inset 0 0 20px rgb(255 255 255 / 0.45);
   --label: #000;
+  --symbol-filter: invert(1);
   --focus-offset: -8px;
+}
+
+.emergency {
+  --surface: #8b0007;
+  --border: #8b0007;
+  --halo: none;
+  --label: #fff;
+  --symbol-filter: none;
+  --focus: #fff;
+  --focus-offset: -8px;
+  --edge: 12px;
+}
+
+@media (min-width: 768px) {
+  .emergency {
+    --edge: 32px;
+  }
 }
 
 .action {
@@ -32,7 +52,7 @@
   clip-path: inset(0 round var(--radius));
 }
 
-[data-full-bleed] .action:not(:has(> .backdrop)) {
+[data-full-bleed] .action:not(.emergency, :has(> .backdrop)) {
   backdrop-filter: blur(32px) saturate(160%) brightness(2.5);
 }
 
@@ -71,11 +91,11 @@
 .symbol > img {
   flex: none;
   width: var(--symbol-width);
+  filter: var(--symbol-filter);
 }
 
-[data-full-bleed] .action > a > img,
-[data-full-bleed] .symbol > img {
-  filter: invert(1);
+.emergency > a > img:first-child {
+  width: 2.07em;
 }
 
 .action > div,
@@ -106,13 +126,19 @@
 
 .action > a:focus-visible,
 .action > div > button:focus-visible {
-  outline: 2px solid #000;
+  outline: 2px solid var(--focus);
   outline-offset: var(--focus-offset);
 }
 
 @media (min-width: 1024px) {
   @container (max-width: 619px) {
     .actions.actions {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @container (max-width: 747px) {
+    .actions.actions:has(> .emergency) {
       grid-template-columns: 1fr;
     }
   }

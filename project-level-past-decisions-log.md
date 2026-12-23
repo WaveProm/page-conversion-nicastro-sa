@@ -46,3 +46,8 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-22 | Gray veut les CTA des fonds bord à bord en verre dépoli à forte teinte blanche, au contraste préservé | un voile blanc de 82 à 68 % sur le fond flouté, qui garde le texte noir à plus de 9 pour 1 même sur du noir pur | |
 | 2026-12-22 | la copie floutée doit se caler sur la photo alors que la hauteur de la section suit son contenu | la copie se place contre la section et chaque CTA la découpe par `clip-path`, qui ne la repositionne pas | |
 | 2026-12-22 | la copie floutée d'une photo ne suit pas une vidéo | sur les vidéos du héro et des régies, le verre est un `backdrop-filter`, la règle de la bibliothèque pour un fond qui bouge | |
+| 2026-12-23 | le bouton d'urgence de /depannage était copié de la page actuelle | un CTA au nouveau modèle, « Une urgence ? » et le numéro, symbole `sos` devant et chevron derrière, premier de chaque paire de la page devant l'expertise offerte | 003 |
+| 2026-12-23 | le rouge de l'ancienne page est un rouge à 60 % posé sur du noir, qui vire au rose sur le fond clair | sa couleur vue, #8b0007, en aplat, sur le fond clair comme sur les photos | 003 |
+| 2026-12-23 | la paire de /depannage, dont le CTA d'urgence est plus long, ne tient pas sur une ligne sous 747 px | côte à côte dès 1280 px, empilée en dessous et dans la demi-colonne de la section d'autorité | 003 |
+| 2026-12-23 | la section d'appel final de /depannage ne sert à rien selon Gray | retirée | 003 |
+| 2026-12-23 | le logo de Rosset, passé en blanc par un filtre, devient un carré plein | `rosset-white.svg`, dont les fenêtres sont évidées, pour la section des régies ; le carrousel garde son filtre | 003 |

@@ -1,6 +1,5 @@
 import Hero from "@/components/Hero";
 import LogoInfinitCarrousel from "@/components/logoInfinitCarrousel";
-import EmergencyCard from "@/components/EmergencyCard";
 import ExpertiseActions from "@/components/ExpertiseActions";
 import AutoplayVideo from "@/components/AutoplayVideo";
 import Watermarked from "@/components/Watermarked";
@@ -9,6 +8,7 @@ import SplitSection from "@/components/SplitSection";
 import FullBleedSection from "@/components/FullBleedSection";
 import Arguments, { Argument } from "@/components/Arguments";
 import ServicesGrid, { Service } from "@/components/ServicesGrid";
+import ClientLogos, { ClientLogo } from "@/components/ClientLogos";
 import Credentials, { Credential } from "@/components/Credentials";
 
 const Page = () => (
@@ -26,7 +26,7 @@ const Page = () => (
       patternSrc="/pattern.svg"
       patternClass="object-bottom opacity-50 mix-blend-overlay backdrop-saturate-120"
     >
-      <h1 className="text-white text-[26px] leading-[1.15] md:text-[40px] xl:text-[44px] font-medium">
+      <h1 className="text-white text-[22px] leading-[1.15] md:text-[40px] xl:text-[44px] font-medium uppercase">
         Serrurerie et dépannage d'urgence à Genève
       </h1>
       <p className="text-white text-md md:text-4xl">
@@ -42,14 +42,13 @@ const Page = () => (
       </div>
       <LogoInfinitCarrousel className="my-4! short:my-0!" />
 
-      <div data-full-bleed className="mb-4 grid gap-2 short:mb-0 xl:flex">
-        <EmergencyCard />
-        <ExpertiseActions hasCall={false} />
+      <div data-full-bleed className="mb-4 short:mb-0">
+        <ExpertiseActions isEmergency />
       </div>
     </Hero>
 
     <Watermarked>
-      <Section title="Quelle est votre urgence ?">
+      <Section title="Ce que nous couvrons">
         <ServicesGrid isWide={false}>
           <Service icon="/pictogrammes/ouverture-cutout.svg">
             Ouvertures & <br />
@@ -91,7 +90,7 @@ const Page = () => (
         <p className="text-lg text-copy">
           Un autre problème ? Votre dépanneur trouve la solution sur place.
         </p>
-        <ExpertiseActions />
+        <ExpertiseActions isEmergency />
       </Section>
 
       <SplitSection
@@ -127,7 +126,7 @@ const Page = () => (
             Formatrice
           </Credential>
         </Credentials>
-        <ExpertiseActions />
+        <ExpertiseActions isEmergency />
       </SplitSection>
 
       <FullBleedSection
@@ -146,7 +145,10 @@ const Page = () => (
             Une petite panne, un petit prix.
           </Argument>
         </Arguments>
-        <ExpertiseActions backdrop="/visuals/steel-frame-corner-3x2-blurred.jpg" />
+        <ExpertiseActions
+          isEmergency
+          backdrop="/visuals/steel-frame-corner-3x2-blurred.jpg"
+        />
       </FullBleedSection>
 
       <FullBleedSection
@@ -161,19 +163,34 @@ const Page = () => (
         <div className="grid gap-4 text-lg text-copy">
           <p>Confiez-nous les dépannages de tous vos immeubles.</p>
           <p>
-            Chaque demande est réglée vite, et vos locataires gardent un
+            Chaque demande est réglée rapidement, et vos locataires gardent un
             immeuble sûr.
           </p>
         </div>
-        <ExpertiseActions />
+        <ClientLogos>
+          <ClientLogo
+            src="/logos_clients/grange-white.svg"
+            name="Grange"
+            className="h-7"
+          />
+          <ClientLogo
+            src="/logos_clients/rosset-white.svg"
+            name="Rosset Immobilier"
+            className="h-16"
+          />
+          <ClientLogo
+            src="/logos_clients/borycie.svg"
+            name="Bory Immobilier"
+            className="h-9"
+          />
+          <ClientLogo
+            src="/logos_clients/gerofinance.svg"
+            name="Gérofinance Régie du Rhône"
+            className="h-7"
+          />
+        </ClientLogos>
+        <ExpertiseActions isEmergency />
       </FullBleedSection>
-
-      <Section
-        title="Une urgence ?"
-        subtitle="Nous vous dépannons rapidement."
-      >
-        <ExpertiseActions />
-      </Section>
 
       <Section title="Construction Métallique sur Mesure">
         <ServicesGrid isWide={false}>
@@ -199,7 +216,7 @@ const Page = () => (
         <p className="text-lg text-copy">
           Un projet sur mesure ? Votre expertise est offerte.
         </p>
-        <ExpertiseActions />
+        <ExpertiseActions isEmergency />
       </Section>
     </Watermarked>
   </main>
