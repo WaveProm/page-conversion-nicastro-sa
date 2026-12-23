@@ -30,7 +30,7 @@ const Page = () => (
         />
       }
       overlayClass="bg-ink/60"
-      heightClass="h-[calc(100svh-1px)] min-h-[600px] max-lg:landscape:min-h-[690px]"
+      heightClass="h-[calc(100svh-1px)] min-h-[616px] max-[359px]:min-h-[720px] portrait:not-short:min-h-[684px] max-xl:landscape:min-h-[696px]"
       contentClass="pt-28 pb-9 xl:pb-17 short:pb-4! md:items-end!"
       patternSrc="/pattern.svg"
       patternClass="object-bottom opacity-50 mix-blend-overlay backdrop-saturate-120"
@@ -41,12 +41,19 @@ const Page = () => (
       <p className="text-white text-md md:text-4xl">
         Durable · Précis · Sécurisé · Rapide · Esthétique
       </p>
-      <div className="flex flex-row gap-4">
-        <div className="py-2 px-2 border border-[#bba201] w-fit">
-          <p className="text-white text-lg">Depuis 1983</p>
+      <div className="flex w-fit flex-col gap-4">
+        <div className="py-2 px-2 border border-green-500">
+          <p className="text-white text-lg">
+            Intervention rapide dans tout Genève
+          </p>
         </div>
-        <div className="py-2 px-2 border border-[#bba201] w-fit">
-          <p className="text-white text-lg">+ 20'000 Interventions</p>
+        <div className="flex flex-row gap-4">
+          <div className="py-2 px-2 border border-[#bba201] w-fit">
+            <p className="text-white text-lg">Depuis 1983</p>
+          </div>
+          <div className="py-2 px-2 border border-[#bba201] w-fit">
+            <p className="text-white text-lg">+ 20'000 Interventions</p>
+          </div>
         </div>
       </div>
       <LogoInfinitCarrousel className="my-4! short:my-0!" />
