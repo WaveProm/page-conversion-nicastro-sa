@@ -235,6 +235,12 @@ const Page = () => (
           title="Remise en conformité"
           place="Immeuble genevois"
         />
+        <Project
+          image="/visuals/security-gate-saint-jean.png"
+          alt="Grille de sécurisation en métal gris à barreaux verticaux, avec ses portes, fermant une galerie couverte d'une charpente en bois."
+          title="Sécurisation"
+          place="Saint-Jean"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>
