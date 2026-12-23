@@ -210,6 +210,12 @@ const Page = () => (
           title="Abri pour joueurs"
           place="Stade de la Fontenette"
         />
+        <Project
+          image="/visuals/storage-enclosure-geneva-building.png"
+          alt="Espace de stockage fermé par des panneaux grillagés en acier galvanisé, avec sa porte à serrure, dans un sous-sol en béton."
+          title="Espace de stockage"
+          place="Immeuble genevois"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>
