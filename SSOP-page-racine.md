@@ -26,3 +26,4 @@
 - `Tile` porte le masque sombre uniforme du héro de Maison Matron sous `ProgressiveBlur`, le même sur les deux tuiles, et `isEmergency` ne change plus que la couleur du titre et du chevron, posés aux deux bouts de la tuile.
 - `ProgressiveBlur` couvre les trois cinquièmes bas, jusqu'à 32 px de flou, et porte son propre dégradé noir.
 - `--color-emergency` est retiré, le CTA d'urgence étant de nouveau seul à lire #8b0007.
+- `EmergencyTile` confine la tuile « Serrurerie & dépannage d'urgence », sa cible et sa photo, pour / et la section « Nos autres services » de /construction-metallique, et ne prend aucune prop, comme `ConstructionTile`.
