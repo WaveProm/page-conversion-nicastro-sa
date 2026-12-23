@@ -73,3 +73,4 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-23 | le héro de /depannage montrait la soudure, le sujet de la construction | la vue éclatée d'un cylindre, validée par Gray, prend le fond du héro sous le même voile, et la vidéo de soudure reste sur / et /construction-metallique | |
 | 2026-12-23 | « Vos garanties » de /depannage montrait un cadre en acier | l'intervention sur la serrure, la même image que la tuile dépannage de /, en prend le fond | |
 | 2026-12-23 | le CTA en verre dépoli du héro repose maintenant sur une photo et non sur une vidéo | il prend la copie floutée de la vue éclatée, comme dans les sections bord à bord, et `Hero` ne positionne plus son contenu pour la laisser se caler | |
+| 2026-12-23 | Gray veut inverser les visuels du héro et de « Vos garanties » sur /depannage | l'intervention sur la serrure passe au héro et la vue éclatée du cylindre aux garanties, chacune avec sa copie floutée | |

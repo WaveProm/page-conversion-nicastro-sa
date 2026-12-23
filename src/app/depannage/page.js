@@ -21,8 +21,8 @@ const Page = () => (
     <Hero
       media={
         <Image
-          src="/visuals/cylinder-exploded-view-3x2.png"
-          alt="Vue éclatée d'un cylindre de serrure en acier sur fond noir : le corps, les deux rotors, la came, les goupilles et leurs ressorts."
+          src="/visuals/lock-opening-close-up-3x2.png"
+          alt="Deux mains ouvrent la serrure d'une porte gris anthracite avec deux outils fins, sous une poignée en acier brossé."
           fill
           priority
           sizes="max(100vw, 150vh)"
@@ -54,7 +54,7 @@ const Page = () => (
       <div data-full-bleed className="mb-4 short:mb-0">
         <ExpertiseActions
           isEmergency
-          backdrop="/visuals/cylinder-exploded-view-3x2-blurred.jpg"
+          backdrop="/visuals/lock-opening-close-up-3x2-blurred.jpg"
         />
       </div>
     </Hero>
@@ -141,8 +141,8 @@ const Page = () => (
 
       <FullBleedSection
         title="Vos garanties"
-        image="/visuals/lock-opening-close-up-3x2.png"
-        alt="Deux mains ouvrent la serrure d'une porte gris anthracite avec deux outils fins, sous une poignée en acier brossé."
+        image="/visuals/cylinder-exploded-view-3x2.png"
+        alt="Vue éclatée d'un cylindre de serrure en acier sur fond noir : le corps, les deux rotors, la came, les goupilles et leurs ressorts."
       >
         <Arguments>
           <Argument title="Panne réglée une bonne fois pour toutes">
@@ -157,7 +157,7 @@ const Page = () => (
         </Arguments>
         <ExpertiseActions
           isEmergency
-          backdrop="/visuals/lock-opening-close-up-3x2-blurred.jpg"
+          backdrop="/visuals/cylinder-exploded-view-3x2-blurred.jpg"
         />
       </FullBleedSection>
 
