@@ -28,3 +28,4 @@
 - La section d'appel final est retirée.
 - `Footer` se découvre au défilement sous les pages claires : `main`, marqué `peer`, passe par-dessus, et le pied de page reste collé au bas de l'écran ; sous 640 px de haut, où il ne tient pas en entier, et quand le clavier y entre, il reprend sa place normale. Les autres pages le gardent tel quel.
 - `ClientLogos` est retiré avec les logos de la section des régies.
+- `ConstructionTile` est la tuile vers /construction-metallique, la même sur / et dans la dernière section de cette page, dont la grille de services, la phrase et les CTA sont retirés.
