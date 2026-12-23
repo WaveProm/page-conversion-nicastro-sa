@@ -27,3 +27,5 @@
 - `ProgressiveBlur` couvre les trois cinquièmes bas, jusqu'à 32 px de flou, et porte son propre dégradé noir.
 - `--color-emergency` est retiré, le CTA d'urgence étant de nouveau seul à lire #8b0007.
 - `EmergencyTile` confine la tuile « Serrurerie & dépannage d'urgence », sa cible et sa photo, pour / et la section « Nos autres services » de /construction-metallique, et ne prend aucune prop, comme `ConstructionTile`.
+- `TapHint` confine le geste d'appui des tuiles, le symbole `hand.rays.fill` en deux fichiers de même viewBox, la main et ses rayons, son rythme et son onde, et ne prend aucune prop ; il se pose au-dessus de `ProgressiveBlur`, dont il ferait sinon recalculer le flou à chaque image, et reste immobile sous `prefers-reduced-motion`.
+- `Tile` pose `TapHint` au centre de toutes les tuiles.
