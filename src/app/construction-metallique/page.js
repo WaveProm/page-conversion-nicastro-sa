@@ -159,6 +159,12 @@ const Page = () => (
           title="Vitrine"
           place="Rue du Stand"
         />
+        <Project
+          image="/visuals/bulky-waste-enclosure-chatelaine.png"
+          alt="Espace pour encombrants fermé par des panneaux de métal déployé gris et une porte coulissante, sous une dalle en béton, un vélo garé à gauche."
+          title="Espace encombrants"
+          place="Châtelaine"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>
