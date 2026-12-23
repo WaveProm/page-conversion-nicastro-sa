@@ -171,6 +171,13 @@ const Page = () => (
           title="Porte EI30 sur mesure"
           place="HEPIA"
         />
+        <Project
+          image="/visuals/brass-railing-police-station.png"
+          imageClassName="object-top"
+          alt="Garde-corps en laiton patiné aux barreaux verticaux, fixé sur un muret blanc en haut d'un escalier en béton, un extincteur au mur."
+          title="Garde-corps en laiton"
+          place="Poste de police"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>

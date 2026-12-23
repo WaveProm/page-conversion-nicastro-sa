@@ -1,7 +1,13 @@
 import Image from "next/image";
 import SectionHeading from "@/components/SectionHeading";
 
-export const Project = ({ image, alt, title, place }) => (
+export const Project = ({
+  image,
+  imageClassName = "",
+  alt,
+  title,
+  place,
+}) => (
   <li className="grid gap-3 lg:grid-cols-2 lg:gap-16 xl:grid-cols-[minmax(0,1fr)_minmax(620px,1fr)] 2xl:gap-24">
     <div className="relative aspect-4/5">
       <Image
@@ -9,7 +15,7 @@ export const Project = ({ image, alt, title, place }) => (
         alt={alt}
         fill
         sizes="(min-width: 1024px) 42vw, 100vw"
-        className="object-cover"
+        className={`object-cover ${imageClassName}`}
       />
     </div>
     <div className="px-3 text-lg leading-6 md:px-18 lg:px-0">
