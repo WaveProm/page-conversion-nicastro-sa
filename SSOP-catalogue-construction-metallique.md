@@ -55,3 +55,4 @@
 - `Project` prend `imageClassName`, qui ancre le recadrage 4:5 d'une photo à un autre format.
 - `Project` prend `isLandscape` pour une photo en 3:2 paysage : elle garde son format, sa légende ne prend à droite que la largeur de son texte, et la photo prend le reste ; sous 1024 px, la légende passe dessous comme les autres.
 - La légende d'un `Project` `isLandscape` prend une colonne fixe de 13rem au lieu de la largeur de son texte, pour que les photos en 3:2 aient toutes la même largeur.
+- `Project` prend `secondPhoto`, `image` et `alt`, pour un chantier en deux photos 4:5 : elles se partagent côte à côte la largeur d'une photo en 3:2, avec la même colonne de légende, et s'empilent sous 1024 px ; `Photo`, interne au module, confine le cadre d'une photo.
