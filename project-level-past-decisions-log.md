@@ -55,3 +55,6 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-23 | un pied de page collé, plus haut que l'écran, ne montrerait jamais son haut, et un lien atteint au clavier resterait caché sous la page | sous 640 px de haut, ou quand le clavier y entre, il reprend sa place normale | |
 | 2026-12-23 | le logo de Rosset s'affichait en carré blanc plein dans le carrousel | le carrousel prend `rosset-white.svg`, ce qui le corrige aussi sur / et /backup, qui le partagent | |
 | 2026-12-23 | les logos des régies, posés dans leur section, sont de trop selon Gray | retirés avec leur composant, le carrousel du héro les garde | |
+| 2026-12-23 | / servait la page actuelle en attendant la page d'aiguillage | / porte le héro de /construction-metallique et « Quel est votre besoin ? », deux tuiles vers /depannage et /construction-metallique ; la page actuelle ne vit plus que sur /backup | |
+| 2026-12-23 | les visuels des deux tuiles de / ne sont pas encore choisis | deux blocs noirs au format carré, sur toutes les tailles, pour que les deux tuiles tiennent sous leur titre dans un écran d'ordinateur | |
+| 2026-12-23 | le bouton flottant « Des questions ? » suivait / tant qu'elle était la page actuelle | / rejoint les pages sans bouton flottant, et le pied de page s'y découvre au défilement comme sur les deux autres | |
