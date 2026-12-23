@@ -4,17 +4,24 @@ import SectionHeading from "@/components/SectionHeading";
 export const Project = ({
   image,
   imageClassName = "",
+  isLandscape = false,
   alt,
   title,
   place,
 }) => (
-  <li className="grid gap-3 lg:grid-cols-2 lg:gap-16 xl:grid-cols-[minmax(0,1fr)_minmax(620px,1fr)] 2xl:gap-24">
-    <div className="relative aspect-4/5">
+  <li
+    className={`grid gap-3 lg:gap-16 2xl:gap-24 ${
+      isLandscape
+        ? "lg:grid-cols-[minmax(0,1fr)_auto]"
+        : "lg:grid-cols-2 xl:grid-cols-[minmax(0,1fr)_minmax(620px,1fr)]"
+    }`}
+  >
+    <div className={`relative ${isLandscape ? "aspect-3/2" : "aspect-4/5"}`}>
       <Image
         src={image}
         alt={alt}
         fill
-        sizes="(min-width: 1024px) 42vw, 100vw"
+        sizes={`(min-width: 1024px) ${isLandscape ? "76vw" : "42vw"}, 100vw`}
         className={`object-cover ${imageClassName}`}
       />
     </div>

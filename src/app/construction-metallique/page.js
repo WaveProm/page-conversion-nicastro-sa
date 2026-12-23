@@ -196,6 +196,13 @@ const Page = () => (
           title="Vitrine"
           place="Rue du Grand-Bureau"
         />
+        <Project
+          image="/visuals/skylight-pradier.png"
+          isLandscape
+          alt="Verrière à cadre de métal rouge bordeaux et six pans vitrés, posée sur un toit en cuivre entouré d'échafaudages."
+          title="Verrière"
+          place="Pradier"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>
