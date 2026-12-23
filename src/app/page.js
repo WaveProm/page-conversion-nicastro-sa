@@ -13,8 +13,12 @@ const Page = () => (
     <Watermarked>
       <Section title="Quel est votre besoin ?">
         <Tiles>
-          <Tile href="/depannage" image="/visuals/workshop-tool-wall-3x2.png">
-            Dépannage d'urgence
+          <Tile
+            href="/depannage"
+            image="/visuals/workshop-tool-wall-3x2.png"
+            isEmergency
+          >
+            Serrurerie & dépannage d'urgence
           </Tile>
           <Tile
             href="/construction-metallique"

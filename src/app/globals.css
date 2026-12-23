@@ -13,6 +13,10 @@
   --color-copy: #3d4868;
 }
 
+@theme static {
+  --color-emergency: #8b0007;
+}
+
 :root:has(main[data-theme="light"]) {
   --font-weight-extralight: 400;
   --font-weight-light: 400;

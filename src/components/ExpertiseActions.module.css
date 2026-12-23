@@ -22,8 +22,8 @@
 }
 
 .emergency {
-  --surface: #8b0007;
-  --border: #8b0007;
+  --surface: var(--color-emergency);
+  --border: var(--color-emergency);
   --halo: none;
   --label: #fff;
   --symbol-filter: none;
