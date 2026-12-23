@@ -71,8 +71,8 @@ const Page = () => (
             clôtures
           </Service>
           <Service icon="/pictogrammes/coupefeu.svg">
-            Portes coupe-feu & <br />
-            blindées
+            Réparation de portes <br />
+            coupe-feu & blindées
           </Service>
           <Service icon="/pictogrammes/boite.svg">
             Réparation de <br />
@@ -94,17 +94,15 @@ const Page = () => (
       </Section>
 
       <SplitSection
-        title="Pourquoi NICASTRO SA ?"
+        title="NICASTRO SA, depuis 1983"
+        subtitle="+ 20'000 interventions"
         image="/visuals/rahman-babayigit-company-van.png"
         alt="Rahman Babayigit, à la tête de NICASTRO SA, en pull noir au nom de l'entreprise, debout devant sa camionnette blanche, un conteneur jaune en arrière-plan."
       >
-        <div className="grid gap-4 text-lg text-copy">
-          <p>Depuis 1983, NICASTRO SA a réalisé plus de 20'000 interventions.</p>
-          <p>
-            Son équipe d'experts proactifs, spécialisés dans le dépannage, met
-            un point d'honneur à la qualité et à la vitesse.
-          </p>
-        </div>
+        <p className="text-lg text-copy">
+          Notre équipe proactive réalise vos dépannages rapidement et en
+          garantit la qualité, la sécurité et la durabilité.
+        </p>
         <Credentials>
           <Credential icon="/ge.svg">
             Artisans <br />
@@ -160,13 +158,11 @@ const Page = () => (
           />
         }
       >
-        <div className="grid gap-4 text-lg text-copy">
-          <p>Confiez-nous les dépannages de tous vos immeubles.</p>
-          <p>
-            Chaque demande est réglée rapidement, et vos locataires gardent un
-            immeuble sûr.
-          </p>
-        </div>
+        <p className="text-lg text-copy">
+          Nous intervenons toute l'année auprès des régies genevoises, pour une
+          porte qui ferme mal, une serrure à changer, une clé perdue ou une
+          boîte aux lettres abîmée.
+        </p>
         <ClientLogos>
           <ClientLogo
             src="/logos_clients/grange-white.svg"
@@ -189,6 +185,12 @@ const Page = () => (
             className="h-7"
           />
         </ClientLogos>
+        <p className="text-lg text-copy">
+          Confiez-nous les dépannages de tous vos immeubles.
+          <br />
+          Chaque demande est réglée rapidement, et vos locataires gardent un
+          immeuble sûr.
+        </p>
         <ExpertiseActions isEmergency />
       </FullBleedSection>
 
