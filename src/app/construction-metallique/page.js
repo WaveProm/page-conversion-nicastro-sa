@@ -245,6 +245,12 @@ const Page = () => (
           title="Sécurisation"
           place="Saint-Jean"
         />
+        <Project
+          image="/visuals/skylight-montchoisy.png"
+          alt="Verrière à deux pans au cadre de métal gris anthracite, un châssis ouvert sur ses vérins, posée sur un toit en cuivre."
+          title="Verrière"
+          place="Montchoisy"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>
