@@ -19,3 +19,4 @@
 | ---- | ------------ | -------- | -------- |
 
 ## Amendements
+- `Tile` prend `image`, sa photo recadrée au carré, sous un dégradé sombre qui part du bas pour garder le titre lisible.
