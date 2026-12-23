@@ -70,15 +70,3 @@ textarea:-webkit-autofill:focus,
 select:-webkit-autofill:focus {
   outline: none !important;
 }
-
-.logo-track {
-  animation: scroll 45s linear infinite;
-}
-@keyframes scroll {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-100%);
-  }
-}
