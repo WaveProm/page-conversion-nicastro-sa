@@ -190,6 +190,12 @@ const Page = () => (
           title="Abri voiture"
           place="Châtelaine"
         />
+        <Project
+          image="/visuals/shopfront-rue-du-grand-bureau.png"
+          alt="Vitrine de commerce au cadre de métal gris anthracite, avec sa porte vitrée et son imposte, sous un store rayé bleu et blanc."
+          title="Vitrine"
+          place="Rue du Grand-Bureau"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>
