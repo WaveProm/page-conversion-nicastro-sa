@@ -43,7 +43,7 @@ const Page = () => (
       </p>
       <div className="flex w-fit flex-col gap-4">
         <div className="py-2 px-2 border border-green-500">
-          <p className="text-white text-lg">
+          <p className="text-center text-green-500 text-lg">
             Intervention rapide dans tout Genève
           </p>
         </div>
