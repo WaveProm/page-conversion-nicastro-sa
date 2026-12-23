@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Hero from "@/components/Hero";
 import LogoInfinitCarrousel from "@/components/logoInfinitCarrousel";
 import ExpertiseActions from "@/components/ExpertiseActions";
@@ -18,10 +19,14 @@ const Page = () => (
     className="peer relative z-10 bg-paper text-ink font-sans"
   >
     <Hero
-      video={
-        <AutoplayVideo
-          src="/welding-hero.mp4"
-          poster="/welding-hero-poster.webp"
+      media={
+        <Image
+          src="/visuals/cylinder-exploded-view-3x2.png"
+          alt="Vue éclatée d'un cylindre de serrure en acier sur fond noir : le corps, les deux rotors, la came, les goupilles et leurs ressorts."
+          fill
+          priority
+          sizes="max(100vw, 150vh)"
+          className="object-cover"
         />
       }
       overlayClass="bg-ink/60"
@@ -47,7 +52,10 @@ const Page = () => (
       <LogoInfinitCarrousel className="my-4! short:my-0!" />
 
       <div data-full-bleed className="mb-4 short:mb-0">
-        <ExpertiseActions isEmergency />
+        <ExpertiseActions
+          isEmergency
+          backdrop="/visuals/cylinder-exploded-view-3x2-blurred.jpg"
+        />
       </div>
     </Hero>
 
@@ -133,8 +141,8 @@ const Page = () => (
 
       <FullBleedSection
         title="Vos garanties"
-        image="/visuals/steel-frame-corner-3x2.png"
-        alt="Angle d'un cadre en acier brut, la surface meulée brillant sous la lumière de l'atelier."
+        image="/visuals/lock-opening-close-up-3x2.png"
+        alt="Deux mains ouvrent la serrure d'une porte gris anthracite avec deux outils fins, sous une poignée en acier brossé."
       >
         <Arguments>
           <Argument title="Panne réglée une bonne fois pour toutes">
@@ -149,7 +157,7 @@ const Page = () => (
         </Arguments>
         <ExpertiseActions
           isEmergency
-          backdrop="/visuals/steel-frame-corner-3x2-blurred.jpg"
+          backdrop="/visuals/lock-opening-close-up-3x2-blurred.jpg"
         />
       </FullBleedSection>
 

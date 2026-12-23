@@ -70,3 +70,6 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-23 | la dernière section de /depannage, six services, une phrase et deux CTA, est mal conçue selon Gray | son titre reste, et la tuile « Construction métallique sur mesure » de / prend la place de tout le reste, au même format | |
 | 2026-12-23 | la dernière section de /depannage doit annoncer les autres services plutôt que la seule construction | son titre devient « Nos autres services » | |
 | 2026-12-23 | la photo de l'atelier tenait la place de l'image de la tuile dépannage | l'image générée validée par Gray, `lock-opening-close-up-3x2.png`, la remplace, et la photo quitte le dépôt | |
+| 2026-12-23 | le héro de /depannage montrait la soudure, le sujet de la construction | la vue éclatée d'un cylindre, validée par Gray, prend le fond du héro sous le même voile, et la vidéo de soudure reste sur / et /construction-metallique | |
+| 2026-12-23 | « Vos garanties » de /depannage montrait un cadre en acier | l'intervention sur la serrure, la même image que la tuile dépannage de /, en prend le fond | |
+| 2026-12-23 | le CTA en verre dépoli du héro repose maintenant sur une photo et non sur une vidéo | il prend la copie floutée de la vue éclatée, comme dans les sections bord à bord, et `Hero` ne positionne plus son contenu pour la laisser se caler | |

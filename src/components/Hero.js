@@ -1,5 +1,5 @@
 export default function Hero({
-  video,
+  media,
   src,
   poster,
   overlayClass = "bg-black/70",
@@ -19,7 +19,7 @@ export default function Hero({
     <section
       className={`relative w-full ${heightClass} overflow-hidden ${className}`}
     >
-      {video ?? (
+      {media ?? (
         <video
           className={`absolute inset-0 w-full h-full object-cover ${videoClass}`}
           src={src}
@@ -55,7 +55,7 @@ export default function Hero({
       <div
         className={`${contentClass} absolute inset-0 flex items-end md:items-center justify-start`}
       >
-        <div className="py-3 flex flex-col gap-4 px-3 md:px-18 lg:max-w-3/4 relative z-10 w-full max-w-full min-w-0">
+        <div className="py-3 flex flex-col gap-4 px-3 md:px-18 lg:max-w-3/4 z-10 w-full max-w-full min-w-0">
           {children}
         </div>
       </div>

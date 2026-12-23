@@ -5,7 +5,7 @@ import AutoplayVideo from "@/components/AutoplayVideo";
 
 const CompanyHero = () => (
   <Hero
-    video={
+    media={
       <AutoplayVideo
         src="/welding-hero.mp4"
         poster="/welding-hero-poster.webp"
