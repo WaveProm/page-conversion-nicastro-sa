@@ -154,12 +154,6 @@ const Page = () => (
         <ExpertiseActions backdrop="/visuals/steel-piece-close-up-3x2-blurred.jpg" />
       </FullBleedSection>
 
-      <Section title="Nos autres services">
-        <Tiles>
-          <EmergencyTile />
-        </Tiles>
-      </Section>
-
       <ProjectsSection title="Nos réalisations">
         <Project
           image="/visuals/shopfront-rue-du-stand.png"
@@ -267,6 +261,12 @@ const Page = () => (
           place="Immeuble genevois"
         />
       </ProjectsSection>
+
+      <Section title="Nos autres services">
+        <Tiles>
+          <EmergencyTile />
+        </Tiles>
+      </Section>
     </Watermarked>
   </main>
 );
