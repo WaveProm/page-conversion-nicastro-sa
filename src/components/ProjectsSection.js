@@ -12,7 +12,7 @@ export const Project = ({
   <li
     className={`grid gap-3 lg:gap-16 2xl:gap-24 ${
       isLandscape
-        ? "lg:grid-cols-[minmax(0,1fr)_auto]"
+        ? "lg:grid-cols-[minmax(0,1fr)_13rem]"
         : "lg:grid-cols-2 xl:grid-cols-[minmax(0,1fr)_minmax(620px,1fr)]"
     }`}
   >
@@ -21,7 +21,7 @@ export const Project = ({
         src={image}
         alt={alt}
         fill
-        sizes={`(min-width: 1024px) ${isLandscape ? "76vw" : "42vw"}, 100vw`}
+        sizes={`(min-width: 1024px) ${isLandscape ? "68vw" : "42vw"}, 100vw`}
         className={`object-cover ${imageClassName}`}
       />
     </div>

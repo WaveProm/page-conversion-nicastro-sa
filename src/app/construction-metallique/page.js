@@ -203,6 +203,13 @@ const Page = () => (
           title="Verrière"
           place="Pradier"
         />
+        <Project
+          image="/visuals/players-shelter-stade-de-la-fontenette.png"
+          isLandscape
+          alt="Abri pour joueurs à structure en acier galvanisé et toit vitré, avec deux rangées de sièges bleus, devant les gradins d'un stade."
+          title="Abri pour joueurs"
+          place="Stade de la Fontenette"
+        />
       </ProjectsSection>
     </Watermarked>
   </main>
