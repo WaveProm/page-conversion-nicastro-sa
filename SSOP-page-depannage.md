@@ -26,3 +26,4 @@
 - `ExpertiseActions` prend `isEmergency`, qui met `EmergencyButton` en premier à la place de l'appel, et perd `hasCall` ; le rouge reste plein sur les fonds bord à bord.
 - `ClientLogos` confine la mise en page d'une rangée de logos clients, et prend des `ClientLogo`, chacun avec `src`, `name` et sa hauteur.
 - La section d'appel final est retirée.
+- `Footer` se découvre au défilement sous les pages claires : `main`, marqué `peer`, passe par-dessus, et le pied de page reste collé au bas de l'écran ; sous 640 px de haut, où il ne tient pas en entier, et quand le clavier y entre, il reprend sa place normale. Les autres pages le gardent tel quel.
