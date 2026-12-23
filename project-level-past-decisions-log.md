@@ -67,3 +67,4 @@ Le problème et la décision tiennent chacun en une ligne. Un code d'erreur, un 
 | 2026-12-23 | sous un masque noir, le rouge foncé du CTA, #8b0007, est illisible en texte, 2 pour 1 | le titre de la tuile prend `red-500`, le rouge que l'ancienne page donnait aux mots « Une urgence ? » sur du noir, à 5 pour 1 ; `--color-emergency`, qui n'a plus qu'un lecteur, est retiré | |
 | 2026-12-23 | le flou progressif repris de Maison Matron, 8 px au plus sur le tiers bas, ne se voit pas assez sur les tuiles | 32 px au plus sur les trois cinquièmes bas | |
 | 2026-12-23 | le titre du héro de /depannage disait « à Genève » alors que le drapeau le dit déjà | « Serrurerie et dépannage d'urgence », toujours en capitales | |
+| 2026-12-23 | la dernière section de /depannage, six services, une phrase et deux CTA, est mal conçue selon Gray | son titre reste, et la tuile « Construction métallique sur mesure » de / prend la place de tout le reste, au même format | |

@@ -9,6 +9,8 @@ import FullBleedSection from "@/components/FullBleedSection";
 import Arguments, { Argument } from "@/components/Arguments";
 import ServicesGrid, { Service } from "@/components/ServicesGrid";
 import Credentials, { Credential } from "@/components/Credentials";
+import Tiles from "@/components/Tiles";
+import ConstructionTile from "@/components/ConstructionTile";
 
 const Page = () => (
   <main
@@ -174,30 +176,9 @@ const Page = () => (
       </FullBleedSection>
 
       <Section title="Construction Métallique sur Mesure">
-        <ServicesGrid isWide={false}>
-          <Service icon="/pictogrammes/escaliers.svg">
-            Escaliers & <br />
-            rampes
-          </Service>
-          <Service icon="/pictogrammes/grille.svg">
-            Garde-corps & <br />
-            balustrades
-          </Service>
-          <Service icon="/pictogrammes/abri.svg">Abris métalliques</Service>
-          <Service icon="/pictogrammes/verriere.svg">
-            Pergolas & <br />
-            Auvents
-          </Service>
-          <Service icon="/pictogrammes/vitrerie.svg">
-            Verrières & <br />
-            Cloisons
-          </Service>
-          <Service icon="/pictogrammes/boite.svg">Boîtes aux lettres</Service>
-        </ServicesGrid>
-        <p className="text-lg text-copy">
-          Un projet sur mesure ? Votre expertise est offerte.
-        </p>
-        <ExpertiseActions isEmergency />
+        <Tiles>
+          <ConstructionTile />
+        </Tiles>
       </Section>
     </Watermarked>
   </main>

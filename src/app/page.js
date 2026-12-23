@@ -2,6 +2,7 @@ import CompanyHero from "@/components/CompanyHero";
 import Watermarked from "@/components/Watermarked";
 import Section from "@/components/Section";
 import Tiles, { Tile } from "@/components/Tiles";
+import ConstructionTile from "@/components/ConstructionTile";
 
 const Page = () => (
   <main
@@ -20,12 +21,7 @@ const Page = () => (
           >
             Serrurerie & dépannage d'urgence
           </Tile>
-          <Tile
-            href="/construction-metallique"
-            image="/visuals/steel-frame-corner-3x2.png"
-          >
-            Construction métallique sur mesure
-          </Tile>
+          <ConstructionTile />
         </Tiles>
       </Section>
     </Watermarked>
