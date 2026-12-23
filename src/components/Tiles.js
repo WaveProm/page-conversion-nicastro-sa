@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import ProgressiveBlur from "@/components/ProgressiveBlur";
+import TapHint from "@/components/TapHint";
 
 export const Tile = ({ href, image, isEmergency = false, children }) => (
   <li>
@@ -17,6 +18,9 @@ export const Tile = ({ href, image, isEmergency = false, children }) => (
       />
       <span className="absolute inset-0 bg-ink/50" />
       <ProgressiveBlur />
+      <span className="absolute inset-0 grid place-items-center">
+        <TapHint />
+      </span>
       <span className="relative flex w-full items-end justify-between gap-4">
         <span>{children}</span>
         <span className="aspect-square w-[1.14em] shrink-0 bg-current [mask:url(/pictogrammes/chevron-up-right-dotted-2.svg)_center/contain_no-repeat]" />

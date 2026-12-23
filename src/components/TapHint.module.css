@@ -1,0 +1,123 @@
+.hint {
+  --contact-x: 40.6%;
+  --contact-y: 35.6%;
+  --wave-size: 72px;
+  --cycle: 2.2s;
+  position: relative;
+  display: block;
+  height: 36px;
+  aspect-ratio: 104.79 / 100.4632;
+  pointer-events: none;
+}
+
+.hand,
+.rays {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  transform-origin: var(--contact-x) var(--contact-y);
+}
+
+.wave {
+  position: absolute;
+  top: calc(var(--contact-y) - var(--wave-size) / 2);
+  left: calc(var(--contact-x) - var(--wave-size) / 2);
+  width: var(--wave-size);
+  height: var(--wave-size);
+  border: 2px solid #fff;
+  border-radius: 50%;
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hand,
+  .rays,
+  .wave {
+    animation-duration: var(--cycle);
+    animation-iteration-count: infinite;
+    will-change: transform, opacity;
+  }
+
+  .hand {
+    animation-name: press;
+  }
+
+  .rays {
+    animation-name: flash;
+  }
+
+  .wave {
+    animation-name: spread;
+  }
+}
+
+@keyframes press {
+  0% {
+    transform: scale(1);
+    animation-timing-function: cubic-bezier(0.5, 0, 0.75, 0);
+  }
+  16% {
+    transform: scale(0.84);
+  }
+  24% {
+    transform: scale(0.84);
+    animation-timing-function: cubic-bezier(0.2, 0, 0.2, 1.4);
+  }
+  46%,
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes flash {
+  0% {
+    opacity: 0.35;
+    transform: scale(1);
+    animation-timing-function: cubic-bezier(0.5, 0, 0.75, 0);
+  }
+  16% {
+    opacity: 0.35;
+    transform: scale(0.84);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+  32% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.12);
+    animation-timing-function: ease-in-out;
+  }
+  85%,
+  100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+}
+
+@keyframes spread {
+  0%,
+  16% {
+    opacity: 0;
+    transform: scale(0.2);
+    animation-timing-function: step-end;
+  }
+  16.1% {
+    opacity: 0.9;
+    transform: scale(0.2);
+    animation-timing-function: cubic-bezier(0.2, 0.6, 0.4, 1);
+  }
+  36% {
+    opacity: 0.7;
+    transform: scale(0.8);
+    animation-timing-function: linear;
+  }
+  64%,
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
